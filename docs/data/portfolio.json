@@ -1,92 +1,40 @@
 {
- "generated": "2026-11-28T14:35+05:30",
- "since": "2026-11-27T08:35+05:30",
+ "generated": "2026-11-29T14:29+05:30",
+ "since": "2026-11-28T08:29+05:30",
  "stock_count": 45,
  "health": {
-  "NSE": "ok · 15",
+  "NSE": "ok · 6",
   "BSE": "unavailable",
-  "News": "ok · 1"
+  "News": "ok · 4"
  },
- "high": [
+ "high": [],
+ "medium": [],
+ "other": [
   {
-   "nse": "UJJIVANSFB",
+   "nse": "POWERGRID",
    "exchange": "NSE",
-   "when": "2026-11-27T20:35+05:30",
+   "when": "2026-11-28T16:20+05:30",
    "subject": "General Updates",
-   "detail": "Ujjivan Small Finance Bank Limited has informed the Exchange about RBI Approval for extension of term of Interim CEO",
-   "link": "https://nsearchives.nseindia.in/corporate/UJJIVANBANK_27112026203533_123_Intimation_RBI_approval_extension_of_Interim_CEO_27112026.pdf",
-   "text": "General Updates Ujjivan Small Finance Bank Limited has informed the Exchange about RBI Approval for extension of term of Interim CEO",
-   "tier": "high",
-   "rule": "rbi|reserve bank|sebi order|show cause|penalty|adjudicat|cerc|cert-?in",
+   "detail": "Power Grid Corporation of India Limited has informed the Exchange about Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+   "link": "https://nsearchives.nseindia.in/corporate/POWERGRID1_28112026162011_BSENSEReg30dt281126_Fine_v1.pdf",
+   "text": "General Updates Power Grid Corporation of India Limited has informed the Exchange about Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+   "tier": "other",
+   "rule": null,
    "exchange_set": [
     "NSE"
    ],
    "links": [
     [
      "NSE",
-     "https://nsearchives.nseindia.in/corporate/UJJIVANBANK_27112026203533_123_Intimation_RBI_approval_extension_of_Interim_CEO_27112026.pdf"
+     "https://nsearchives.nseindia.in/corporate/POWERGRID1_28112026162011_BSENSEReg30dt281126_Fine_v1.pdf"
     ]
    ],
    "stock": {
-    "nse": "UJJIVANSFB",
-    "name": "Ujjivan Small Finance Bank",
+    "nse": "POWERGRID",
+    "name": "Power Grid Corporation of India",
     "group": "holding"
    }
   },
-  {
-   "nse": "ADVENZYMES",
-   "exchange": "NSE",
-   "when": "2026-11-27T20:23+05:30",
-   "subject": "Acquisition",
-   "detail": "Advanced Enzyme Technologies Limited has informed the Exchange about Acquisition",
-   "link": "https://nsearchives.nseindia.in/corporate/AETL_27112026202307_Intimation__3_.pdf",
-   "text": "Acquisition Advanced Enzyme Technologies Limited has informed the Exchange about Acquisition",
-   "tier": "high",
-   "rule": "acquisition|amalgamation|merger|demerger|scheme of arrangement|divest|slump sale|joint venture|stake sale",
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/AETL_27112026202307_Intimation__3_.pdf"
-    ]
-   ],
-   "stock": {
-    "nse": "ADVENZYMES",
-    "name": "Advanced Enzyme Technologies",
-    "group": "holding"
-   }
-  }
- ],
- "medium": [
-  {
-   "nse": "GAIL",
-   "exchange": "NSE",
-   "when": "2026-11-27T21:49+05:30",
-   "subject": "Press Release",
-   "detail": "GAIL (India) Limited has informed the Exchange regarding a press release dated November 27, 2026, titled \"Press Release on Signing of MoU between GAIL (India) Limited & Gujarat Narmada Valley Fertilizers & Chemicals Limited \".",
-   "link": "https://nsearchives.nseindia.in/corporate/GAIL_27112026214849_PR27112026.pdf",
-   "text": "Press Release GAIL (India) Limited has informed the Exchange regarding a press release dated November 27, 2026, titled \"Press Release on Signing of MoU between GAIL (India) Limited & Gujarat Narmada Valley Fertilizers & Chemicals Limited \".",
-   "tier": "medium",
-   "rule": "press release|media release",
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/GAIL_27112026214849_PR27112026.pdf"
-    ]
-   ],
-   "stock": {
-    "nse": "GAIL",
-    "name": "GAIL (India)",
-    "group": "holding"
-   }
-  }
- ],
- "other": [
   {
    "nse": "GAIL",
    "exchange": "NSE",
@@ -111,26 +59,46 @@
     "name": "GAIL (India)",
     "group": "holding"
    }
+  }
+ ],
+ "dropped": 4,
+ "news": [
+  {
+   "nse": "COHANCE",
+   "title": "USFDA Concludes Inspection of Cohance Lifesciences' Shamshabad Facility with VAI Status",
+   "source": "Medical Dialogues",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQeXFEQWZxRXN3T25OdnJEaXRZNWdkY3FBWk03ZkdENkdaeFVPd1ZtS3JYTFJlS3daN2RPSmdFeWJ4TzlBZFYzb3VPSGgzaFprUDhiOUE0V3o3SWpuSE95aTBQb1psRktTTXE0YkhMbUV4Uzd5c3hBeE9RVnpoVS1NeGRsRmJGTjFnbUpvYW1DZTJwelIxZmU4amVYRXlPMFpjbEMzTjIzYnhLbktyRzRDRlljV2FEcGY5dWhzX3hXdmRza2xjbm1fc09KZ0ZYRExGSlVCYjRxM0drUllHdFhN0gHfAUFVX3lxTFB5cURBZnFFc3dPbk52ckRpdFk1Z2RjcUFaTTdmR0Q2R1p4VU93Vm1LclhMUmVLd1o3ZE9KZ0V5YnhPOUFkVjNvdU9IaDNoWmtQOGI5QTRXejdJam5IT3lpMFBvWmxGS1NNcTRiSExtRXhTN3lzeEF4T1FWemhVLU14ZGxGYkZOMWdtSm9hbUNlMnB6UjFmZThqZVhFeU8wWmNsQzNOMjNieEtuS3JHNENGWWNXYURwZjl1aHNfeFd2ZHNrbGNubV9zT0pnRlhETEZKVUJiNHEzR2tSWUd0WE0?oc=5",
+   "when": "2026-11-29T11:15+05:30",
+   "rule": "usfda|warning letter|form 483|import alert",
+   "trusted": false,
+   "stock": {
+    "nse": "COHANCE",
+    "name": "Cohance Lifesciences",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "POWERGRID",
+   "title": "Power Grid Corporation NSE:POWERGRID Fine for Board Compliance",
+   "source": "Kalkine India",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMFFva3FyUDJLczVjVzkxbjkwd1pDb1VuVnVxUnR5akJnV1Z4b2NjY2ROVEV1MVh5MzItblVLZVpaeXUxRERDMjNHaEduSUx0TnlhZ1hpZjJHcFhNaWExVXk3YWs5TU9nemtSeWdLT19OLWRWZzI1WU9FOVZmT21QLXJkLVFDcGV4dFpXWFpVTGRsZGl2bklibXRvb1dwU0FPMm4xQWhVWTVvUUk1Nm8wVWVacF9TSHpEaEp6TVIwdENNVDRJeUE?oc=5",
+   "when": "2026-11-28T16:20+05:30",
+   "rule": "probe|\\braid|\\bsearch(es)?\\b|\\bED\\b|enforcement directorate|sebi|\\brbi\\b|penalt|\\bfined?\\b|\\bban(s|ned)?\\b|show.?cause|nclt|insolvency",
+   "trusted": false,
+   "stock": {
+    "nse": "POWERGRID",
+    "name": "Power Grid Corporation of India",
+    "group": "holding"
+   }
   },
   {
    "nse": "GAIL",
-   "exchange": "NSE",
-   "when": "2026-11-27T17:44+05:30",
-   "subject": "General Updates",
-   "detail": "GAIL (India) Limited has informed the Exchange about General Updates",
-   "link": "https://nsearchives.nseindia.in/corporate/GAIL_27112026174423_WaiverIntimation.pdf",
-   "text": "General Updates GAIL (India) Limited has informed the Exchange about General Updates",
-   "tier": "other",
-   "rule": null,
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/GAIL_27112026174423_WaiverIntimation.pdf"
-    ]
-   ],
+   "title": "GAIL India NSE:GAIL Fined for SEBI LODR Board Compliance",
+   "source": "Kalkine India",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZ0pWUENiQmdTd1RZSU55UnY4a2dfY29qVUNvUFNYdWNqT1lSUGFPZ1JRV2RFSlJENzBjbHFnZ2VETWN3U0N5blhwejBQbnl3N2ozS0hFY0piblN3YTQ5UXhqT0gxLUtHSkg4bXJjM1Z1RUhHVUFMNGQ4TnBrWXl2bFFwbGZ4TGU4LUFYUDlqNllTVm1RS1ZRcUNXeThvSEd5T1JCTVJOMWZObzI3R0tMSWMta2x5c29S?oc=5",
+   "when": "2026-11-28T13:41+05:30",
+   "rule": "probe|\\braid|\\bsearch(es)?\\b|\\bED\\b|enforcement directorate|sebi|\\brbi\\b|penalt|\\bfined?\\b|\\bban(s|ned)?\\b|show.?cause|nclt|insolvency",
+   "trusted": false,
    "stock": {
     "nse": "GAIL",
     "name": "GAIL (India)",
@@ -138,70 +106,17 @@
    }
   },
   {
-   "nse": "GATEWAY",
-   "exchange": "NSE",
-   "when": "2026-11-27T15:08+05:30",
-   "subject": "Shareholders meeting",
-   "detail": "Gateway Distriparks Limited has informed the Exchange regarding Notice of Postal Ballot",
-   "link": "https://nsearchives.nseindia.in/corporate/GATEWAY_27112026150810_PB.pdf",
-   "text": "Shareholders meeting Gateway Distriparks Limited has informed the Exchange regarding Notice of Postal Ballot",
-   "tier": "other",
-   "rule": null,
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/GATEWAY_27112026150810_PB.pdf"
-    ]
-   ],
-   "stock": {
-    "nse": "GATEWAY",
-    "name": "Gateway Distriparks",
-    "group": "watchlist"
-   }
-  },
-  {
-   "nse": "VOGL",
-   "exchange": "NSE",
-   "when": "2026-11-27T12:19+05:30",
-   "subject": "Action(s) taken or orders passed",
-   "detail": "Vedanta Oil and Gas Limited has informed the Exchange about Action(s) taken or orders passed",
-   "link": "https://nsearchives.nseindia.in/corporate/VOGL1_27112026121658_VOGLSEIntimation_PenaltyOrderCustom.pdf",
-   "text": "Action(s) taken or orders passed Vedanta Oil and Gas Limited has informed the Exchange about Action(s) taken or orders passed",
-   "tier": "other",
-   "rule": null,
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/VOGL1_27112026121658_VOGLSEIntimation_PenaltyOrderCustom.pdf"
-    ]
-   ],
-   "stock": {
-    "nse": "VOGL",
-    "name": "Vedanta Oil and Gas",
-    "group": "holding"
-   }
-  }
- ],
- "dropped": 8,
- "news": [
-  {
-   "nse": "GATEWAY",
-   "title": "Gateway Distriparks seeks shareholder approval for Samvid Gupta re-appointment",
+   "nse": "ARMANFIN",
+   "title": "Arman Financial Services AGM passes all resolutions; director re-appointed",
    "source": "scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQM1FkQXhUcm5EWDFOUTBXV09vMTE2YmZDdmI1Mk5BYkpsSGQyUVpONDFvZmZtVjJZTGQ0UngzWjVjVFRHVG5yUWhFZTBkQ1lzWXBDYTdXWFdqMFUwNnhQdko5SlRFUzc4RUQ0R3RVSnFXdnNYNzlMRXVHRTNLMnAtZDRtckZLTHFDczZGM21wSTQxT0t5WlYxZUdHUjRxT0h1NzdfOXpkdnVFUHdMeUpZLVdKOGhWOTZvbWhn?oc=5",
-   "when": "2026-11-27T15:29+05:30",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeDRPTTl3N1NjVzJkdzdqWDA2Q3pIak9JRDN2OWZMVmxkOENNbGNMUlBpWE5UNGFoQm1SYk5ud0I1M2E3LXpydlctcFFuenVldjRkUFQxRWxMSmNXaTJ3aWNuaU1SMU5NeGl1UXMwRHNtRDE2NXNPOG8ySG1mUFhORTRVN0x3Qk03U1hUR1NLRGZ4VlBHZTN3ZkpQclRaWlBUYVUwNkdoRjVCclVWYjBxaFhsb296cnNydy04dGZmZw?oc=5",
+   "when": "2026-11-28T12:34+05:30",
    "rule": "fraud|forensic|whistleblower|default|resign|steps down|quits|exit of|appoint",
    "trusted": false,
    "stock": {
-    "nse": "GATEWAY",
-    "name": "Gateway Distriparks",
-    "group": "watchlist"
+    "nse": "ARMANFIN",
+    "name": "Arman Financial Services",
+    "group": "holding"
    }
   }
  ],
@@ -661,8 +576,8 @@
  "diagnostics": [
   "BSE scrip list unavailable (HTTPError)",
   "BSE codes taken from bhavcopy 27 Nov",
-  "BSE announcements failed (JSONDecodeError)",
   "BSE announcements failed (HTTPError)",
+  "BSE announcements failed (JSONDecodeError)",
   "BSE announcements failed (ReadTimeout)"
  ]
 }
