@@ -1,121 +1,96 @@
 {
- "generated": "2026-11-29T14:29+05:30",
- "since": "2026-11-28T08:29+05:30",
+ "generated": "2026-11-30T15:38+05:30",
+ "since": "2026-11-29T09:38+05:30",
  "stock_count": 45,
  "health": {
-  "NSE": "ok · 6",
+  "NSE": "ok · 3",
   "BSE": "unavailable",
   "News": "ok · 4"
  },
  "high": [],
- "medium": [],
- "other": [
+ "medium": [
   {
-   "nse": "POWERGRID",
+   "nse": "IEX",
    "exchange": "NSE",
-   "when": "2026-11-28T16:20+05:30",
-   "subject": "General Updates",
-   "detail": "Power Grid Corporation of India Limited has informed the Exchange about Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
-   "link": "https://nsearchives.nseindia.in/corporate/POWERGRID1_28112026162011_BSENSEReg30dt281126_Fine_v1.pdf",
-   "text": "General Updates Power Grid Corporation of India Limited has informed the Exchange about Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
-   "tier": "other",
-   "rule": null,
+   "when": "2026-11-30T12:29+05:30",
+   "subject": "Outcome of Board Meeting",
+   "detail": "Indian Energy Exchange Limited has informed the Exchange regarding Outcome of Board Meeting held on November 30, 2026.",
+   "link": "https://nsearchives.nseindia.in/corporate/IEX_30112026122736_IEX_Intimation_Mineral_Exchange_Formation_301126_signed.pdf",
+   "text": "Outcome of Board Meeting Indian Energy Exchange Limited has informed the Exchange regarding Outcome of Board Meeting held on November 30, 2026.",
+   "tier": "medium",
+   "rule": "board meeting|intimation of board",
    "exchange_set": [
     "NSE"
    ],
    "links": [
     [
      "NSE",
-     "https://nsearchives.nseindia.in/corporate/POWERGRID1_28112026162011_BSENSEReg30dt281126_Fine_v1.pdf"
+     "https://nsearchives.nseindia.in/corporate/IEX_30112026122736_IEX_Intimation_Mineral_Exchange_Formation_301126_signed.pdf"
     ]
    ],
    "stock": {
-    "nse": "POWERGRID",
-    "name": "Power Grid Corporation of India",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "GAIL",
-   "exchange": "NSE",
-   "when": "2026-11-28T13:41+05:30",
-   "subject": "General Updates",
-   "detail": "GAIL (India) Limited has informed the Exchange about Receipt of Communication from Regulatory, Statutory, Enforcement or Judicial authority",
-   "link": "https://nsearchives.nseindia.in/corporate/DEVIKA_28112026134037_Fine_letter.pdf",
-   "text": "General Updates GAIL (India) Limited has informed the Exchange about Receipt of Communication from Regulatory, Statutory, Enforcement or Judicial authority",
-   "tier": "other",
-   "rule": null,
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/DEVIKA_28112026134037_Fine_letter.pdf"
-    ]
-   ],
-   "stock": {
-    "nse": "GAIL",
-    "name": "GAIL (India)",
+    "nse": "IEX",
+    "name": "Indian Energy Exchange",
     "group": "holding"
    }
   }
  ],
- "dropped": 4,
+ "other": [],
+ "dropped": 2,
  "news": [
+  {
+   "nse": "UJJIVANSFB",
+   "title": "RBI approves Carol Furtado extension as Ujjivan SFB interim CEO",
+   "source": "scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ0tqdjI3RlpQOGRGN1paWVpORTV4Mnk1V2FxSndadkx1eWVTc1hEeDFoQWZvRkJZWkd4R3RCQTRFVV9MOUlBOWJGUlVvTkFsc2lqUWxKSGlHZmh3bEFxRGJ6TUxmYkVleHVkMnNXeVR4OERtSkJiQWJYY3YtQ3JaUHNZTXZLcnEyVzEtSXZEZjI3V29OTGVzeU1KQVo0SFY3TDExQ2dWVTNDREZjVnNyZ2J0UnRQNTAyNkNnNm11UQ?oc=5",
+   "when": "2026-11-29T20:06+05:30",
+   "rule": "probe|\\braid|\\bsearch(es)?\\b|\\bED\\b|enforcement directorate|sebi|\\brbi\\b|penalt|\\bfined?\\b|\\bban(s|ned)?\\b|show.?cause|nclt|insolvency",
+   "trusted": false,
+   "stock": {
+    "nse": "UJJIVANSFB",
+    "name": "Ujjivan Small Finance Bank",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "ITC",
+   "title": "ITC shareholders approve final dividend, reappoint Hemant Bhargava",
+   "source": "scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRy1jS2tHNDMyYXkwUW1HNWVPbV9CQ3R6ZE9ja1ltTjMtQ2RpT3A0QUZLdUN0WGRoSkZ4T2hIZEQzYkVhTFlWaDdfWW9XeWd6MU5DMGEwd2FwV2R6SEg0TEgwVnV4TzB6SENyRzU3WUwxY2lRMzhQM1U1UmN1am1tVGx3VUhpOVhGYTBSTkdjdkd0ckNZaDVwZTVXbTVoVW4xRGpzWXVCZHA4Vl9kSjdBbTJ0aU0?oc=5",
+   "when": "2026-11-29T18:33+05:30",
+   "rule": "fraud|forensic|whistleblower|default|resign|steps down|quits|exit of|appoint",
+   "trusted": false,
+   "stock": {
+    "nse": "ITC",
+    "name": "ITC Limited",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "SOLARA",
+   "title": "Solara Active Pharma Sciences appoints Ajit Manocha as CIO",
+   "source": "scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWFV6ZnpQeXJwRU5VWmpGM21ycFF1aE81bmw0NWJXQ1BxNXdWaXM5M0loT01fLUpaMk9udjl1RmVWRGIzZV9DYTQxd2lZOWRxOS1TS1VxcWNsd2FndXZZdF9ya1owX3B5Q2pmR0xrQ2R3bkNzX09xMjRUS3o5VUhiWnRZNUZ1ZGZKaGt1azNacEZRYTBEYlN3SHBUTkRhX0p0MFRaT2Y0cU9HWVJOUnBnRkZ0TUcyUQ?oc=5",
+   "when": "2026-11-29T18:26+05:30",
+   "rule": "fraud|forensic|whistleblower|default|resign|steps down|quits|exit of|appoint",
+   "trusted": false,
+   "stock": {
+    "nse": "SOLARA",
+    "name": "Solara Active Pharma Sciences",
+    "group": "holding"
+   }
+  },
   {
    "nse": "COHANCE",
    "title": "USFDA Concludes Inspection of Cohance Lifesciences' Shamshabad Facility with VAI Status",
    "source": "Medical Dialogues",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQeXFEQWZxRXN3T25OdnJEaXRZNWdkY3FBWk03ZkdENkdaeFVPd1ZtS3JYTFJlS3daN2RPSmdFeWJ4TzlBZFYzb3VPSGgzaFprUDhiOUE0V3o3SWpuSE95aTBQb1psRktTTXE0YkhMbUV4Uzd5c3hBeE9RVnpoVS1NeGRsRmJGTjFnbUpvYW1DZTJwelIxZmU4amVYRXlPMFpjbEMzTjIzYnhLbktyRzRDRlljV2FEcGY5dWhzX3hXdmRza2xjbm1fc09KZ0ZYRExGSlVCYjRxM0drUllHdFhN0gHfAUFVX3lxTFB5cURBZnFFc3dPbk52ckRpdFk1Z2RjcUFaTTdmR0Q2R1p4VU93Vm1LclhMUmVLd1o3ZE9KZ0V5YnhPOUFkVjNvdU9IaDNoWmtQOGI5QTRXejdJam5IT3lpMFBvWmxGS1NNcTRiSExtRXhTN3lzeEF4T1FWemhVLU14ZGxGYkZOMWdtSm9hbUNlMnB6UjFmZThqZVhFeU8wWmNsQzNOMjNieEtuS3JHNENGWWNXYURwZjl1aHNfeFd2ZHNrbGNubV9zT0pnRlhETEZKVUJiNHEzR2tSWUd0WE0?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZjFTMTlZLVRjRjJqa1g2aG5qOTdhMVBrcHk5YUJjYXRRSVlDLVE2YmZGa2hENzJ1cXlOMHZuYmhHYXZDR29oazJLSnFxcktzNm5yM3BJenp4Mko0bk1NaXBka2QyMS0xNkMwSjhac1R2dHBLT2J5TVhuUjJiakctUW44LWhodHg1eUNudkRuUWh3Z3J0Vjc1LUlYNXh6akNRdVZQM3JkajlmNkdkTldJeWcyT2I3T3dVODd3dWJIUFFpRHdzbnZIVklYdHVGS0kzVUw2Q3dGSWZOZ9IB3wFBVV95cUxQeXFEQWZxRXN3T25OdnJEaXRZNWdkY3FBWk03ZkdENkdaeFVPd1ZtS3JYTFJlS3daN2RPSmdFeWJ4TzlBZFYzb3VPSGgzaFprUDhiOUE0V3o3SWpuSE95aTBQb1psRktTTXE0YkhMbUV4Uzd5c3hBeE9RVnpoVS1NeGRsRmJGTjFnbUpvYW1DZTJwelIxZmU4amVYRXlPMFpjbEMzTjIzYnhLbktyRzRDRlljV2FEcGY5dWhzX3hXdmRza2xjbm1fc09KZ0ZYRExGSlVCYjRxM0drUllHdFhN?oc=5",
    "when": "2026-11-29T11:15+05:30",
    "rule": "usfda|warning letter|form 483|import alert",
    "trusted": false,
    "stock": {
     "nse": "COHANCE",
     "name": "Cohance Lifesciences",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "POWERGRID",
-   "title": "Power Grid Corporation NSE:POWERGRID Fine for Board Compliance",
-   "source": "Kalkine India",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMFFva3FyUDJLczVjVzkxbjkwd1pDb1VuVnVxUnR5akJnV1Z4b2NjY2ROVEV1MVh5MzItblVLZVpaeXUxRERDMjNHaEduSUx0TnlhZ1hpZjJHcFhNaWExVXk3YWs5TU9nemtSeWdLT19OLWRWZzI1WU9FOVZmT21QLXJkLVFDcGV4dFpXWFpVTGRsZGl2bklibXRvb1dwU0FPMm4xQWhVWTVvUUk1Nm8wVWVacF9TSHpEaEp6TVIwdENNVDRJeUE?oc=5",
-   "when": "2026-11-28T16:20+05:30",
-   "rule": "probe|\\braid|\\bsearch(es)?\\b|\\bED\\b|enforcement directorate|sebi|\\brbi\\b|penalt|\\bfined?\\b|\\bban(s|ned)?\\b|show.?cause|nclt|insolvency",
-   "trusted": false,
-   "stock": {
-    "nse": "POWERGRID",
-    "name": "Power Grid Corporation of India",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "GAIL",
-   "title": "GAIL India NSE:GAIL Fined for SEBI LODR Board Compliance",
-   "source": "Kalkine India",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZ0pWUENiQmdTd1RZSU55UnY4a2dfY29qVUNvUFNYdWNqT1lSUGFPZ1JRV2RFSlJENzBjbHFnZ2VETWN3U0N5blhwejBQbnl3N2ozS0hFY0piblN3YTQ5UXhqT0gxLUtHSkg4bXJjM1Z1RUhHVUFMNGQ4TnBrWXl2bFFwbGZ4TGU4LUFYUDlqNllTVm1RS1ZRcUNXeThvSEd5T1JCTVJOMWZObzI3R0tMSWMta2x5c29S?oc=5",
-   "when": "2026-11-28T13:41+05:30",
-   "rule": "probe|\\braid|\\bsearch(es)?\\b|\\bED\\b|enforcement directorate|sebi|\\brbi\\b|penalt|\\bfined?\\b|\\bban(s|ned)?\\b|show.?cause|nclt|insolvency",
-   "trusted": false,
-   "stock": {
-    "nse": "GAIL",
-    "name": "GAIL (India)",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "ARMANFIN",
-   "title": "Arman Financial Services AGM passes all resolutions; director re-appointed",
-   "source": "scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeDRPTTl3N1NjVzJkdzdqWDA2Q3pIak9JRDN2OWZMVmxkOENNbGNMUlBpWE5UNGFoQm1SYk5ud0I1M2E3LXpydlctcFFuenVldjRkUFQxRWxMSmNXaTJ3aWNuaU1SMU5NeGl1UXMwRHNtRDE2NXNPOG8ySG1mUFhORTRVN0x3Qk03U1hUR1NLRGZ4VlBHZTN3ZkpQclRaWlBUYVUwNkdoRjVCclVWYjBxaFhsb296cnNydy04dGZmZw?oc=5",
-   "when": "2026-11-28T12:34+05:30",
-   "rule": "fraud|forensic|whistleblower|default|resign|steps down|quits|exit of|appoint",
-   "trusted": false,
-   "stock": {
-    "nse": "ARMANFIN",
-    "name": "Arman Financial Services",
     "group": "holding"
    }
   }
@@ -576,8 +551,8 @@
  "diagnostics": [
   "BSE scrip list unavailable (HTTPError)",
   "BSE codes taken from bhavcopy 27 Nov",
-  "BSE announcements failed (HTTPError)",
   "BSE announcements failed (JSONDecodeError)",
+  "BSE announcements failed (HTTPError)",
   "BSE announcements failed (ReadTimeout)"
  ]
 }
