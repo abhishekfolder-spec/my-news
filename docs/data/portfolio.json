@@ -1,21 +1,46 @@
 {
- "generated": "2026-12-01T23:12+05:30",
- "since": "2026-11-30T14:38+05:30",
+ "generated": "2026-12-03T04:28+05:30",
+ "since": "2026-12-01T22:12+05:30",
  "stock_count": 45,
  "health": {
-  "NSE": "ok · 32",
+  "NSE": "ok · 16",
   "BSE": "unavailable",
-  "News": "ok · 12"
+  "News": "ok · 7"
  },
  "high": [
   {
-   "nse": "POWERGRID",
+   "nse": "JUBLINGREA",
    "exchange": "NSE",
-   "when": "2026-12-01T13:26+05:30",
-   "subject": "Cessation",
-   "detail": "Power Grid Corporation of India Limited has informed the Exchange regarding Cessation of Mr Naveen Srivastava as Director (Operations) of the company",
-   "link": "https://nsearchives.nseindia.in/corporate/POWERGRID1_01122026132556_Superannuation_v1.pdf",
-   "text": "Cessation Power Grid Corporation of India Limited has informed the Exchange regarding Cessation of Mr Naveen Srivastava as Director (Operations) of the company",
+   "when": "2026-12-02T18:08+05:30",
+   "subject": "Issue of Securities",
+   "detail": "Jubilant Ingrevia Limited has informed the Exchange about issue of Securities",
+   "link": "https://nsearchives.nseindia.in/corporate/JUBLINGREA_02122026180811_Intimation_of_Issue_of_CP.pdf",
+   "text": "Issue of Securities Jubilant Ingrevia Limited has informed the Exchange about issue of Securities",
+   "tier": "high",
+   "rule": "fund ?rais|raising of funds|issue of (equity|securities)",
+   "exchange_set": [
+    "NSE"
+   ],
+   "links": [
+    [
+     "NSE",
+     "https://nsearchives.nseindia.in/corporate/JUBLINGREA_02122026180811_Intimation_of_Issue_of_CP.pdf"
+    ]
+   ],
+   "stock": {
+    "nse": "JUBLINGREA",
+    "name": "Jubilant Ingrevia",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "EQUITASBNK",
+   "exchange": "NSE",
+   "when": "2026-12-02T13:54+05:30",
+   "subject": "Resignation of Director/KMP/SMP",
+   "detail": "Equitas Small Finance Bank Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+   "link": "https://nsearchives.nseindia.in/corporate/EQUITASBNK_ROID_105491_KMP_Doc.zip",
+   "text": "Resignation of Director/KMP/SMP Equitas Small Finance Bank Limited has informed the Exchange about Resignation of Director/KMP/SMP",
    "tier": "high",
    "rule": "resignation|cessation|appointment of .{0,60}(\\bmd\\b|\\bceo\\b|\\bcfo\\b|managing director|chief executive|chief financial|whole[- ]time)",
    "exchange_set": [
@@ -24,23 +49,23 @@
    "links": [
     [
      "NSE",
-     "https://nsearchives.nseindia.in/corporate/POWERGRID1_01122026132556_Superannuation_v1.pdf"
+     "https://nsearchives.nseindia.in/corporate/EQUITASBNK_ROID_105491_KMP_Doc.zip"
     ]
    ],
    "stock": {
-    "nse": "POWERGRID",
-    "name": "Power Grid Corporation of India",
+    "nse": "EQUITASBNK",
+    "name": "Equitas Small Finance Bank",
     "group": "holding"
    }
   },
   {
-   "nse": "BSE",
+   "nse": "EQUITASBNK",
    "exchange": "NSE",
-   "when": "2026-12-01T12:42+05:30",
-   "subject": "Change in Management",
-   "detail": "BSE Limited has informed the Exchange about resignation and re-designation of Shri Vivek Jain (Key Management Personnel & Senior Management)",
-   "link": "https://nsearchives.nseindia.in/corporate/BSE1_01122026124142_NSEintimation.pdf",
-   "text": "Change in Management BSE Limited has informed the Exchange about resignation and re-designation of Shri Vivek Jain (Key Management Personnel & Senior Management)",
+   "when": "2026-12-02T13:20+05:30",
+   "subject": "Resignation of Director/KMP/SMP",
+   "detail": "Equitas Small Finance Bank Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+   "link": "https://nsearchives.nseindia.in/corporate/EQUITASBNK_ROID_105490_KMP_Doc.zip",
+   "text": "Resignation of Director/KMP/SMP Equitas Small Finance Bank Limited has informed the Exchange about Resignation of Director/KMP/SMP",
    "tier": "high",
    "rule": "resignation|cessation|appointment of .{0,60}(\\bmd\\b|\\bceo\\b|\\bcfo\\b|managing director|chief executive|chief financial|whole[- ]time)",
    "exchange_set": [
@@ -49,48 +74,23 @@
    "links": [
     [
      "NSE",
-     "https://nsearchives.nseindia.in/corporate/BSE1_01122026124142_NSEintimation.pdf"
+     "https://nsearchives.nseindia.in/corporate/EQUITASBNK_ROID_105490_KMP_Doc.zip"
     ]
    ],
    "stock": {
-    "nse": "BSE",
-    "name": "BSE Limited",
+    "nse": "EQUITASBNK",
+    "name": "Equitas Small Finance Bank",
     "group": "holding"
    }
   },
   {
-   "nse": "BANKINDIA",
+   "nse": "EQUITASBNK",
    "exchange": "NSE",
-   "when": "2026-12-01T12:17+05:30",
-   "subject": "Credit Rating",
-   "detail": "Bank Of India has informed the Exchange about Credit Rating",
-   "link": "https://nsearchives.nseindia.in/corporate/BANKINDIA2_01122026121726_pressrelease_infomerics.pdf",
-   "text": "Credit Rating Bank Of India has informed the Exchange about Credit Rating",
-   "tier": "high",
-   "rule": "credit rating|rating (action|revis|downgrad|upgrad|reaffirm)",
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/BANKINDIA2_01122026121726_pressrelease_infomerics.pdf"
-    ]
-   ],
-   "stock": {
-    "nse": "BANKINDIA",
-    "name": "Bank of India",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "POWERGRID",
-   "exchange": "NSE",
-   "when": "2026-11-30T19:13+05:30",
-   "subject": "Change in Management",
-   "detail": "Power Grid Corporation of India Limited has informed the Exchange about change in Senior Management (Cessation)",
-   "link": "https://nsearchives.nseindia.in/corporate/POWERGRID1_30112026191313_BSENSEReg30dt30112026v1.pdf",
-   "text": "Change in Management Power Grid Corporation of India Limited has informed the Exchange about change in Senior Management (Cessation)",
+   "when": "2026-12-02T12:01+05:30",
+   "subject": "Resignation",
+   "detail": "Equitas Small Finance Bank Limited has informed the Exchange regarding Resignation of Mr Murali Vaidyanathan as Country Head-Branch Banking &Liabilities of the company",
+   "link": "https://nsearchives.nseindia.in/corporate/EQUITASBNK_02122026120059_CIM_sd.pdf",
+   "text": "Resignation Equitas Small Finance Bank Limited has informed the Exchange regarding Resignation of Mr Murali Vaidyanathan as Country Head-Branch Banking &Liabilities of the company",
    "tier": "high",
    "rule": "resignation|cessation|appointment of .{0,60}(\\bmd\\b|\\bceo\\b|\\bcfo\\b|managing director|chief executive|chief financial|whole[- ]time)",
    "exchange_set": [
@@ -99,100 +99,25 @@
    "links": [
     [
      "NSE",
-     "https://nsearchives.nseindia.in/corporate/POWERGRID1_30112026191313_BSENSEReg30dt30112026v1.pdf"
+     "https://nsearchives.nseindia.in/corporate/EQUITASBNK_02122026120059_CIM_sd.pdf"
     ]
    ],
    "stock": {
-    "nse": "POWERGRID",
-    "name": "Power Grid Corporation of India",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "SATIN",
-   "exchange": "NSE",
-   "when": "2026-11-30T18:39+05:30",
-   "subject": "Credit Rating",
-   "detail": "Satin Creditcare Network Limited has informed the Exchange about Credit Rating",
-   "link": "https://nsearchives.nseindia.in/corporate/SATIN_30112026183748_SCNL_Intimation.pdf",
-   "text": "Credit Rating Satin Creditcare Network Limited has informed the Exchange about Credit Rating",
-   "tier": "high",
-   "rule": "credit rating|rating (action|revis|downgrad|upgrad|reaffirm)",
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/SATIN_30112026183748_SCNL_Intimation.pdf"
-    ]
-   ],
-   "stock": {
-    "nse": "SATIN",
-    "name": "Satin Creditcare Network",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "BANKINDIA",
-   "exchange": "NSE",
-   "when": "2026-11-30T16:22+05:30",
-   "subject": "Credit Rating- New",
-   "detail": "Bank Of India has informed the Exchange about Credit Rating- New",
-   "link": "https://nsearchives.nseindia.in/corporate/BANKINDIA2_30112026161939_issuer_infomerics.pdf",
-   "text": "Credit Rating- New Bank Of India has informed the Exchange about Credit Rating- New",
-   "tier": "high",
-   "rule": "credit rating|rating (action|revis|downgrad|upgrad|reaffirm)",
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/BANKINDIA2_30112026161939_issuer_infomerics.pdf"
-    ]
-   ],
-   "stock": {
-    "nse": "BANKINDIA",
-    "name": "Bank of India",
+    "nse": "EQUITASBNK",
+    "name": "Equitas Small Finance Bank",
     "group": "holding"
    }
   }
  ],
  "medium": [
   {
-   "nse": "UGROCAP",
+   "nse": "TEJASNET",
    "exchange": "NSE",
-   "when": "2026-12-01T18:14+05:30",
-   "subject": "General Updates",
-   "detail": "Update on joining of Company Secretary and Compliance Officer (KMP)",
-   "link": "https://nsearchives.nseindia.in/corporate/UGROCAP_01122026181413_IntimationofCS.pdf",
-   "text": "General Updates Update on joining of Company Secretary and Compliance Officer (KMP)",
-   "tier": "medium",
-   "rule": "company secretary|compliance officer",
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/UGROCAP_01122026181413_IntimationofCS.pdf"
-    ]
-   ],
-   "stock": {
-    "nse": "UGROCAP",
-    "name": "Ugro Capital",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "GATEWAY",
-   "exchange": "NSE",
-   "when": "2026-12-01T09:30+05:30",
+   "when": "2026-12-02T13:20+05:30",
    "subject": "Press Release",
-   "detail": "Gateway Distriparks Limited has informed the Exchange regarding a press release dated December 01, 2026, titled \"Gateway Distriparks to start EXIM Rail Operations at MMLP New Ankleshwar \".",
-   "link": "https://nsearchives.nseindia.in/corporate/GATEWAY_01122026093043_PRMMLP.pdf",
-   "text": "Press Release Gateway Distriparks Limited has informed the Exchange regarding a press release dated December 01, 2026, titled \"Gateway Distriparks to start EXIM Rail Operations at MMLP New Ankleshwar \".",
+   "detail": "Tejas Networks Limited has informed the Exchange regarding a press release dated December 02, 2026, titled \"Tejas Networks High-Capacity Optical Transport Solution Goes Live on Telecom Egypt Network \".",
+   "link": "https://nsearchives.nseindia.in/corporate/TEJASNET_02122026132025_PressRelease.pdf",
+   "text": "Press Release Tejas Networks Limited has informed the Exchange regarding a press release dated December 02, 2026, titled \"Tejas Networks High-Capacity Optical Transport Solution Goes Live on Telecom Egypt Network \".",
    "tier": "medium",
    "rule": "press release|media release",
    "exchange_set": [
@@ -201,175 +126,25 @@
    "links": [
     [
      "NSE",
-     "https://nsearchives.nseindia.in/corporate/GATEWAY_01122026093043_PRMMLP.pdf"
+     "https://nsearchives.nseindia.in/corporate/TEJASNET_02122026132025_PressRelease.pdf"
     ]
    ],
    "stock": {
-    "nse": "GATEWAY",
-    "name": "Gateway Distriparks",
-    "group": "watchlist"
-   }
-  },
-  {
-   "nse": "POWERGRID",
-   "exchange": "NSE",
-   "when": "2026-11-30T20:46+05:30",
-   "subject": "Outcome of Board Meeting",
-   "detail": "Power Grid Corporation of India Limited has informed the Exchange regarding Outcome of Board Meeting held on November 30, 2026.",
-   "link": "https://nsearchives.nseindia.in/corporate/POWERGRID1_30112026204617_Signed.pdf",
-   "text": "Outcome of Board Meeting Power Grid Corporation of India Limited has informed the Exchange regarding Outcome of Board Meeting held on November 30, 2026.",
-   "tier": "medium",
-   "rule": "board meeting|intimation of board",
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/POWERGRID1_30112026204617_Signed.pdf"
-    ]
-   ],
-   "stock": {
-    "nse": "POWERGRID",
-    "name": "Power Grid Corporation of India",
+    "nse": "TEJASNET",
+    "name": "Tejas Networks",
     "group": "holding"
    }
   }
  ],
  "other": [
   {
-   "nse": "TEJASNET",
+   "nse": "BSE",
    "exchange": "NSE",
-   "when": "2026-12-01T15:39+05:30",
-   "subject": "News Verification",
-   "detail": "The Exchange has sought clarification from Tejas Networks Limited with respect to recent news item captioned Tejas Networks shares rise 3% as Tata Sons plans fresh capital infusion; stock down 10% in 2026. The response from the Company is attached.",
-   "link": "https://nsearchives.nseindia.in/corporate/TEJASNET_01122026153856_Clarification_on_news_item.pdf",
-   "text": "News Verification The Exchange has sought clarification from Tejas Networks Limited with respect to recent news item captioned Tejas Networks shares rise 3% as Tata Sons plans fresh capital infusion; stock down 10% in 2026. The response from the Company is attached.",
-   "tier": "other",
-   "rule": null,
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/TEJASNET_01122026153856_Clarification_on_news_item.pdf"
-    ]
-   ],
-   "stock": {
-    "nse": "TEJASNET",
-    "name": "Tejas Networks",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "TEJASNET",
-   "exchange": "NSE",
-   "when": "2026-12-01T15:07+05:30",
-   "subject": "Rumour Verification - Regulation 30(11)",
-   "detail": "Tejas Networks Limited has informed the Exchange about Rumour Verification - Regulation 30(11) regarding Clarification on News Item.",
-   "link": "https://nsearchives.nseindia.in/corporate/TEJASNET_01122026150712_Clarification_on_news_item.pdf",
-   "text": "Rumour Verification - Regulation 30(11) Tejas Networks Limited has informed the Exchange about Rumour Verification - Regulation 30(11) regarding Clarification on News Item.",
-   "tier": "other",
-   "rule": null,
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/TEJASNET_01122026150712_Clarification_on_news_item.pdf"
-    ]
-   ],
-   "stock": {
-    "nse": "TEJASNET",
-    "name": "Tejas Networks",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "TEJASNET",
-   "exchange": "NSE",
-   "when": "2026-12-01T13:00+05:30",
-   "subject": "News Verification",
-   "detail": "The Exchange has sought clarification from Tejas Networks Limited with respect to recent news item captioned Tejas Networks shares rise 3% as Tata Sons plans fresh capital infusion; stock down 10% in 2026. The response from the Company is awaited.",
-   "link": "-",
-   "text": "News Verification The Exchange has sought clarification from Tejas Networks Limited with respect to recent news item captioned Tejas Networks shares rise 3% as Tata Sons plans fresh capital infusion; stock down 10% in 2026. The response from the Company is awaited.",
-   "tier": "other",
-   "rule": null,
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "-"
-    ]
-   ],
-   "stock": {
-    "nse": "TEJASNET",
-    "name": "Tejas Networks",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "UGROCAP",
-   "exchange": "NSE",
-   "when": "2026-11-30T19:57+05:30",
-   "subject": "Allotment of Securities",
-   "detail": "Ugro Capital Limited has informed the Exchange regarding allotment of 75000 Non-Convertible Debentures on November 30, 2026",
-   "link": "https://nsearchives.nseindia.in/corporate/UGROCAP_30112026195510_Allotment.pdf",
-   "text": "Allotment of Securities Ugro Capital Limited has informed the Exchange regarding allotment of 75000 Non-Convertible Debentures on November 30, 2026",
-   "tier": "other",
-   "rule": null,
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/UGROCAP_30112026195510_Allotment.pdf"
-    ]
-   ],
-   "stock": {
-    "nse": "UGROCAP",
-    "name": "Ugro Capital",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "UJJIVANSFB",
-   "exchange": "NSE",
-   "when": "2026-11-30T18:59+05:30",
-   "subject": "General Updates",
-   "detail": "Ujjivan Small Finance Bank Limited has informed the Exchange about Direct assignment transaction second tranche",
-   "link": "https://nsearchives.nseindia.in/corporate/UJJIVANBANK_30112026185936_124_Intimation_DA_Transaction_30112026.pdf",
-   "text": "General Updates Ujjivan Small Finance Bank Limited has informed the Exchange about Direct assignment transaction second tranche",
-   "tier": "other",
-   "rule": null,
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/UJJIVANBANK_30112026185936_124_Intimation_DA_Transaction_30112026.pdf"
-    ]
-   ],
-   "stock": {
-    "nse": "UJJIVANSFB",
-    "name": "Ujjivan Small Finance Bank",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "ROUTE",
-   "exchange": "NSE",
-   "when": "2026-11-30T16:06+05:30",
+   "when": "2026-12-02T17:29+05:30",
    "subject": "Updates",
-   "detail": "ROUTE MOBILE LIMITED has informed the Exchange regarding 'Intimation regarding the change in the address of the Corporate Office of the Registrar to an Issue and Share Transfer Agent'.",
-   "link": "https://nsearchives.nseindia.in/corporate/ROUTE_30112026160555_SEIntimationAddressRTA30112026.pdf",
-   "text": "Updates ROUTE MOBILE LIMITED has informed the Exchange regarding 'Intimation regarding the change in the address of the Corporate Office of the Registrar to an Issue and Share Transfer Agent'.",
+   "detail": "BSE Limited has informed the Exchange regarding 'SEBI Approval for Launch of Derivative Contracts on MSCI BSE India Index'.",
+   "link": "https://nsearchives.nseindia.in/corporate/BSE1_02122026172921_NSEIntimation.pdf",
+   "text": "Updates BSE Limited has informed the Exchange regarding 'SEBI Approval for Launch of Derivative Contracts on MSCI BSE India Index'.",
    "tier": "other",
    "rule": null,
    "exchange_set": [
@@ -378,18 +153,88 @@
    "links": [
     [
      "NSE",
-     "https://nsearchives.nseindia.in/corporate/ROUTE_30112026160555_SEIntimationAddressRTA30112026.pdf"
+     "https://nsearchives.nseindia.in/corporate/BSE1_02122026172921_NSEIntimation.pdf"
     ]
    ],
    "stock": {
-    "nse": "ROUTE",
-    "name": "Route Mobile",
+    "nse": "BSE",
+    "name": "BSE Limited",
     "group": "holding"
    }
   }
  ],
- "dropped": 17,
+ "dropped": 10,
  "news": [
+  {
+   "nse": "ITC",
+   "title": "CCI Approves ITC Infotech's Acquisition of Happiest Minds",
+   "source": "Rediff MoneyWiz",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeVgzdm16QlZVQ1d5c3BQZ256Q0k3U294eHZUellCck5YMzhUSzJFajFKUkhGM0xEUkhKNVlQREZGeUtKM0N1WTRWaXBKaFMzVnlKdm8wVTk1em5RYllyb2E2WW95S1pnWDBNV2k1RV9BaFZMcDE4YTlIenRMX3IyR2xZOHJaSkJlRlRKS00xWWZYYVNTRkY2MjVIYThHQmpla2hYalJVN2dGT0xsOGfSAbMBQVVfeXFMTWFSUzJPMElrVWMwTHlEc01sZFJodC01blZCQ1VtSTNNRGVqQ3VVWE1NQVFTWVI4NUZxbGpVcXkyNlBCcUJvU25Nai15VWNva2laUGNnb3ZVY1dva3ZvNzhKNWt2Q0htTEJNQ2FURGdoZmpFa1JxQ01nWXJ5QXRoOHZWalhraTY5X2JheGphOTdDcU5rSGNtcWdKUGs0OTBBSHNlS1g3dHVBODlwdDNEMDFIWHc?oc=5",
+   "when": "2026-12-02T21:46+05:30",
+   "rule": "acqui|merger|demerger|stake sale|stake buy|block deal|bulk deal|open offer|ofs|qip|fund ?rais|preferential",
+   "trusted": false,
+   "stock": {
+    "nse": "ITC",
+    "name": "ITC Limited",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "TEJASNET",
+   "title": "Tejas Networks powers Telecom Egypt's optical transport upgrade",
+   "source": "Telecompaper",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZExyMTNrM2R3dExXOEhHRE0wZjdKanpnRER6YzNzeWhjWWwtNk9ZRnFaMmNjbzRlNG4wOWlXeHhrcTcwUDk2bnlmRzFTMm5yNkJUZmlGYzRjSUFDQzJFOGUyQUMyQzF5SWd3dW51QVRkSGZ5WnhuWDk1cXNMQWdMemRjT052em1SakZjYU85S3pzbDQ1VnVrRnZFLVQ2Wk1scHprbWJldXc?oc=5",
+   "when": "2026-12-02T21:31+05:30",
+   "rule": "downgrad|upgrad|rating|crisil|icra|care ratings|india ratings|moody|fitch",
+   "trusted": false,
+   "stock": {
+    "nse": "TEJASNET",
+    "name": "Tejas Networks",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "TEJASNET",
+   "title": "Tejas Networks' High-Capacity Optical Transport Solution Goes Live on Telecom Egypt Network",
+   "source": "TMCnet",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRjA3R3VSSHN6blllaXZjaERmYkVnQTVpa1F1OGNjcDNweTIwdVUzcVhHX193XzlTWGRwa1E5SW9LYWZ2dk1uUmF5M0RHU3otcU5PWVVfaWZ1NERUNVFLaXFtdVBINkZUNVUxcXJQY0ZkU1ptcjJmemRNUkw0QVZLV1hIYWpsT1h2WEJDWmZCVUl2Rl9aTXpmbmYwRzk5clVhb3VWbTQ5TVFESXJPZDBjd3hqc0M3aENw?oc=5",
+   "when": "2026-12-02T21:06+05:30",
+   "rule": "guidance|outlook|plant|capacity|expansion|shutdown|fire|strike|recall",
+   "trusted": false,
+   "stock": {
+    "nse": "TEJASNET",
+    "name": "Tejas Networks",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "BANKINDIA",
+   "title": "HDFC Bank, Bank of India: NIFTY Bank, PSU Bank decline ahead of RBI policy; what Bernstein said on banking stocks",
+   "source": "Dailyhunt",
+   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNcHNtR3lETFpoSGZsOVg4dEk1X1NGcFJyY0p0LUJ2NnNlQ3NZRmdITW1rcFMyNDR3SWpfTDNncWl4RVFISE1yN1VMZkdabHh3dU5waHZQSkRRQkU3VFdqTkt4MDQ3czFmN1hyRzRqdkpkR0p1eHpGTG5EZUUyRU5icVRpb3YzcHZxdUhGUEJsZ3lYQ3M4a25qN0ZpTmdxRkYydFdKQzRPQUdNcWFjQk9JMWFpVnJ6a2dvYzJHS0NIT0VmMEFFVE1jYUlsNVF4ekkta1p5RWcxSVZFbGNhS0ppVkpNV2RrZl9kaEFoSWxWdE10TDEwN2hTaFp2NTJKTjhBUTlhRngtZnRhalA1d0V2MC1hbm1PMGZ6bWc?oc=5",
+   "when": "2026-12-02T20:03+05:30",
+   "rule": "probe|\\braid|\\bsearch(es)?\\b|\\bED\\b|enforcement directorate|sebi|\\brbi\\b|penalt|\\bfined?\\b|\\bban(s|ned)?\\b|show.?cause|nclt|insolvency",
+   "trusted": false,
+   "stock": {
+    "nse": "BANKINDIA",
+    "name": "Bank of India",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "EQUITASBNK",
+   "title": "Equitas Small Finance Bank (NSE:EQUITASBNK): Who Has Resigned From Senior Management?",
+   "source": "Kalkine India",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVmtubzhhQTAzMmlMYndmRmNmYXZTLTJSaGliZDNiS0FxQ3JtTzIwcmxmRjNKd0dHT3J3cy13MjQtNl9HT28wcU5wQXNIYjVtUjlBenZsX0Fsc1piYmkzbldwOF9QdTRnN0UwbXp4SVJEeHY5MG5RZlhVS3JheG1QY1FFY04zZkNSa2k5Slh4cThTU2lwcVhrLUhReXF4VlYtMm55NS1wY2M0S3ZSTmx3YTNNQ29EbjhwWFpyRXA5QUMzSkhKaDdB?oc=5",
+   "when": "2026-12-02T12:01+05:30",
+   "rule": "fraud|forensic|whistleblower|default|resign|steps down|quits|exit of|appoint",
+   "trusted": false,
+   "stock": {
+    "nse": "EQUITASBNK",
+    "name": "Equitas Small Finance Bank",
+    "group": "holding"
+   }
+  },
   {
    "nse": "UGROCAP",
    "title": "Ugro Capital appoints Chandrakant Bhagwat as company secretary",
@@ -409,152 +254,12 @@
    "title": "Arman Financial promoter Ritaben Patel acquires 3.98 lakh shares via transmission",
    "source": "scanx.trade",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYjFtSW5rTGhyOWFKUUdVMnV1QVRXVHdFcE5kMm02aDRVLXZ6cFlTZEsyRnhVd1ZORmhOVXdPZWhUbS1SeFNsWXVKSjNsTkNRR19CNUx0RU5aU1U2bVg4Z0pmNGZxWGNHLU9mUzVyUFNCeTU4RndmNHRFWVVnQnBzbFBYdm4xNmxYaGphQ1U4OEtqNERuX3lNUkhNU0VJTWpPc2xhaF9RMkluUFNOQVhXV053RDJKbnRzSlRHbUxJdTNmdXM?oc=5",
-   "when": "2026-12-01T17:56+05:30",
+   "when": "2026-12-01T18:01+05:30",
    "rule": "acqui|merger|demerger|stake sale|stake buy|block deal|bulk deal|open offer|ofs|qip|fund ?rais|preferential",
    "trusted": false,
    "stock": {
     "nse": "ARMANFIN",
     "name": "Arman Financial Services",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "COHANCE",
-   "title": "Cohance Lifesciences receives ESG rating of 64 from NSE Sustainability Ratings and Analytics",
-   "source": "Business Upturn",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbkdYZFdaQXQzWHdJU3d2azlVNkl5UVBiZTh4VkpCY3NOeWl3ODV6R2RYclFHS1pSQUlSNWxjUXpMdjQtRkJVWkhwX1lMT2FKLTdGdXF6bE4zcElqSjhQWjhaQnFVSVItSk9Pa0NhRmRkWktDWDZqR1BLbUdxQU5Cc0RsSjRvSzM5cnFrdWt2MGFJZkdmQ0kzeEpXLURlY2wwRm50YTZUX0hxNXQ4Zm1zV2dCenc0OTlfN2NWclpjV3FfZGlNWndLQg?oc=5",
-   "when": "2026-12-01T16:18+05:30",
-   "rule": "downgrad|upgrad|rating|crisil|icra|care ratings|india ratings|moody|fitch",
-   "trusted": false,
-   "stock": {
-    "nse": "COHANCE",
-    "name": "Cohance Lifesciences",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "GATEWAY",
-   "title": "Gateway Distriparks targets 3,000 containers a month at Ankleshwar as rail expansion gathers pace",
-   "source": "CNBC TV18",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQM1NVRFVGX1hKSnRCZHp4WXh2TlB2RE81ZTExTzV6dXViUW02anljU0dtMFk3Nk1aNFpoQ29FOFVQaGdWbS1rUHZsZWFyNWl1MFBQcVJPb0hvUmxRZEdYR2ZmSmVmT3ZGOWg5QWdBZWFndEJfVE1FSjh1S1FFd0pEYnVpaHdhcThHbzl2YUZkMkpsZ1VmZE1IOHNfaWp2ODRmMmRkUjlNdFN3djFNUzg5cTIwUlpPSndTQWl0Z1hDc251a1llZTYxajV3cG9Gd9IB0wFBVV95cUxQQ2Y1V2haQzhoOTVVdUFjR1ByWlZUWmRibzVwd2o4UkhYQS1vbkNOTzdBSjE5c2FqTlIydzZKTDVnQWZlOFNObDVlUXRRMFRRaGVsRFdoc0pwNXhEMlpVQmc4MldwSDRrbW1XcWlBNnlTdEprTDdkdERqUlJReDhoSnB2eGdCdzVNUzctbHB6dU5PRmhpLTcyckE3elhGeDJtUE81S3FUVFVTNUF4ZTk1Nk5kYWY3ZDVZWTFDUDI0Z2labjhOeEtZYUhKb1VuWVdnX1Nz?oc=5",
-   "when": "2026-12-01T14:21+05:30",
-   "rule": "guidance|outlook|plant|capacity|expansion|shutdown|fire|strike|recall",
-   "trusted": true,
-   "stock": {
-    "nse": "GATEWAY",
-    "name": "Gateway Distriparks",
-    "group": "watchlist"
-   }
-  },
-  {
-   "nse": "BANKINDIA",
-   "title": "Bank of India IVR AAA/Stable Rating Assigned by Infomerics",
-   "source": "Kalkine India",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeWVKNDVka3ZQOUxYWDlqVm5yVjRhZDRieEpEbzMwRzNTRTAyazFhT3dQYklRQlZiM0RWV3FTVjd4c0pVa1lnbkU4VldNVTdrZGxOMGZxQV9NYkNKWjBIOXZXenp5eHdpekhFSVYxS1BvRHd4UGM1ZnByWmNuYWFqcVNTRUpxSEY2bTB3UnI4SGV0bm1wY1p5emo3bkplWEFaSFJfMzRQLXVsS2ZONGRzLTRsYkJnMGxxQkZTNWl3?oc=5",
-   "when": "2026-12-01T12:17+05:30",
-   "rule": "downgrad|upgrad|rating|crisil|icra|care ratings|india ratings|moody|fitch",
-   "trusted": false,
-   "stock": {
-    "nse": "BANKINDIA",
-    "name": "Bank of India",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "EQUITASBNK",
-   "title": "Equitas Small Finance Bank receives ESG score of 69 from NSE Sustainability Ratings",
-   "source": "Business Upturn",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRmpnQmNuWV9sOE0xVHNIV19INXlRX0NSRkc0cTRYel83RWM3WVNldURLZ1p4a3hORUlvQWEzMFdxcnZkRXNXam8xTVNBZ09BeE9fYWZKaVJKWDRUQ0VFbWlSOXl4eWxwcTdpSlVVQ0pIUGtPM0NtMFc0akNYdUpKTUZYamVmQ2ZYdGE1OWlGOWZJUzBfVlJvNU9VVDdSbE5MbFdxbXBwcFdZWUFLeTE1MXo1c3pOSHVqNXBrOA?oc=5",
-   "when": "2026-12-01T11:36+05:30",
-   "rule": "downgrad|upgrad|rating|crisil|icra|care ratings|india ratings|moody|fitch",
-   "trusted": false,
-   "stock": {
-    "nse": "EQUITASBNK",
-    "name": "Equitas Small Finance Bank",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "ITC",
-   "title": "ITC shares log highest ever monthly gain in November, analysts decode outlook",
-   "source": "Business Today",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONHRUR1FWdWpxMjU5SnUxVkxGOWJlQ2JhRDMzRjBDcG95bW1LbGo5WFRwVDJEdS1UQXZiYnIzTU00eURnYWJNTEJZcl82RllxQkx2VTZialdvRWdwbGl2T3FzbHBXUTNiaXF6RUNQY3BZbWh3WjlDOEY1aEp1UUc2R2lfMU9rdXExWlllZWIwOVVjN05ZMzlpU0hJLUZyR1BhWEctRUU4eHozaGYtcDQxMWZJamtJUGtHb3M5VmttU18tVXJ4dlg0LUlxVzhGOENPbUNFT1Z1V0QxVl9t0gHiAUFVX3lxTE5Ld0J1S3YwOGt6MWVFbmVyaG4yR0pLMjRkRTlvc3VlZ01fc1pnZTFuR0lRU21xRFpwa0VjMzQwWDE1WHdweTE5eVUyRGZ2NnZVNGNNQ1BfdEtjNzNoTHY3cWRoWjRzOWZCZTdiRXV6OXNNbGhrRW50NVNYNjZzRWJ3X0l3NkJsUWxHbzQ4cE5panN2Y19fQjV4TU5EV0Mtc3AybTNGV1RoUUU0dXNOWEkydGZnOHhGVk9SY2YzdVZPVzJQZHhkc2dPX3I2S1pJYVJxUDNteGZiTUtyYi1kOER0ZXc?oc=5",
-   "when": "2026-12-01T10:06+05:30",
-   "rule": "guidance|outlook|plant|capacity|expansion|shutdown|fire|strike|recall",
-   "trusted": false,
-   "stock": {
-    "nse": "ITC",
-    "name": "ITC Limited",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "NORTHARC",
-   "title": "Jigar Shah Appointed Head of Business Development, Financial Institutions at Northern Arc Capital",
-   "source": "https://hrtoday.in/",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMVEwbGlvWWFjVGxYSzI1a0t1LWdySk9kRHdjQWR1emloU0tzbTFFM0ZoZGNSWkZiME5STF90cm1NbW1VU2lTR3RzcDE3Z2NQcDdTR05kM2hkQm9FOFMtcHpTM20wd0JfTVAtNVpZenFlbTBoekY5QkwzYXhkSnhWdW95dURPNDFXVGtFYkJ6MHRfOUZEVUNUYWRGQ1ljZm8wSVg0WUlpQUVmX2pXcFZhTG44ZWxaTGM?oc=5",
-   "when": "2026-11-30T19:30+05:30",
-   "rule": "fraud|forensic|whistleblower|default|resign|steps down|quits|exit of|appoint",
-   "trusted": false,
-   "stock": {
-    "nse": "NORTHARC",
-    "name": "Northern Arc Capital",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "POWERGRID",
-   "title": "Power Grid Corporation POWERGRID ED Retirement Nov 2026",
-   "source": "Kalkine India",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTGgzU0hDMTd5YS1LRExETEU3bHVaeHNpaXRITHVQVHRPanNsVGo1THdYeDdFdE5oTUdZV0VxM2VnV1ZXMmlUSjhzMTI4MkgtdjEyS2ROdDhsSU5ua3ViSTNGb3REeTdNLVN4OHdobmprU3FDQ1RXZTkzb1duNVFYZjJUZ1d1b251NXo3YlBfdGpCblNYRS1YUEc5cVFIdVl0VmR2OFNJbXNEV1JOX2VzRWFaVjhGcm5NZXd4aDBscGZPWkNEdHFrMmd1NXJQSmtJNU12M0FCdV8?oc=5",
-   "when": "2026-11-30T19:13+05:30",
-   "rule": "probe|\\braid|\\bsearch(es)?\\b|\\bED\\b|enforcement directorate|sebi|\\brbi\\b|penalt|\\bfined?\\b|\\bban(s|ned)?\\b|show.?cause|nclt|insolvency",
-   "trusted": false,
-   "stock": {
-    "nse": "POWERGRID",
-    "name": "Power Grid Corporation of India",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "POWERGRID",
-   "title": "Power Grid Corporation of India ED Bipin Kishor Mundu ceases role",
-   "source": "scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdmFvdzJUaWRDVXhjT2FBUDcxVnRiVXdUOGVrMWFHUmxUTzhMTmFaTy02SFpzSGhQUlA3R2dxQmw4N1VMZndZWTBYWUlEdnd0YWlYdkRPc2ZxZWZUbkVWdGFMREczMnpMU3lzNlRxRXBkZVVLbU8wcVNGVjhINFIyT0x3aGJaWVRMRXpFZkM1UnZXUUtUY3FrQU81QnhJNWsyQTdDM0ZDTkRXbGlMa1l6cmVDajBSb09BTjA0?oc=5",
-   "when": "2026-11-30T19:08+05:30",
-   "rule": "probe|\\braid|\\bsearch(es)?\\b|\\bED\\b|enforcement directorate|sebi|\\brbi\\b|penalt|\\bfined?\\b|\\bban(s|ned)?\\b|show.?cause|nclt|insolvency",
-   "trusted": false,
-   "stock": {
-    "nse": "POWERGRID",
-    "name": "Power Grid Corporation of India",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "SATIN",
-   "title": "Satin Creditcare ICRA Rating Reaffirmed at [ICRA]A Stable 2026",
-   "source": "Kalkine India",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcHZVcFVjX1dscGZWR3NQTk5zaHZSOXZHSVpNam1KVW5HbjFHRFQ2bmlpY3BlZG1GM0g3TVRmSTdxYW9fbldkQXdsSGRDc1F1REFTMjcxSElqR3M5UzlOMERXYjN6dGV2U2dTanYzdUJ1MGk0b0UydnNNaHc3R29BZHZKOGx3Yzl3RWNqdFBzaFhlVWRJVlhOMThOWjFpTkxNTXJzZVAyXy1HekpzV0JVbXZTb3RtQQ?oc=5",
-   "when": "2026-11-30T18:39+05:30",
-   "rule": "downgrad|upgrad|rating|crisil|icra|care ratings|india ratings|moody|fitch",
-   "trusted": false,
-   "stock": {
-    "nse": "SATIN",
-    "name": "Satin Creditcare Network",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "BSE",
-   "title": "BSE Ltd Technical Momentum Shifts Signal Bullish Outlook Amid Strong Returns",
-   "source": "MarketsMojo",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWV9hai1HNklFaE4zaXRWVndoMXdHd1h3YUowOFNjd1Buck9reGNxSGZJTWVyYmI5QnFIT2VwUFdWam5QS2l2NG9IZEo1Z3k1RWtxblBoWGdQenFWRUVsY3JlbTB6Q2RmNXF3Q1Z4amtUNzhRTi03SlR0d2NyUzhpQXJUdVdIYkZXR25ja2RzcW9GbW1ITDJ5UzJDcHdjaWZBbzBONXh0QkpjWjdfQkgwLVFhNGRXc2hCd1NxQUVmNldsNC1COHRFVlRkaUVnWkk?oc=5",
-   "when": "2026-11-30T13:42+05:30",
-   "rule": "guidance|outlook|plant|capacity|expansion|shutdown|fire|strike|recall",
-   "trusted": false,
-   "stock": {
-    "nse": "BSE",
-    "name": "BSE Limited",
     "group": "holding"
    }
   }
@@ -1014,10 +719,8 @@
  "backtest_days": null,
  "diagnostics": [
   "BSE scrip list unavailable (HTTPError)",
-  "BSE codes taken from bhavcopy 30 Nov",
-  "BSE announcements failed (HTTPError)",
-  "BSE announcements failed (ReadTimeout)",
+  "BSE codes taken from bhavcopy 02 Dec",
   "BSE announcements failed (JSONDecodeError)",
-  "Google News: 3 of 54 searches failed, 9 empty (HTTPError 522)"
+  "BSE announcements failed (HTTPError)"
  ]
 }
