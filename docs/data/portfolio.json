@@ -1,17 +1,227 @@
 {
- "generated": "2026-12-04T07:44+05:30",
- "since": "2026-12-03T01:44+05:30",
+ "generated": "2026-12-05T14:55+05:30",
+ "since": "2026-12-04T06:44+05:30",
  "stock_count": 45,
  "health": {
-  "NSE": "RSS fallback · 0",
+  "NSE": "ok · 11",
   "BSE": "unavailable",
-  "News": "ok · 10"
+  "News": "ok · 7"
  },
  "high": [],
  "medium": [],
- "other": [],
- "dropped": 0,
+ "other": [
+  {
+   "nse": "EQUITASBNK",
+   "exchange": "NSE",
+   "when": "2026-12-05T12:23+05:30",
+   "subject": "General Updates",
+   "detail": "Equitas Small Finance Bank Limited has informed the Exchanges about Non-Deal Roadshow to be attended by the representatives of the Bank",
+   "link": "https://nsearchives.nseindia.in/corporate/EQUITASBNK_05122026122303_Investor_Meeting_-_05122026final_sd.pdf",
+   "text": "General Updates Equitas Small Finance Bank Limited has informed the Exchanges about Non-Deal Roadshow to be attended by the representatives of the Bank",
+   "tier": "other",
+   "rule": null,
+   "exchange_set": [
+    "NSE"
+   ],
+   "links": [
+    [
+     "NSE",
+     "https://nsearchives.nseindia.in/corporate/EQUITASBNK_05122026122303_Investor_Meeting_-_05122026final_sd.pdf"
+    ]
+   ],
+   "stock": {
+    "nse": "EQUITASBNK",
+    "name": "Equitas Small Finance Bank",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "TIMETECHNO",
+   "exchange": "NSE",
+   "when": "2026-12-04T18:24+05:30",
+   "subject": "Shareholders meeting",
+   "detail": "Time Technoplast Limited has informed the Exchange regarding Notice of Postal Ballot",
+   "link": "https://nsearchives.nseindia.in/corporate/TIMETECHNO_04122026182229_PostalBallot04122026.pdf",
+   "text": "Shareholders meeting Time Technoplast Limited has informed the Exchange regarding Notice of Postal Ballot",
+   "tier": "other",
+   "rule": null,
+   "exchange_set": [
+    "NSE"
+   ],
+   "links": [
+    [
+     "NSE",
+     "https://nsearchives.nseindia.in/corporate/TIMETECHNO_04122026182229_PostalBallot04122026.pdf"
+    ]
+   ],
+   "stock": {
+    "nse": "TIMETECHNO",
+    "name": "Time Technoplast",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "GAIL",
+   "exchange": "NSE",
+   "when": "2026-12-04T17:51+05:30",
+   "subject": "General Updates",
+   "detail": "GAIL (India) Limited has informed the Exchange about General Updates",
+   "link": "https://nsearchives.nseindia.in/corporate/GAIL_04122026175135_ESG_Rating.pdf",
+   "text": "General Updates GAIL (India) Limited has informed the Exchange about General Updates",
+   "tier": "other",
+   "rule": null,
+   "exchange_set": [
+    "NSE"
+   ],
+   "links": [
+    [
+     "NSE",
+     "https://nsearchives.nseindia.in/corporate/GAIL_04122026175135_ESG_Rating.pdf"
+    ]
+   ],
+   "stock": {
+    "nse": "GAIL",
+    "name": "GAIL (India)",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "GAIL",
+   "exchange": "NSE",
+   "when": "2026-12-04T17:18+05:30",
+   "subject": "Giving guarantees/indemnity/ becoming a surety for third party",
+   "detail": "GAIL (India) Limited has informed the Exchange about Giving guarantees/indemnity/ becoming a surety for Talcher Fertilizer Limited",
+   "link": "https://nsearchives.nseindia.in/corporate/GAIL_04122026171801_TFL_VGL.pdf",
+   "text": "Giving guarantees/indemnity/ becoming a surety for third party GAIL (India) Limited has informed the Exchange about Giving guarantees/indemnity/ becoming a surety for Talcher Fertilizer Limited",
+   "tier": "other",
+   "rule": null,
+   "exchange_set": [
+    "NSE"
+   ],
+   "links": [
+    [
+     "NSE",
+     "https://nsearchives.nseindia.in/corporate/GAIL_04122026171801_TFL_VGL.pdf"
+    ]
+   ],
+   "stock": {
+    "nse": "GAIL",
+    "name": "GAIL (India)",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "NEULANDLAB",
+   "exchange": "NSE",
+   "when": "2026-12-04T16:37+05:30",
+   "subject": "Updates",
+   "detail": "Neuland Laboratories Limited has informed the Exchange regarding 'Disclosure under Regulation 30 of SEBI Listing Regulations'.",
+   "link": "https://nsearchives.nseindia.in/corporate/NEULANDLAB_04122026163622_SignedSEIntimation.pdf",
+   "text": "Updates Neuland Laboratories Limited has informed the Exchange regarding 'Disclosure under Regulation 30 of SEBI Listing Regulations'.",
+   "tier": "other",
+   "rule": null,
+   "exchange_set": [
+    "NSE"
+   ],
+   "links": [
+    [
+     "NSE",
+     "https://nsearchives.nseindia.in/corporate/NEULANDLAB_04122026163622_SignedSEIntimation.pdf"
+    ]
+   ],
+   "stock": {
+    "nse": "NEULANDLAB",
+    "name": "Neuland Laboratories",
+    "group": "holding"
+   }
+  }
+ ],
+ "dropped": 6,
  "news": [
+  {
+   "nse": "SATIN",
+   "title": "Quote on RBI Monetary Policy Committee for December 2026 By Dr. HP Singh, Founder, Chairman and Managing Director, Satin Creditcare Network Limited",
+   "source": "Investment Guru India",
+   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNaWtPS3JFQ2V2bnF4dDIwMTNxSkFqMG1UUlFDMzlYNHBvaUFyNWNQamZCUGhTcWZUcDlJWmsxUndRTVFPUlppN1o2SVBYM05vQ2FvZmRrZFlTbzhHaXNEdnZaenYyVk8teTNWYnJSTUs0cGJNTzhvS09yOXI4WHZSUElJNEVYNDVFMzNsalFXZzNYZkNTdWZMVVNfclFTSU5hV3pnN3FTeFFIVU4tWk5qX2dibGZrQVhWX3Vkd0xBSWtVU2NTa0N0YmZDVDdadjNRUHdpV0Z5RXZCVXpHTXFjMmYxVGZsM3F6dFBaTWpLSW5nZ042UkdJX3o0ZV9yY19aeldjSFBUM0l1TFpXY0ZNM0tqam9RUElubGoxTS1ieHdkZw?oc=5",
+   "when": "2026-12-05T14:50+05:30",
+   "rule": "probe|\\braid|\\bsearch(es)?\\b|\\bED\\b|enforcement directorate|sebi|\\brbi\\b|penalt|\\bfined?\\b|\\bban(s|ned)?\\b|show.?cause|nclt|insolvency",
+   "trusted": false,
+   "stock": {
+    "nse": "SATIN",
+    "name": "Satin Creditcare Network",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "ITC",
+   "title": "Happiest Minds Rallies 12% As CCI Approves ITC Infotech Merger",
+   "source": "BW Businessworld",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSzlhMWtqMk92WWlTdGlsNFJxOUJDankwSmtWelpGblVILXZrUFhzSTR3RHRBNjI1Mmg1YzhrNVJ3czFicUJENUxwWnVwamdLcEtHYkJGOS1oYXE2NjdWTVNsZTVrMFZGUkwtWFBueXFaanFoMnUyNXdMYmR3OFRVNlVjNFgtTGhKOVJpbnI0NVYyWWN4V2RCN0tKcElUZnlQZzRLRGsxUC0?oc=5",
+   "when": "2026-12-05T07:30+05:30",
+   "rule": "acqui|merger|demerger|stake sale|stake buy|block deal|bulk deal|open offer|ofs|qip|fund ?rais|preferential",
+   "trusted": false,
+   "stock": {
+    "nse": "ITC",
+    "name": "ITC Limited",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "BANKINDIA",
+   "title": "Bank of India Raises RBLR to 8.85% With Immediate Effect After RBI Repo Rate Hike | EquityBulls",
+   "source": "Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5VZWhHWURjdlJFdmVoNzA5RDh6UV9xTnQxNTE3QUlBQzZEUW1fejV2MjJVWGszTmF1R1E0?oc=5",
+   "when": "2026-12-04T23:28+05:30",
+   "rule": "probe|\\braid|\\bsearch(es)?\\b|\\bED\\b|enforcement directorate|sebi|\\brbi\\b|penalt|\\bfined?\\b|\\bban(s|ned)?\\b|show.?cause|nclt|insolvency",
+   "trusted": false,
+   "stock": {
+    "nse": "BANKINDIA",
+    "name": "Bank of India",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "VOGL",
+   "title": "Vedanta Oil and Gas Ltd Faces Mildly Bearish Momentum Amid Technical Downgrade",
+   "source": "MarketsMojo",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNOVZJcnpPbmZEeW1SRmR4bDgyb0E5NDVsQjR2SlNZNFlXZHdjUHppQlJtYTZMUk5Wa3lzeHFpMEFvOWZQV2x3SEF5Vk5pZ21feHZPejhUSFoyYXJ0bFJHc29Ja2c5WURNNHV0alIzUjJpaTZCT2tJZUxtMkhrM2hBZWZrT2dfSnFXb1ktY1FJQVJ1VVViZnBPcnFCQXlqT2d0cnBlVmItRHNtMlNwdVBGT2I1Wnl0WFBsMERwUjVqbTFiRW1VVmZnNXJaZlNZcDVVM1E?oc=5",
+   "when": "2026-12-04T22:10+05:30",
+   "rule": "downgrad|upgrad|rating|crisil|icra|care ratings|india ratings|moody|fitch",
+   "trusted": false,
+   "stock": {
+    "nse": "VOGL",
+    "name": "Vedanta Oil and Gas",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "TIMETECHNO",
+   "title": "Time Technoplast seeks shareholder nod for Bharat Kumar Vageria's MD re-appointment",
+   "source": "scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTG9GMl9UN1A5bWRNWDVQSlpHcExjT2dZODVPYjhBYUwyQm1FU25NdW9nUGRmX2l4enNCdDBWQS1Kem8wWTVhd2dkaUZod2Z1S1ZuUWEzdEk4Z0ZsVmRhaHFXbzRUQko2NFJaY0loamxkSU1qaGJLbDZVTUxpUDNtQmkwTzJMYk5UdnVmdmxISnNxa1hqMElLbmJjOGRzVTNrM0dud2Joc0dTR2QtYUU4Ny1SUFlLQ3hCUGtPQkN1MWNGdw?oc=5",
+   "when": "2026-12-04T20:34+05:30",
+   "rule": "fraud|forensic|whistleblower|default|resign|steps down|quits|exit of|appoint",
+   "trusted": false,
+   "stock": {
+    "nse": "TIMETECHNO",
+    "name": "Time Technoplast",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "BIRLANU",
+   "title": "BirlaNu (NSE:BIRLANU) Gets NCLT Mumbai Nod for Subsidiary Amalgamation",
+   "source": "Kalkine India",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNMEZJbXpQN0dTRTY1NGcxNUJPV0F2QmZGS3d2Nl9lRDNYMkpQOS1Sclh3TVA3OFdVTlZZR1UtbmhhbkJqSmJxOFVrbWRLbkhlTTJKc0MyWVk2NEktME1KR1lxSHZpeHl1ZHRsWW5PUlZneGRpWHVhYTdFZHprcGRnR0FmMGhocUVGUkdZS3BPSlQ1b2kxVWNmOVlDN1llRFBTQ09OdjhBTnE3RDR0aktHQ2h4eEh5VElhV2tkZVlOM2YyUHQ5UlNrdWVmSUVUZlhqeDM5SkpyNkRYb2p2VG1HTGptRm0?oc=5",
+   "when": "2026-12-04T15:34+05:30",
+   "rule": "probe|\\braid|\\bsearch(es)?\\b|\\bED\\b|enforcement directorate|sebi|\\brbi\\b|penalt|\\bfined?\\b|\\bban(s|ned)?\\b|show.?cause|nclt|insolvency",
+   "trusted": false,
+   "stock": {
+    "nse": "BIRLANU",
+    "name": "BirlaNu",
+    "group": "holding"
+   }
+  },
   {
    "nse": "ITC",
    "title": "5,684 Call Contracts Traded on ITC Ltd. as Stock Hovers Near Rs 310 Strike",
@@ -23,132 +233,6 @@
    "stock": {
     "nse": "ITC",
     "name": "ITC Limited",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "BIRLANU",
-   "title": "NCLT Mumbai sanctions BirlaNu-Clean Coats amalgamation scheme",
-   "source": "scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYm5hRHZGNWo4bWZVZi1jQnRES3pHWXE5RkFPd1ZUTlVKSl9Rdzd0blcxQ1VaYjgzcTJSbG9JZi14elNTVXdHT04wS0d6N21yalFwUHZnQUphWk9Ed1JWWWMzSzA1RXpQMDZNVlJsRDhweWJFdzFWejFJMFNuZ083TWFzQWhNTjVoUjlRd0hTV1BCSlBKM2h6LWdWUTk1a0hXc0tQSWZfWWNuMTJvcnRmNUNNYzlQYzRDMnc?oc=5",
-   "when": "2026-12-03T19:48+05:30",
-   "rule": "probe|\\braid|\\bsearch(es)?\\b|\\bED\\b|enforcement directorate|sebi|\\brbi\\b|penalt|\\bfined?\\b|\\bban(s|ned)?\\b|show.?cause|nclt|insolvency",
-   "trusted": false,
-   "stock": {
-    "nse": "BIRLANU",
-    "name": "BirlaNu",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "BIRLANU",
-   "title": "Birlanu merger keeps tax review open after tribunal sanction",
-   "source": "Multibagg AI",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcFRsM2JUVlZFYXNBcmxZN0lFRnNDM0dYRzZrcVoxTl9VQjEzWWJfVUFtWEZPMWpHRGF6UlZCUDFQMVJ5dTliZlY1c1AzNEtUWHl5eVlGX2ROR3d0TnI3c3Q3OWtrRUJmR1ZzQUNBbTJzQkVQbU5Bc0RiTHdYSE9YNjU1S1pERkdIZ0QwRU5VakR5eTVxYkJwMGJfTDhFSGI4YVpYcHlnbEZvV1dzZjItOGNyWHdNLUE?oc=5",
-   "when": "2026-12-03T18:37+05:30",
-   "rule": "acqui|merger|demerger|stake sale|stake buy|block deal|bulk deal|open offer|ofs|qip|fund ?rais|preferential",
-   "trusted": false,
-   "stock": {
-    "nse": "BIRLANU",
-    "name": "BirlaNu",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "EQUITASBNK",
-   "title": "Equitas SFB's Head for branch banking & liabilities Murali Vaidyanathan resigns",
-   "source": "bfsi.economictimes.indiatimes.com",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNGI3MVVIalZnT0ZIQlhyTHZVZ0FSRDd3R0x1cnBGck9tSnB3VzZ1cDJOdy1HcUJCeFNwVU9Wb1ZzTVhUUnZfU3FDdWtrTVNSWTNwaTVPM19sckhySDNjTnlwb1RBWGotMWdUaTVaSXlfb1pDUzBCTHJOWVMtVDhzY0NuaVJwMUsyWTVUekNGRzJESTN0RnZUaFRZeDZKMXc5TnM0XzhhZU5nRFcxZjZWRnRWeDBBOGYyN1c4Qjc2ZGdXS0lEdlpUY1RUTE5Ld3djdUtJ0gHYAUFVX3lxTE9BQjhOZzRQdnNKYkZKLTV3ZUdLcFdGc3NGb1QtS09YOVZ2MFNYSUhQRk05SXZzekhkWFdMdnk3d2l0RjJJTldpR2hmd1JTckJ3MFNQTDhBVVpzeFViUUFiYldYdTd1Njhlb3lwTHRheWxrejlrdmNWMzJjcWU4cVZiU0lldEJoMFA5dGRWVlhLUFMyREF3cEN2SGt3c1RRRmNodmNFWWoyam1jZnowMDNGVkhreXFlaXo2ODlVTExDYWkwWFZRVnQ0cDZ3T2JMSEcxRkpheFJ2Tw?oc=5",
-   "when": "2026-12-03T17:13+05:30",
-   "rule": "fraud|forensic|whistleblower|default|resign|steps down|quits|exit of|appoint",
-   "trusted": false,
-   "stock": {
-    "nse": "EQUITASBNK",
-    "name": "Equitas Small Finance Bank",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "ITC",
-   "title": "Happiest Minds Rallies 12% As CCI Approves ITC Infotech Merger",
-   "source": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaUdFQkZwSWF3NzdIdWJRb2dtdTdGckFmYkZPbzF0QWZlWFczLWx1SDJkaEJSdnRBcmE3b1M5THFMTVJFaUczR19BdDRnZEdlQ2tza2hVUHFPcjkzN01BMDFWSXdzMVo0dUtrZ2FtTU5qYnhySmVBN0ttdm1kbFNSNVJEYk5acnViRUZhSENHRFh1ZWMtc3FMRGNVMkJPRU51ZDlCaHBZa3VZSGUyRVNwR3hDLXB0Qkp0VkE?oc=5",
-   "when": "2026-12-03T14:09+05:30",
-   "rule": "acqui|merger|demerger|stake sale|stake buy|block deal|bulk deal|open offer|ofs|qip|fund ?rais|preferential",
-   "trusted": false,
-   "stock": {
-    "nse": "ITC",
-    "name": "ITC Limited",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "BANKINDIA",
-   "title": "Bank of India expects potential RBI rate hike to lift margins, but deposit costs may limit gains",
-   "source": "CNBC TV18",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWDN0UEZVTjdLenJJZm1OcVBabVZ1QTM0MXBaSEdJMW1aRDJjNmdYOUduZG83OEUyRnBoU0FYdkVDTndHQU5JcTgyT09OTG5UTGZqdGY3MzlGS2o0T1IzWFVFZFlRWGpaUEdGTG5Xa2EyMHp6d3lZXzEwVGdPdklVZkF3a05raUNpNVpzOUVpYndON1ZxUFJUU3BBbXh3ZGJFa0xYYU1PTFEzd1Q2M3RRM00yZmZYdVlOMHEtbmNJS0hESl9oS2RLWXJoUHg4Q0hjLVctcHQ3M2_SAd4BQVVfeXFMT0p5WHNrQ3Y2dW0yRFFZMW9MdjhwQmppU2xTb0hqclU5UkI2U2tpODNBUERfdEc0UmdxYjJxRW9MVTJEdkVzZDlfcVFtNzNyaDBzSy1RM2tLbHpMSTdIRm9JU3pPRUtQM25LaFVOY3g2ZHEyNmI5ay03UGRpS0g0al94cVdKNGhET0w5eUduQldGVVZoZkFEMEd6X19fQWZCeGNINGNZNGc0NjVCX21TalpuMDhlUFQ3d1Z6ZFpNTDhSaWEteklIRDFlUHc0RWZiOFRMQlVYeXZEdGtqQ1VB?oc=5",
-   "when": "2026-12-03T12:53+05:30",
-   "rule": "probe|\\braid|\\bsearch(es)?\\b|\\bED\\b|enforcement directorate|sebi|\\brbi\\b|penalt|\\bfined?\\b|\\bban(s|ned)?\\b|show.?cause|nclt|insolvency",
-   "trusted": true,
-   "stock": {
-    "nse": "BANKINDIA",
-    "name": "Bank of India",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "BSE",
-   "title": "BSE Share Price Up 3% on SEBI Nod for MSCI India Derivatives",
-   "source": "Univest",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdVFsM0pxNlFuZ1VTNHFNeWlaUWItUXJrTzFhQ2pJSDRJQXVrMkRkUDJaVEZKSlVfbWNRV01SdUZUcHEwX2ZPUlpLVmxNWXFyVWM4aEJlOWNWQ2tXSktPdkt5eklMVlJaMGNxaEpJWHRJNG9JZ1luM0tDWF9pdjVhVVAwRGlWaC1zTDlTT0pudWhPQjFIRUxNZ250SGpJak0?oc=5",
-   "when": "2026-12-03T11:55+05:30",
-   "rule": "probe|\\braid|\\bsearch(es)?\\b|\\bED\\b|enforcement directorate|sebi|\\brbi\\b|penalt|\\bfined?\\b|\\bban(s|ned)?\\b|show.?cause|nclt|insolvency",
-   "trusted": false,
-   "stock": {
-    "nse": "BSE",
-    "name": "BSE Limited",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "SATIN",
-   "title": "Satin Creditcare Network Ltd Upgraded to Buy on Strong Fundamentals and Bullish Technicals",
-   "source": "MarketsMojo",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOaEpTbURYUkljeHFzYVlQOGFNWE9kYTB4MFJuUWZpOXlOY0oxRGY5RTA5TmlFYXdpN2lCcEhGd3htT20xbHV4OWtFMWdPWk5QNXVnYlIzQWs3UGdJTTJsTTJHVlQwSkhESjB1M3dJN3Bob05hemhLX0FMR0NxZFNWMXpnWmhkcEV1VWE5WENTb3JpZk81ekZrUVo3ZG1mUlYybGpnRjExZS1CeXI0dE5Tajh0SzQ2TXFLODhhSGdZMnk3TGs5TGR0QndJamtMWW1RTEhYeERpeGdfT3A4dnlXMUphZE1qZzQ?oc=5",
-   "when": "2026-12-03T11:34+05:30",
-   "rule": "downgrad|upgrad|rating|crisil|icra|care ratings|india ratings|moody|fitch",
-   "trusted": false,
-   "stock": {
-    "nse": "SATIN",
-    "name": "Satin Creditcare Network",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "TEJASNET",
-   "title": "Tejas Networks Lands Live Deployment with Telecom Egypt to Boost Backbone Capacity",
-   "source": "Briefs Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYUNfQjhFZnBIaGNDaFEzRUd4SUcyUWVSOFMtNWV1TjJ2eUxuSzI0ZF9wU08yZFRQY0JUZEdaaEUyT2hkbTFMS3VucV9kdTM2a2hneDdic0NtOFFOanVObEE0ZC1pekRMaUYzUFloVUM2V2pzVEVjdUluOVZXWHVLcGFEd0tEV1ZvNGIwalY5MFpSdw?oc=5",
-   "when": "2026-12-02T23:45+05:30",
-   "rule": "guidance|outlook|plant|capacity|expansion|shutdown|fire|strike|recall",
-   "trusted": false,
-   "stock": {
-    "nse": "TEJASNET",
-    "name": "Tejas Networks",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "TEJASNET",
-   "title": "Tejas Networks powers Telecom Egypt's optical transport upgrade",
-   "source": "Telecompaper",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZExyMTNrM2R3dExXOEhHRE0wZjdKanpnRER6YzNzeWhjWWwtNk9ZRnFaMmNjbzRlNG4wOWlXeHhrcTcwUDk2bnlmRzFTMm5yNkJUZmlGYzRjSUFDQzJFOGUyQUMyQzF5SWd3dW51QVRkSGZ5WnhuWDk1cXNMQWdMemRjT052em1SakZjYU85S3pzbDQ1VnVrRnZFLVQ2Wk1scHprbWJldXc?oc=5",
-   "when": "2026-12-02T21:31+05:30",
-   "rule": "downgrad|upgrad|rating|crisil|icra|care ratings|india ratings|moody|fitch",
-   "trusted": false,
-   "stock": {
-    "nse": "TEJASNET",
-    "name": "Tejas Networks",
     "group": "holding"
    }
   }
@@ -608,10 +692,9 @@
  "backtest_days": null,
  "diagnostics": [
   "BSE scrip list unavailable (HTTPError)",
-  "BSE codes taken from bhavcopy 03 Dec",
-  "NSE API refused (NSE API refused); used RSS",
-  "BSE announcements failed (JSONDecodeError)",
+  "BSE codes taken from bhavcopy 04 Dec",
   "BSE announcements failed (HTTPError)",
+  "BSE announcements failed (JSONDecodeError)",
   "BSE announcements failed (ReadTimeout)"
  ]
 }
