@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-05T14:55+05:30",
- "since": "2026-12-04T06:44+05:30",
+ "generated": "2026-12-06T14:36+05:30",
+ "since": "2026-12-05T08:36+05:30",
  "stock_count": 45,
  "health": {
-  "NSE": "ok · 11",
+  "NSE": "ok · 2",
   "BSE": "unavailable",
-  "News": "ok · 7"
+  "News": "ok · 6"
  },
  "high": [],
  "medium": [],
@@ -34,110 +34,66 @@
     "name": "Equitas Small Finance Bank",
     "group": "holding"
    }
-  },
-  {
-   "nse": "TIMETECHNO",
-   "exchange": "NSE",
-   "when": "2026-12-04T18:24+05:30",
-   "subject": "Shareholders meeting",
-   "detail": "Time Technoplast Limited has informed the Exchange regarding Notice of Postal Ballot",
-   "link": "https://nsearchives.nseindia.in/corporate/TIMETECHNO_04122026182229_PostalBallot04122026.pdf",
-   "text": "Shareholders meeting Time Technoplast Limited has informed the Exchange regarding Notice of Postal Ballot",
-   "tier": "other",
-   "rule": null,
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/TIMETECHNO_04122026182229_PostalBallot04122026.pdf"
-    ]
-   ],
-   "stock": {
-    "nse": "TIMETECHNO",
-    "name": "Time Technoplast",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "GAIL",
-   "exchange": "NSE",
-   "when": "2026-12-04T17:51+05:30",
-   "subject": "General Updates",
-   "detail": "GAIL (India) Limited has informed the Exchange about General Updates",
-   "link": "https://nsearchives.nseindia.in/corporate/GAIL_04122026175135_ESG_Rating.pdf",
-   "text": "General Updates GAIL (India) Limited has informed the Exchange about General Updates",
-   "tier": "other",
-   "rule": null,
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/GAIL_04122026175135_ESG_Rating.pdf"
-    ]
-   ],
-   "stock": {
-    "nse": "GAIL",
-    "name": "GAIL (India)",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "GAIL",
-   "exchange": "NSE",
-   "when": "2026-12-04T17:18+05:30",
-   "subject": "Giving guarantees/indemnity/ becoming a surety for third party",
-   "detail": "GAIL (India) Limited has informed the Exchange about Giving guarantees/indemnity/ becoming a surety for Talcher Fertilizer Limited",
-   "link": "https://nsearchives.nseindia.in/corporate/GAIL_04122026171801_TFL_VGL.pdf",
-   "text": "Giving guarantees/indemnity/ becoming a surety for third party GAIL (India) Limited has informed the Exchange about Giving guarantees/indemnity/ becoming a surety for Talcher Fertilizer Limited",
-   "tier": "other",
-   "rule": null,
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/GAIL_04122026171801_TFL_VGL.pdf"
-    ]
-   ],
-   "stock": {
-    "nse": "GAIL",
-    "name": "GAIL (India)",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "NEULANDLAB",
-   "exchange": "NSE",
-   "when": "2026-12-04T16:37+05:30",
-   "subject": "Updates",
-   "detail": "Neuland Laboratories Limited has informed the Exchange regarding 'Disclosure under Regulation 30 of SEBI Listing Regulations'.",
-   "link": "https://nsearchives.nseindia.in/corporate/NEULANDLAB_04122026163622_SignedSEIntimation.pdf",
-   "text": "Updates Neuland Laboratories Limited has informed the Exchange regarding 'Disclosure under Regulation 30 of SEBI Listing Regulations'.",
-   "tier": "other",
-   "rule": null,
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/NEULANDLAB_04122026163622_SignedSEIntimation.pdf"
-    ]
-   ],
-   "stock": {
-    "nse": "NEULANDLAB",
-    "name": "Neuland Laboratories",
-    "group": "holding"
-   }
   }
  ],
- "dropped": 6,
+ "dropped": 1,
  "news": [
+  {
+   "nse": "ITC",
+   "title": "Happiest Minds Rallies 12% As CCI Approves ITC Infotech Merger",
+   "source": "BW Businessworld",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSzlhMWtqMk92WWlTdGlsNFJxOUJDankwSmtWelpGblVILXZrUFhzSTR3RHRBNjI1Mmg1YzhrNVJ3czFicUJENUxwWnVwamdLcEtHYkJGOS1oYXE2NjdWTVNsZTVrMFZGUkwtWFBueXFaanFoMnUyNXdMYmR3OFRVNlVjNFgtTGhKOVJpbnI0NVYyWWN4V2RCN0tKcElUZnlQZzRLRGsxUC0?oc=5",
+   "when": "2026-12-06T02:28+05:30",
+   "rule": "acqui|merger|demerger|stake sale|stake buy|block deal|bulk deal|open offer|ofs|qip|fund ?rais|preferential",
+   "trusted": false,
+   "stock": {
+    "nse": "ITC",
+    "name": "ITC Limited",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "RECLTD",
+   "title": "HG Infra bags Rs 155 crore annual transmission charge project from REC Power; order book reaches Rs 13,840 crore",
+   "source": "ET Now",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPcElad2dnNjdmaVlqemNtOU9wU2NnQmRpY1BuV050amhtTk9KRW5GYWY3VVB4aVRwNkw2SFd3dlk4Ry03RlpZZTZxUVA5QkZzY3N3eFNBc184UkhROEVBUWtPOVhJU19RQlJrM2R5dnI1aUtjSjdYdzBaYVh2OU9GNnZnV3B2WTRBUWR4bXRpdWVqYlBscnlxWXBsTlJRQVpzbTR3ZjI3SDdWRkx6WlRiSGFrVHB2c1hEeXA0Vm9LUE41V1lqOEg1aWpmZUI5SXhpbkN3Rm1kdFJDOHdULUgxQTk2Q1VhSHpZSkdaSG5QRTdlaVR4ejhR0gH8AUFVX3lxTE5kb1FzcEMwc19obXhTcVBWSkZLc0UyeHl6eFRvQk8wYVVmaDBIak9SZllMZTI4eHFVVHF5NnFIckE5MzMwVmRFVU5hQ0RNYm5aZ1F1b3FJbi1UUWd5VVBKZE5EdW5pdFc3SVJJb3lzSW1oalllRVJFVWU5dzAxcUlCbkdwNXJTUE45SUNvRmFVZ1F0c2kwTDdjV2ZnQU5PUHVSVHAyajFGU2F4bmxEckdxdEN2b0JnS2ZNeEdBZ0o1M3BzclktSHZtWlQ0N2tZbEJvNU5USjh5eGFNUENHVlNhelp3bWJ3cnJndGNVeEYzVTlFclVBa09RMDUyeg?oc=5",
+   "when": "2026-12-05T17:12+05:30",
+   "rule": "order (win|worth|from)|bags|wins .*order|contract worth|letter of award",
+   "trusted": false,
+   "stock": {
+    "nse": "RECLTD",
+    "name": "REC Limited",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "JMFINANCIL",
+   "title": "Quote on RBI MPC policy by Mr. Killol Pandya, Head of Fixed Income, JM Financial Asset Management Ltd",
+   "source": "Investment Guru India",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZHQ3ZXpxdk5SRk0wZU5QcWxPVlFPcDVaTi1qRzg4RGRuaGJjN09XdkNZR3NIQ21iRUV5dzFZdjFZVFNvWVNEUVpPSkVWTjVMbUlSRWtHNU1aNnprYXJOSUtnSWRvdlRmZ3dESk5RdkJUY0szYXRWUjdOd3c2N1JkNE9uSldqWnRGX2NicUJQQ0Jqd0xNQkhvWU1aSl9UaUxEZ0Z1YzQ4aVFtYmxNdjh3enZIWTdBcTV1M3dVOGszZ3dyLWRHZXNORHl3M2U0N3kxOHNEbkNYU3VXS202WnJScDRWNVJqdw?oc=5",
+   "when": "2026-12-05T15:50+05:30",
+   "rule": "probe|\\braid|\\bsearch(es)?\\b|\\bED\\b|enforcement directorate|sebi|\\brbi\\b|penalt|\\bfined?\\b|\\bban(s|ned)?\\b|show.?cause|nclt|insolvency",
+   "trusted": false,
+   "stock": {
+    "nse": "JMFINANCIL",
+    "name": "JM Financial",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "SATIN",
+   "title": "Satin Creditcare Network Ltd Downgraded to Hold Amid Mixed Technical and Valuation Signals",
+   "source": "MarketsMojo",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNnFrNHBaQ1NEaExfb0p3WEFKeVZBNW5lRllZT1NrclRWQlRPRnY1R3lXblFXTHJybHZqUkcwSFZGQk5RdHhKTWZ4R2xMSWlkQlFKZ1AwMXBMOUhHTWpyb050SHhpZ1I4RFc3Njh0X2pUZkh3Z2ZOUmlxTGZWajltaEIxSE9yNXM3M3pnNGpVQkRIaXZaenlYNS1ZWGc4V2JSX1I4UTl5c2x5V0JnUndybUZka29kenVMY21hU3NWUmx6Q2c3Sk9GNWIwM2xUbzBvN0lQMmswdVV5bmVRSHFGQThaTUJiXzQ?oc=5",
+   "when": "2026-12-05T15:34+05:30",
+   "rule": "downgrad|upgrad|rating|crisil|icra|care ratings|india ratings|moody|fitch",
+   "trusted": false,
+   "stock": {
+    "nse": "SATIN",
+    "name": "Satin Creditcare Network",
+    "group": "holding"
+   }
+  },
   {
    "nse": "SATIN",
    "title": "Quote on RBI Monetary Policy Committee for December 2026 By Dr. HP Singh, Founder, Chairman and Managing Director, Satin Creditcare Network Limited",
@@ -153,86 +109,16 @@
    }
   },
   {
-   "nse": "ITC",
-   "title": "Happiest Minds Rallies 12% As CCI Approves ITC Infotech Merger",
-   "source": "BW Businessworld",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSzlhMWtqMk92WWlTdGlsNFJxOUJDankwSmtWelpGblVILXZrUFhzSTR3RHRBNjI1Mmg1YzhrNVJ3czFicUJENUxwWnVwamdLcEtHYkJGOS1oYXE2NjdWTVNsZTVrMFZGUkwtWFBueXFaanFoMnUyNXdMYmR3OFRVNlVjNFgtTGhKOVJpbnI0NVYyWWN4V2RCN0tKcElUZnlQZzRLRGsxUC0?oc=5",
-   "when": "2026-12-05T07:30+05:30",
-   "rule": "acqui|merger|demerger|stake sale|stake buy|block deal|bulk deal|open offer|ofs|qip|fund ?rais|preferential",
-   "trusted": false,
-   "stock": {
-    "nse": "ITC",
-    "name": "ITC Limited",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "BANKINDIA",
-   "title": "Bank of India Raises RBLR to 8.85% With Immediate Effect After RBI Repo Rate Hike | EquityBulls",
-   "source": "Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5VZWhHWURjdlJFdmVoNzA5RDh6UV9xTnQxNTE3QUlBQzZEUW1fejV2MjJVWGszTmF1R1E0?oc=5",
-   "when": "2026-12-04T23:28+05:30",
-   "rule": "probe|\\braid|\\bsearch(es)?\\b|\\bED\\b|enforcement directorate|sebi|\\brbi\\b|penalt|\\bfined?\\b|\\bban(s|ned)?\\b|show.?cause|nclt|insolvency",
-   "trusted": false,
-   "stock": {
-    "nse": "BANKINDIA",
-    "name": "Bank of India",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "VOGL",
-   "title": "Vedanta Oil and Gas Ltd Faces Mildly Bearish Momentum Amid Technical Downgrade",
+   "nse": "NORTHARC",
+   "title": "Northern ARC Capital Ltd Upgraded to Hold on Improved Quality and Technicals",
    "source": "MarketsMojo",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNOVZJcnpPbmZEeW1SRmR4bDgyb0E5NDVsQjR2SlNZNFlXZHdjUHppQlJtYTZMUk5Wa3lzeHFpMEFvOWZQV2x3SEF5Vk5pZ21feHZPejhUSFoyYXJ0bFJHc29Ja2c5WURNNHV0alIzUjJpaTZCT2tJZUxtMkhrM2hBZWZrT2dfSnFXb1ktY1FJQVJ1VVViZnBPcnFCQXlqT2d0cnBlVmItRHNtMlNwdVBGT2I1Wnl0WFBsMERwUjVqbTFiRW1VVmZnNXJaZlNZcDVVM1E?oc=5",
-   "when": "2026-12-04T22:10+05:30",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNDdIeC1GRFk0Zk9aaFJPcmlCNmNfVnRJaF9NRXkyUWVTS1NOMHdxNWhUUjd0N1U4NE9KUjV4Q1BNUDRDbzAzaldwYzlpTi0ybXpTMGx4MFZNMHEyX1NhOEhjc2tXNkhDMVFnM1JnVmFrRjMzOXdwYlhISEJUYWw5YjFjaHZGUWFtaC1lZkV5M3ZZWWxMZE9sWmRNUTZDOWxPVnprYUFPdDNhZ2xLWEd2YWJ1TjI5NHAxZWJCb05SMHJYOU94aEREVUd6cHZWVC1TcGhRVw?oc=5",
+   "when": "2026-12-05T11:05+05:30",
    "rule": "downgrad|upgrad|rating|crisil|icra|care ratings|india ratings|moody|fitch",
    "trusted": false,
    "stock": {
-    "nse": "VOGL",
-    "name": "Vedanta Oil and Gas",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "TIMETECHNO",
-   "title": "Time Technoplast seeks shareholder nod for Bharat Kumar Vageria's MD re-appointment",
-   "source": "scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTG9GMl9UN1A5bWRNWDVQSlpHcExjT2dZODVPYjhBYUwyQm1FU25NdW9nUGRmX2l4enNCdDBWQS1Kem8wWTVhd2dkaUZod2Z1S1ZuUWEzdEk4Z0ZsVmRhaHFXbzRUQko2NFJaY0loamxkSU1qaGJLbDZVTUxpUDNtQmkwTzJMYk5UdnVmdmxISnNxa1hqMElLbmJjOGRzVTNrM0dud2Joc0dTR2QtYUU4Ny1SUFlLQ3hCUGtPQkN1MWNGdw?oc=5",
-   "when": "2026-12-04T20:34+05:30",
-   "rule": "fraud|forensic|whistleblower|default|resign|steps down|quits|exit of|appoint",
-   "trusted": false,
-   "stock": {
-    "nse": "TIMETECHNO",
-    "name": "Time Technoplast",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "BIRLANU",
-   "title": "BirlaNu (NSE:BIRLANU) Gets NCLT Mumbai Nod for Subsidiary Amalgamation",
-   "source": "Kalkine India",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNMEZJbXpQN0dTRTY1NGcxNUJPV0F2QmZGS3d2Nl9lRDNYMkpQOS1Sclh3TVA3OFdVTlZZR1UtbmhhbkJqSmJxOFVrbWRLbkhlTTJKc0MyWVk2NEktME1KR1lxSHZpeHl1ZHRsWW5PUlZneGRpWHVhYTdFZHprcGRnR0FmMGhocUVGUkdZS3BPSlQ1b2kxVWNmOVlDN1llRFBTQ09OdjhBTnE3RDR0aktHQ2h4eEh5VElhV2tkZVlOM2YyUHQ5UlNrdWVmSUVUZlhqeDM5SkpyNkRYb2p2VG1HTGptRm0?oc=5",
-   "when": "2026-12-04T15:34+05:30",
-   "rule": "probe|\\braid|\\bsearch(es)?\\b|\\bED\\b|enforcement directorate|sebi|\\brbi\\b|penalt|\\bfined?\\b|\\bban(s|ned)?\\b|show.?cause|nclt|insolvency",
-   "trusted": false,
-   "stock": {
-    "nse": "BIRLANU",
-    "name": "BirlaNu",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "ITC",
-   "title": "5,684 Call Contracts Traded on ITC Ltd. as Stock Hovers Near Rs 310 Strike",
-   "source": "MarketsMojo",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQX3FxVFBMNC02MDJEV1Y0R3VzaUNYbG5DQThNM2JRdTdraHltZnFnREV6WVdoTlJsRzlSdG5TekQ2RFNfby13TmJjRzdVU0tleV9wRDR4YUdodHd5SXRBYktwMTRRa1VuS1BiVE9pYWphNF9OMmh6WG5pNFJxa1BhMmFFbWtRMk1IWlh3YmZEYTRqXzdEc2V3RGVmQ1dwRGNySmpZMjJCVnJVdllyRXdNaFFKU2kwSTYzaFhrazMxNA?oc=5",
-   "when": "2026-12-04T03:46+05:30",
-   "rule": "guidance|outlook|plant|capacity|expansion|shutdown|fire|strike|recall",
-   "trusted": false,
-   "stock": {
-    "nse": "ITC",
-    "name": "ITC Limited",
+    "nse": "NORTHARC",
+    "name": "Northern Arc Capital",
     "group": "holding"
    }
   }
