@@ -1,119 +1,51 @@
 {
- "generated": "2026-12-06T14:36+05:30",
- "since": "2026-12-05T08:36+05:30",
+ "generated": "2026-12-07T15:38+05:30",
+ "since": "2026-12-06T09:38+05:30",
  "stock_count": 45,
  "health": {
   "NSE": "ok · 2",
   "BSE": "unavailable",
-  "News": "ok · 6"
+  "News": "ok · 3"
  },
  "high": [],
  "medium": [],
- "other": [
-  {
-   "nse": "EQUITASBNK",
-   "exchange": "NSE",
-   "when": "2026-12-05T12:23+05:30",
-   "subject": "General Updates",
-   "detail": "Equitas Small Finance Bank Limited has informed the Exchanges about Non-Deal Roadshow to be attended by the representatives of the Bank",
-   "link": "https://nsearchives.nseindia.in/corporate/EQUITASBNK_05122026122303_Investor_Meeting_-_05122026final_sd.pdf",
-   "text": "General Updates Equitas Small Finance Bank Limited has informed the Exchanges about Non-Deal Roadshow to be attended by the representatives of the Bank",
-   "tier": "other",
-   "rule": null,
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/EQUITASBNK_05122026122303_Investor_Meeting_-_05122026final_sd.pdf"
-    ]
-   ],
-   "stock": {
-    "nse": "EQUITASBNK",
-    "name": "Equitas Small Finance Bank",
-    "group": "holding"
-   }
-  }
- ],
- "dropped": 1,
+ "other": [],
+ "dropped": 2,
  "news": [
   {
-   "nse": "ITC",
-   "title": "Happiest Minds Rallies 12% As CCI Approves ITC Infotech Merger",
-   "source": "BW Businessworld",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSzlhMWtqMk92WWlTdGlsNFJxOUJDankwSmtWelpGblVILXZrUFhzSTR3RHRBNjI1Mmg1YzhrNVJ3czFicUJENUxwWnVwamdLcEtHYkJGOS1oYXE2NjdWTVNsZTVrMFZGUkwtWFBueXFaanFoMnUyNXdMYmR3OFRVNlVjNFgtTGhKOVJpbnI0NVYyWWN4V2RCN0tKcElUZnlQZzRLRGsxUC0?oc=5",
-   "when": "2026-12-06T02:28+05:30",
-   "rule": "acqui|merger|demerger|stake sale|stake buy|block deal|bulk deal|open offer|ofs|qip|fund ?rais|preferential",
+   "nse": "NEULANDLAB",
+   "title": "Neuland Laboratories Receives ₹149.47 Crore Capital Subsidy Approval For Kakinada Plant",
+   "source": "Sahi",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeVJMei0zREhTTzdSdHdmd2xCdjBZMWhpMzRuMFhrTnlYdW9hUWJKQk5tX2xuelVwbDMyRVFDaFdJV0FwTDlQWjY4RnVaaHNvenZUQXNmSHB4WlQ3VXNYR1l4bktTWm40RXVJT0xBMldmUDhTdGFsaE4zR1NrUmxGM3VfRlZfWjZYUDBnZGwxckxzVmJmVy13TnhRcERIblJqNXdaVEt6TkJqZjU1a21CRmFR?oc=5",
+   "when": "2026-12-07T06:23+05:30",
+   "rule": "guidance|outlook|plant|capacity|expansion|shutdown|fire|strike|recall",
    "trusted": false,
    "stock": {
-    "nse": "ITC",
-    "name": "ITC Limited",
+    "nse": "NEULANDLAB",
+    "name": "Neuland Laboratories",
     "group": "holding"
    }
   },
   {
-   "nse": "RECLTD",
-   "title": "HG Infra bags Rs 155 crore annual transmission charge project from REC Power; order book reaches Rs 13,840 crore",
-   "source": "ET Now",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPcElad2dnNjdmaVlqemNtOU9wU2NnQmRpY1BuV050amhtTk9KRW5GYWY3VVB4aVRwNkw2SFd3dlk4Ry03RlpZZTZxUVA5QkZzY3N3eFNBc184UkhROEVBUWtPOVhJU19RQlJrM2R5dnI1aUtjSjdYdzBaYVh2OU9GNnZnV3B2WTRBUWR4bXRpdWVqYlBscnlxWXBsTlJRQVpzbTR3ZjI3SDdWRkx6WlRiSGFrVHB2c1hEeXA0Vm9LUE41V1lqOEg1aWpmZUI5SXhpbkN3Rm1kdFJDOHdULUgxQTk2Q1VhSHpZSkdaSG5QRTdlaVR4ejhR0gH8AUFVX3lxTE5kb1FzcEMwc19obXhTcVBWSkZLc0UyeHl6eFRvQk8wYVVmaDBIak9SZllMZTI4eHFVVHF5NnFIckE5MzMwVmRFVU5hQ0RNYm5aZ1F1b3FJbi1UUWd5VVBKZE5EdW5pdFc3SVJJb3lzSW1oalllRVJFVWU5dzAxcUlCbkdwNXJTUE45SUNvRmFVZ1F0c2kwTDdjV2ZnQU5PUHVSVHAyajFGU2F4bmxEckdxdEN2b0JnS2ZNeEdBZ0o1M3BzclktSHZtWlQ0N2tZbEJvNU5USjh5eGFNUENHVlNhelp3bWJ3cnJndGNVeEYzVTlFclVBa09RMDUyeg?oc=5",
-   "when": "2026-12-05T17:12+05:30",
-   "rule": "order (win|worth|from)|bags|wins .*order|contract worth|letter of award",
-   "trusted": false,
-   "stock": {
-    "nse": "RECLTD",
-    "name": "REC Limited",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "JMFINANCIL",
-   "title": "Quote on RBI MPC policy by Mr. Killol Pandya, Head of Fixed Income, JM Financial Asset Management Ltd",
-   "source": "Investment Guru India",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZHQ3ZXpxdk5SRk0wZU5QcWxPVlFPcDVaTi1qRzg4RGRuaGJjN09XdkNZR3NIQ21iRUV5dzFZdjFZVFNvWVNEUVpPSkVWTjVMbUlSRWtHNU1aNnprYXJOSUtnSWRvdlRmZ3dESk5RdkJUY0szYXRWUjdOd3c2N1JkNE9uSldqWnRGX2NicUJQQ0Jqd0xNQkhvWU1aSl9UaUxEZ0Z1YzQ4aVFtYmxNdjh3enZIWTdBcTV1M3dVOGszZ3dyLWRHZXNORHl3M2U0N3kxOHNEbkNYU3VXS202WnJScDRWNVJqdw?oc=5",
-   "when": "2026-12-05T15:50+05:30",
-   "rule": "probe|\\braid|\\bsearch(es)?\\b|\\bED\\b|enforcement directorate|sebi|\\brbi\\b|penalt|\\bfined?\\b|\\bban(s|ned)?\\b|show.?cause|nclt|insolvency",
-   "trusted": false,
-   "stock": {
-    "nse": "JMFINANCIL",
-    "name": "JM Financial",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "SATIN",
-   "title": "Satin Creditcare Network Ltd Downgraded to Hold Amid Mixed Technical and Valuation Signals",
+   "nse": "VIYASH",
+   "title": "Viyash Scientific Ltd Downgraded to Sell Amid Mixed Financial and Technical Signals",
    "source": "MarketsMojo",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNnFrNHBaQ1NEaExfb0p3WEFKeVZBNW5lRllZT1NrclRWQlRPRnY1R3lXblFXTHJybHZqUkcwSFZGQk5RdHhKTWZ4R2xMSWlkQlFKZ1AwMXBMOUhHTWpyb050SHhpZ1I4RFc3Njh0X2pUZkh3Z2ZOUmlxTGZWajltaEIxSE9yNXM3M3pnNGpVQkRIaXZaenlYNS1ZWGc4V2JSX1I4UTl5c2x5V0JnUndybUZka29kenVMY21hU3NWUmx6Q2c3Sk9GNWIwM2xUbzBvN0lQMmswdVV5bmVRSHFGQThaTUJiXzQ?oc=5",
-   "when": "2026-12-05T15:34+05:30",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxON2tic2lWc1p1RmVFbGc1X01WVlJWd3VYQ1J3RnNROGY5Nl92dWc0SXhyT1ROeldCczI4OEZmRU5iY1J5NnJCa2lmUHdxM004NDZGMzZhV2xrYXhRZkx0TnJpS1lMNFNhcHN4VjZyeGU3VkJqU2lWNTdjWERyTFQ5V0dWclpCYXhPVG5nZk94eXN1c05sLXQ3NzExU2NiN1VtNlJ1RFZ4Z2xGR2pVX2dPMW4ySXFrTEhKSGU5SHFWQVVpOGxZWkk2U3NqcXkyVVA0QlVwQXFZYWxTcTZackE?oc=5",
+   "when": "2026-12-06T09:01+05:30",
    "rule": "downgrad|upgrad|rating|crisil|icra|care ratings|india ratings|moody|fitch",
    "trusted": false,
    "stock": {
-    "nse": "SATIN",
-    "name": "Satin Creditcare Network",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "SATIN",
-   "title": "Quote on RBI Monetary Policy Committee for December 2026 By Dr. HP Singh, Founder, Chairman and Managing Director, Satin Creditcare Network Limited",
-   "source": "Investment Guru India",
-   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNaWtPS3JFQ2V2bnF4dDIwMTNxSkFqMG1UUlFDMzlYNHBvaUFyNWNQamZCUGhTcWZUcDlJWmsxUndRTVFPUlppN1o2SVBYM05vQ2FvZmRrZFlTbzhHaXNEdnZaenYyVk8teTNWYnJSTUs0cGJNTzhvS09yOXI4WHZSUElJNEVYNDVFMzNsalFXZzNYZkNTdWZMVVNfclFTSU5hV3pnN3FTeFFIVU4tWk5qX2dibGZrQVhWX3Vkd0xBSWtVU2NTa0N0YmZDVDdadjNRUHdpV0Z5RXZCVXpHTXFjMmYxVGZsM3F6dFBaTWpLSW5nZ042UkdJX3o0ZV9yY19aeldjSFBUM0l1TFpXY0ZNM0tqam9RUElubGoxTS1ieHdkZw?oc=5",
-   "when": "2026-12-05T14:50+05:30",
-   "rule": "probe|\\braid|\\bsearch(es)?\\b|\\bED\\b|enforcement directorate|sebi|\\brbi\\b|penalt|\\bfined?\\b|\\bban(s|ned)?\\b|show.?cause|nclt|insolvency",
-   "trusted": false,
-   "stock": {
-    "nse": "SATIN",
-    "name": "Satin Creditcare Network",
+    "nse": "VIYASH",
+    "name": "Viyash Scientific",
     "group": "holding"
    }
   },
   {
    "nse": "NORTHARC",
-   "title": "Northern ARC Capital Ltd Upgraded to Hold on Improved Quality and Technicals",
+   "title": "Northern ARC Capital Ltd Quality Grade Upgrade Signals Improving Business Fundamentals",
    "source": "MarketsMojo",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNDdIeC1GRFk0Zk9aaFJPcmlCNmNfVnRJaF9NRXkyUWVTS1NOMHdxNWhUUjd0N1U4NE9KUjV4Q1BNUDRDbzAzaldwYzlpTi0ybXpTMGx4MFZNMHEyX1NhOEhjc2tXNkhDMVFnM1JnVmFrRjMzOXdwYlhISEJUYWw5YjFjaHZGUWFtaC1lZkV5M3ZZWWxMZE9sWmRNUTZDOWxPVnprYUFPdDNhZ2xLWEd2YWJ1TjI5NHAxZWJCb05SMHJYOU94aEREVUd6cHZWVC1TcGhRVw?oc=5",
-   "when": "2026-12-05T11:05+05:30",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNUxCQXpGNVlZN2ZueklmVWhoMmdwZjIzS0cyT0kyZWtZZUJnYThRUndoNzNkNVpUOF9vZ2VfQVAxSXhMSzlRRDZYNV9wR3hnNXRDczdRQmVJWkUyMFJYSUVqZXFSNFBRR1hsenQwc2N1UWxJcmFrbFYyYU9NRkpQeVowYVJQeVJoSDk2U0MxSUM0LXV3YVpzWUhoOWdxdHRHaXpiZEZKNEFuZ1N2NkJjMXRHbVJVNHNySk5yOE5iNWRjU1g4YmZQb3F4a19uZ3c4V0tmRkpnY1o0aUpu?oc=5",
+   "when": "2026-12-06T09:01+05:30",
    "rule": "downgrad|upgrad|rating|crisil|icra|care ratings|india ratings|moody|fitch",
    "trusted": false,
    "stock": {
@@ -579,8 +511,6 @@
  "diagnostics": [
   "BSE scrip list unavailable (HTTPError)",
   "BSE codes taken from bhavcopy 04 Dec",
-  "BSE announcements failed (HTTPError)",
-  "BSE announcements failed (JSONDecodeError)",
-  "BSE announcements failed (ReadTimeout)"
+  "BSE announcements failed (HTTPError)"
  ]
 }
