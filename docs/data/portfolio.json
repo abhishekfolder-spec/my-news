@@ -1,56 +1,164 @@
 {
- "generated": "2026-12-07T15:38+05:30",
- "since": "2026-12-06T09:38+05:30",
+ "generated": "2026-12-08T17:32+05:30",
+ "since": "2026-12-07T11:32+05:30",
  "stock_count": 45,
  "health": {
-  "NSE": "ok · 2",
+  "NSE": "ok · 12",
   "BSE": "unavailable",
-  "News": "ok · 3"
+  "News": "ok · 7"
  },
- "high": [],
- "medium": [],
+ "high": [
+  {
+   "nse": "SOLARA",
+   "exchange": "NSE",
+   "when": "2026-12-07T18:25+05:30",
+   "subject": "Updates",
+   "detail": "Solara Active Pharma Sciences Limited has informed the Exchange regarding conversion of partly paid-up Rights Equity Shares into fully paid-up equity shares in relation to the Rights Issue by the Company, upon receipt of the Call Monies, as applicable.",
+   "link": "https://nsearchives.nseindia.in/corporate/SOLARA_07122026182023_SE_letter_RICM_signed.pdf",
+   "text": "Updates Solara Active Pharma Sciences Limited has informed the Exchange regarding conversion of partly paid-up Rights Equity Shares into fully paid-up equity shares in relation to the Rights Issue by the Company, upon receipt of the Call Monies, as applicable.",
+   "tier": "high",
+   "rule": "qip|qualified institutions? placement|preferential (issue|allotment)|rights issue|warrants",
+   "exchange_set": [
+    "NSE"
+   ],
+   "links": [
+    [
+     "NSE",
+     "https://nsearchives.nseindia.in/corporate/SOLARA_07122026182023_SE_letter_RICM_signed.pdf"
+    ]
+   ],
+   "stock": {
+    "nse": "SOLARA",
+    "name": "Solara Active Pharma Sciences",
+    "group": "holding"
+   }
+  }
+ ],
+ "medium": [
+  {
+   "nse": "SAMHI",
+   "exchange": "NSE",
+   "when": "2026-12-08T16:16+05:30",
+   "subject": "Investor Presentation",
+   "detail": "Samhi Hotels Limited has informed the Exchange about Investor Presentation",
+   "link": "https://nsearchives.nseindia.in/corporate/Samhi_08122026161607_InvestorPresentation_CapitalMarketDay2026.pdf",
+   "text": "Investor Presentation Samhi Hotels Limited has informed the Exchange about Investor Presentation",
+   "tier": "medium",
+   "rule": "investor presentation",
+   "exchange_set": [
+    "NSE"
+   ],
+   "links": [
+    [
+     "NSE",
+     "https://nsearchives.nseindia.in/corporate/Samhi_08122026161607_InvestorPresentation_CapitalMarketDay2026.pdf"
+    ]
+   ],
+   "stock": {
+    "nse": "SAMHI",
+    "name": "SAMHI Hotels",
+    "group": "holding"
+   }
+  }
+ ],
  "other": [],
- "dropped": 2,
+ "dropped": 10,
  "news": [
   {
-   "nse": "NEULANDLAB",
-   "title": "Neuland Laboratories Receives ₹149.47 Crore Capital Subsidy Approval For Kakinada Plant",
-   "source": "Sahi",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeVJMei0zREhTTzdSdHdmd2xCdjBZMWhpMzRuMFhrTnlYdW9hUWJKQk5tX2xuelVwbDMyRVFDaFdJV0FwTDlQWjY4RnVaaHNvenZUQXNmSHB4WlQ3VXNYR1l4bktTWm40RXVJT0xBMldmUDhTdGFsaE4zR1NrUmxGM3VfRlZfWjZYUDBnZGwxckxzVmJmVy13TnhRcERIblJqNXdaVEt6TkJqZjU1a21CRmFR?oc=5",
-   "when": "2026-12-07T06:23+05:30",
+   "nse": "SAMHI",
+   "title": "Samhi Hotels targets 17-18% EBITDA CAGR through FY32 expansion plan",
+   "source": "scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONzlVSkh2MVlRZUk0NEtQd1hYcEYtQ2NwN2RORVh6eXlJdlBiQ1RmVUI2OXdxVV8tOEdiM0J5bzY0YzZuTjlqekdKMkFVZTJZUkNXMVJDeXA3c2RLbUo0MjlCWVB5ZDdCQl8xUGVqYU41dU1kM09zb0g4dGl3dzNJMjZBcDFyLS1kbFJ2OTlZdWpaaFlraWg4ZUxQd0MzOUZtZ3FKNzg2OG54cGdSZEl1UTByNEJPZW5XZ3dVWUo5bVQ?oc=5",
+   "when": "2026-12-08T16:33+05:30",
    "rule": "guidance|outlook|plant|capacity|expansion|shutdown|fire|strike|recall",
    "trusted": false,
    "stock": {
-    "nse": "NEULANDLAB",
-    "name": "Neuland Laboratories",
+    "nse": "SAMHI",
+    "name": "SAMHI Hotels",
     "group": "holding"
    }
   },
   {
-   "nse": "VIYASH",
-   "title": "Viyash Scientific Ltd Downgraded to Sell Amid Mixed Financial and Technical Signals",
-   "source": "MarketsMojo",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxON2tic2lWc1p1RmVFbGc1X01WVlJWd3VYQ1J3RnNROGY5Nl92dWc0SXhyT1ROeldCczI4OEZmRU5iY1J5NnJCa2lmUHdxM004NDZGMzZhV2xrYXhRZkx0TnJpS1lMNFNhcHN4VjZyeGU3VkJqU2lWNTdjWERyTFQ5V0dWclpCYXhPVG5nZk94eXN1c05sLXQ3NzExU2NiN1VtNlJ1RFZ4Z2xGR2pVX2dPMW4ySXFrTEhKSGU5SHFWQVVpOGxZWkk2U3NqcXkyVVA0QlVwQXFZYWxTcTZackE?oc=5",
-   "when": "2026-12-06T09:01+05:30",
-   "rule": "downgrad|upgrad|rating|crisil|icra|care ratings|india ratings|moody|fitch",
+   "nse": "GAIL",
+   "title": "GAIL India: Performance Update and Ongoing Capacity Expansion as of December 2026",
+   "source": "PSU Connect",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZzg4cVJqcE5WZnd5V25ERXhLeVEyWWZ4YUtGbGRzWFd3M3NGSXVIeld5TF9qUUpHMmZWNWlna3JSZGdfenFrVUo4V1VieHJYX29ncnY1eUZJRGt5cU1rTlFDLWdNcjBORkRwMGFmT2VURWdhQzl1am5ETWhBVmU4UXFacEg1UmYxMVM0QVhfN0FCV0sySjFlUlNIbWlRY3c1bnlJQWxTdVZOSkJIOGxUd2MwVVJVZVQwTlN3THBB?oc=5",
+   "when": "2026-12-08T15:14+05:30",
+   "rule": "guidance|outlook|plant|capacity|expansion|shutdown|fire|strike|recall",
    "trusted": false,
    "stock": {
-    "nse": "VIYASH",
-    "name": "Viyash Scientific",
+    "nse": "GAIL",
+    "name": "GAIL (India)",
     "group": "holding"
    }
   },
   {
-   "nse": "NORTHARC",
-   "title": "Northern ARC Capital Ltd Quality Grade Upgrade Signals Improving Business Fundamentals",
+   "nse": "ITC",
+   "title": "ITC shareholders approve final dividend, reappoint Hemant Bhargava",
+   "source": "scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRy1jS2tHNDMyYXkwUW1HNWVPbV9CQ3R6ZE9ja1ltTjMtQ2RpT3A0QUZLdUN0WGRoSkZ4T2hIZEQzYkVhTFlWaDdfWW9XeWd6MU5DMGEwd2FwV2R6SEg0TEgwVnV4TzB6SENyRzU3WUwxY2lRMzhQM1U1UmN1am1tVGx3VUhpOVhGYTBSTkdjdkd0ckNZaDVwZTVXbTVoVW4xRGpzWXVCZHA4Vl9kSjdBbTJ0aU0?oc=5",
+   "when": "2026-12-08T07:44+05:30",
+   "rule": "fraud|forensic|whistleblower|default|resign|steps down|quits|exit of|appoint",
+   "trusted": false,
+   "stock": {
+    "nse": "ITC",
+    "name": "ITC Limited",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "UJJIVANSFB",
+   "title": "Ujjivan Small Finance Bank raises FY27 ROA guidance to 1.8%-2.0% on lower credit costs",
+   "source": "scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPai1ER21Ec3dXblRiM3JSQ2xUa2E0Y2ZXU0tKNjJDbmZFdlF4R0NVY0J2b0tXeVRNU0xPN004MVJLZGxyTjFMYzZITEJ3ZWxTemJmcWFKMk0wU0xXcC00cmYyU3h6Mk8xWk9ZMURyX1VDRXEzZTRpUjF2MFdlZnpyMFhvZElDa18yTGM5YVhrYmxCVkkzUFZKLXNRcF90QkNfU0k4QW1GbGZ2YjE2SzFSSGdGZGxFUkFwVGt5czR3?oc=5",
+   "when": "2026-12-08T07:20+05:30",
+   "rule": "guidance|outlook|plant|capacity|expansion|shutdown|fire|strike|recall",
+   "trusted": false,
+   "stock": {
+    "nse": "UJJIVANSFB",
+    "name": "Ujjivan Small Finance Bank",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "PARAGMILK",
+   "title": "Parag Milk Foods Ltd Downgraded to Sell Amid Valuation and Financial Concerns",
    "source": "MarketsMojo",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNUxCQXpGNVlZN2ZueklmVWhoMmdwZjIzS0cyT0kyZWtZZUJnYThRUndoNzNkNVpUOF9vZ2VfQVAxSXhMSzlRRDZYNV9wR3hnNXRDczdRQmVJWkUyMFJYSUVqZXFSNFBRR1hsenQwc2N1UWxJcmFrbFYyYU9NRkpQeVowYVJQeVJoSDk2U0MxSUM0LXV3YVpzWUhoOWdxdHRHaXpiZEZKNEFuZ1N2NkJjMXRHbVJVNHNySk5yOE5iNWRjU1g4YmZQb3F4a19uZ3c4V0tmRkpnY1o0aUpu?oc=5",
-   "when": "2026-12-06T09:01+05:30",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVzhRekxIUC1tbVVJWS1CS2duU2k0cFBOMUxxd3drZm9TZVhtMnVGdTh4Rkh4SWx3di02VEJlOEFGYTRKU3ZGMmN0aWphZ3FWajRvWmNSVWNnM2Y4QWdWS3hXQmhDTnotY1M0UGlFdUUxcXNLcDVzUnhNTWEwUHBHdWxkdC1jbncyRWVZZWZDVGw4SkhIQ2tpRmRUelNxYWVHU2dENmg1N0hIVVRsalhqM2tQVzJYMFNHaUdGR2M4bUQ5c0JTc3FvVFhld2pfRnRzamM0UlpR?oc=5",
+   "when": "2026-12-07T19:08+05:30",
    "rule": "downgrad|upgrad|rating|crisil|icra|care ratings|india ratings|moody|fitch",
    "trusted": false,
    "stock": {
-    "nse": "NORTHARC",
-    "name": "Northern Arc Capital",
+    "nse": "PARAGMILK",
+    "name": "Parag Milk Foods",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "ITC",
+   "title": "ITC Targets 20% Higher Output from Rs 3,500-Crore Century Pulp Acquisition",
+   "source": "Dainik Jagran MP CG",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWUtRN2ZqelpDVnQ2RHBDN0tmOWs0X0paMjh5dk54NHlteGx6MTVOMW93WE8yQ19feFhiNXNVcVJ2d3lZeUtHMzBoX0RkMDlOVUFmellFMTNBRUxYOF9JWEp5RFlJa1JvV3BhWnc4bElpR0M5RHgwd1RjRGpYeWVnZ2tPaTcxemVzWklESkhIVmpzcmVXY09aMHJzYkZfeEEtdTRGUGI1ejUtNHpnaWw1VEZ1ZGk5R3B6MFlSRg?oc=5",
+   "when": "2026-12-07T16:53+05:30",
+   "rule": "acqui|merger|demerger|stake sale|stake buy|block deal|bulk deal|open offer|ofs|qip|fund ?rais|preferential",
+   "trusted": false,
+   "stock": {
+    "nse": "ITC",
+    "name": "ITC Limited",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "SOLARA",
+   "title": "Solara Active Pharma Sciences Ltd Shows Bullish Momentum Amid Technical Upgrades",
+   "source": "MarketsMojo",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbkVVb3hfaHJ6dzJ2NnpQM1JXY21wSklxcnpwVEZIV2tEdjBxZ1RNYUZhMUMxTWxYMzk4TTR6UFpHclJxLVd3TEhQcF9ZUUlaUDNDclhFY2NVWGE5eldSN2paZWpHWEVkTzVDVEUwenUyTVpFaXRPYm5BZm81TXBBNlctck9fXzlTWkU2ZVpNQ0Noa3NBNEk3QzVra0FJVm9zWVlMQTVnR0xkdzR3dHotd3dFdXdiNUQ0TjhOejFCSDhBU21MYThtcE5KRGZ5UjRDVXh6UQ?oc=5",
+   "when": "2026-12-07T05:33+05:30",
+   "rule": "downgrad|upgrad|rating|crisil|icra|care ratings|india ratings|moody|fitch",
+   "trusted": false,
+   "stock": {
+    "nse": "SOLARA",
+    "name": "Solara Active Pharma Sciences",
     "group": "holding"
    }
   }
@@ -510,7 +618,8 @@
  "backtest_days": null,
  "diagnostics": [
   "BSE scrip list unavailable (HTTPError)",
-  "BSE codes taken from bhavcopy 04 Dec",
-  "BSE announcements failed (HTTPError)"
+  "BSE codes taken from bhavcopy 07 Dec",
+  "BSE announcements failed (HTTPError)",
+  "BSE announcements failed (JSONDecodeError)"
  ]
 }
