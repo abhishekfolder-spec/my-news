@@ -1,67 +1,192 @@
 {
- "generated": "2026-12-09T18:37+05:30",
- "since": "2026-12-08T12:37+05:30",
+ "generated": "2026-12-10T21:07+05:30",
+ "since": "2026-12-09T15:07+05:30",
  "stock_count": 45,
  "health": {
-  "NSE": "ok · 17",
+  "NSE": "ok · 15",
   "BSE": "unavailable",
-  "News": "ok · 8"
+  "News": "ok · 6"
  },
  "high": [
   {
-   "nse": "UGROCAP",
+   "nse": "UJJIVANSFB",
    "exchange": "NSE",
-   "when": "2026-12-08T19:38+05:30",
-   "subject": "Credit Rating",
-   "detail": "Ugro Capital Limited has informed the Exchange about Credit Rating",
-   "link": "https://nsearchives.nseindia.in/corporate/UGROCAP_08122026193705_IndianCreditRating08122026.pdf",
-   "text": "Credit Rating Ugro Capital Limited has informed the Exchange about Credit Rating",
+   "when": "2026-12-10T15:05+05:30",
+   "subject": "Allotment of Securities",
+   "detail": "Ujjivan Small Finance Bank Limited has informed the Exchange regarding allotment of 63191619 securities pursuant to Preferential Issue on December 10, 2026",
+   "link": "https://nsearchives.nseindia.in/corporate/UJJIVANBANK_10122026150518_Intimation_Preferential_Allotment_10122026.pdf",
+   "text": "Allotment of Securities Ujjivan Small Finance Bank Limited has informed the Exchange regarding allotment of 63191619 securities pursuant to Preferential Issue on December 10, 2026",
    "tier": "high",
-   "rule": "credit rating|rating (action|revis|downgrad|upgrad|reaffirm)",
+   "rule": "qip|qualified institutions? placement|preferential (issue|allotment)|rights issue|warrants",
    "exchange_set": [
     "NSE"
    ],
    "links": [
     [
      "NSE",
-     "https://nsearchives.nseindia.in/corporate/UGROCAP_08122026193705_IndianCreditRating08122026.pdf"
+     "https://nsearchives.nseindia.in/corporate/UJJIVANBANK_10122026150518_Intimation_Preferential_Allotment_10122026.pdf"
     ]
    ],
    "stock": {
-    "nse": "UGROCAP",
-    "name": "Ugro Capital",
+    "nse": "UJJIVANSFB",
+    "name": "Ujjivan Small Finance Bank",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "VIYASH",
+   "exchange": "NSE",
+   "when": "2026-12-10T09:52+05:30",
+   "subject": "Resignation",
+   "detail": "Viyash Scientific Limited has informed the Exchange regarding Resignation of Mr Anuj Poddar as Non- Executive Director of the company w.e.f. December 10, 2026.",
+   "link": "https://nsearchives.nseindia.in/corporate/SEQUENT2_10122026095217_BM_Outcome_-_10_Dec_2026.pdf",
+   "text": "Resignation Viyash Scientific Limited has informed the Exchange regarding Resignation of Mr Anuj Poddar as Non- Executive Director of the company w.e.f. December 10, 2026.",
+   "tier": "high",
+   "rule": "resignation|cessation|appointment of .{0,60}(\\bmd\\b|\\bceo\\b|\\bcfo\\b|managing director|chief executive|chief financial|whole[- ]time)",
+   "exchange_set": [
+    "NSE"
+   ],
+   "links": [
+    [
+     "NSE",
+     "https://nsearchives.nseindia.in/corporate/SEQUENT2_10122026095217_BM_Outcome_-_10_Dec_2026.pdf"
+    ]
+   ],
+   "stock": {
+    "nse": "VIYASH",
+    "name": "Viyash Scientific",
     "group": "holding"
    }
   }
  ],
  "medium": [
   {
-   "nse": "SAMHI",
+   "nse": "EQUITASBNK",
    "exchange": "NSE",
-   "when": "2026-12-08T16:16+05:30",
-   "subject": "Investor Presentation",
-   "detail": "Samhi Hotels Limited has informed the Exchange about Investor Presentation",
-   "link": "https://nsearchives.nseindia.in/corporate/Samhi_08122026161607_InvestorPresentation_CapitalMarketDay2026.pdf",
-   "text": "Investor Presentation Samhi Hotels Limited has informed the Exchange about Investor Presentation",
+   "when": "2026-12-10T20:02+05:30",
+   "subject": "Change in Management",
+   "detail": "Equitas Small Finance Bank Limited has informed the Exchanges about change in Senior Management personnel of the Bank",
+   "link": "https://nsearchives.nseindia.in/corporate/EQUITASBNK_10122026200156_cismfinal.pdf",
+   "text": "Change in Management Equitas Small Finance Bank Limited has informed the Exchanges about change in Senior Management personnel of the Bank",
    "tier": "medium",
-   "rule": "investor presentation",
+   "rule": "change in (senior )?management|change in director|nominee director|change in status|subsidiary|\\bfine[sd]?\\b|medium term note|bond issue",
    "exchange_set": [
     "NSE"
    ],
    "links": [
     [
      "NSE",
-     "https://nsearchives.nseindia.in/corporate/Samhi_08122026161607_InvestorPresentation_CapitalMarketDay2026.pdf"
+     "https://nsearchives.nseindia.in/corporate/EQUITASBNK_10122026200156_cismfinal.pdf"
     ]
    ],
    "stock": {
-    "nse": "SAMHI",
-    "name": "SAMHI Hotels",
+    "nse": "EQUITASBNK",
+    "name": "Equitas Small Finance Bank",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "ADVENZYMES",
+   "exchange": "NSE",
+   "when": "2026-12-10T17:08+05:30",
+   "subject": "Updates",
+   "detail": "Advanced Enzyme Technologies Limited has informed the Exchange regarding 'Withdrawal of reclassification application by few Promoter Group members'.",
+   "link": "https://nsearchives.nseindia.in/corporate/AETL_10122026170757_Intimation.pdf",
+   "text": "Updates Advanced Enzyme Technologies Limited has informed the Exchange regarding 'Withdrawal of reclassification application by few Promoter Group members'.",
+   "tier": "medium",
+   "rule": "reclassification|promoter group",
+   "exchange_set": [
+    "NSE"
+   ],
+   "links": [
+    [
+     "NSE",
+     "https://nsearchives.nseindia.in/corporate/AETL_10122026170757_Intimation.pdf"
+    ]
+   ],
+   "stock": {
+    "nse": "ADVENZYMES",
+    "name": "Advanced Enzyme Technologies",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "VIYASH",
+   "exchange": "NSE",
+   "when": "2026-12-10T09:50+05:30",
+   "subject": "Change in Director(s)",
+   "detail": "Viyash Scientific Limited has informed the Exchange regarding Change in Director(s) of the company.",
+   "link": "https://nsearchives.nseindia.in/corporate/SEQUENT2_10122026095004_BM_Outcome_-_10_Dec_2026.pdf",
+   "text": "Change in Director(s) Viyash Scientific Limited has informed the Exchange regarding Change in Director(s) of the company.",
+   "tier": "medium",
+   "rule": "change in (senior )?management|change in director|nominee director|change in status|subsidiary|\\bfine[sd]?\\b|medium term note|bond issue",
+   "exchange_set": [
+    "NSE"
+   ],
+   "links": [
+    [
+     "NSE",
+     "https://nsearchives.nseindia.in/corporate/SEQUENT2_10122026095004_BM_Outcome_-_10_Dec_2026.pdf"
+    ]
+   ],
+   "stock": {
+    "nse": "VIYASH",
+    "name": "Viyash Scientific",
     "group": "holding"
    }
   }
  ],
  "other": [
+  {
+   "nse": "JUBLINGREA",
+   "exchange": "NSE",
+   "when": "2026-12-10T15:17+05:30",
+   "subject": "General Updates",
+   "detail": "Jubilant Ingrevia Limited has informed the Exchange about General Updates",
+   "link": "https://nsearchives.nseindia.in/corporate/JUBLINGREA_10122026151711_Intimation_of_ESOP_10122026.pdf",
+   "text": "General Updates Jubilant Ingrevia Limited has informed the Exchange about General Updates",
+   "tier": "other",
+   "rule": null,
+   "exchange_set": [
+    "NSE"
+   ],
+   "links": [
+    [
+     "NSE",
+     "https://nsearchives.nseindia.in/corporate/JUBLINGREA_10122026151711_Intimation_of_ESOP_10122026.pdf"
+    ]
+   ],
+   "stock": {
+    "nse": "JUBLINGREA",
+    "name": "Jubilant Ingrevia",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "VIYASH",
+   "exchange": "NSE",
+   "when": "2026-12-10T09:54+05:30",
+   "subject": "Updates",
+   "detail": "Viyash Scientific Limited has informed the Exchange regarding 'General Update'.",
+   "link": "https://nsearchives.nseindia.in/corporate/SEQUENT2_10122026095409_BM_Outcome_-_10_Dec_2026.pdf",
+   "text": "Updates Viyash Scientific Limited has informed the Exchange regarding 'General Update'.",
+   "tier": "other",
+   "rule": null,
+   "exchange_set": [
+    "NSE"
+   ],
+   "links": [
+    [
+     "NSE",
+     "https://nsearchives.nseindia.in/corporate/SEQUENT2_10122026095409_BM_Outcome_-_10_Dec_2026.pdf"
+    ]
+   ],
+   "stock": {
+    "nse": "VIYASH",
+    "name": "Viyash Scientific",
+    "group": "holding"
+   }
+  },
   {
    "nse": "UGROCAP",
    "exchange": "NSE",
@@ -136,169 +261,91 @@
     "name": "Power Grid Corporation of India",
     "group": "holding"
    }
-  },
-  {
-   "nse": "POWERGRID",
-   "exchange": "NSE",
-   "when": "2026-12-08T22:59+05:30",
-   "subject": "General Updates",
-   "detail": "Power Grid Corporation of India Limited has informed the Exchange about Investment approval by Committee of Directors on Investment on Projects of POWERGRID.",
-   "link": "https://nsearchives.nseindia.in/corporate/POWERGRID1_08122026225919_BSENSECoIPdt08122026_F.pdf",
-   "text": "General Updates Power Grid Corporation of India Limited has informed the Exchange about Investment approval by Committee of Directors on Investment on Projects of POWERGRID.",
-   "tier": "other",
-   "rule": null,
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/POWERGRID1_08122026225919_BSENSECoIPdt08122026_F.pdf"
-    ]
-   ],
-   "stock": {
-    "nse": "POWERGRID",
-    "name": "Power Grid Corporation of India",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "COHANCE",
-   "exchange": "NSE",
-   "when": "2026-12-08T19:34+05:30",
-   "subject": "General Updates",
-   "detail": "Cohance Lifesciences Limited has informed the Exchange about Revocation of TGPCB closure directions for the Company s manufacturing site at Suryapet",
-   "link": "https://nsearchives.nseindia.in/corporate/SUVENPHARMROHIT_08122026193430_Cohance_TGPCB_revocation_order_8Dec26.pdf",
-   "text": "General Updates Cohance Lifesciences Limited has informed the Exchange about Revocation of TGPCB closure directions for the Company s manufacturing site at Suryapet",
-   "tier": "other",
-   "rule": null,
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/SUVENPHARMROHIT_08122026193430_Cohance_TGPCB_revocation_order_8Dec26.pdf"
-    ]
-   ],
-   "stock": {
-    "nse": "COHANCE",
-    "name": "Cohance Lifesciences",
-    "group": "holding"
-   }
   }
  ],
- "dropped": 10,
+ "dropped": 5,
  "news": [
   {
-   "nse": "RBA",
-   "title": "Open offer for Restaurant Brands Asia at ₹70.39 per share",
-   "source": "scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT3pwSER0OTQ0cS1IR0VGUTJCTVRyemhXMHBMaEJMMENXNUZiN3lKT0NqcHhuWTNoZ09Cd05tb3JObzR2Q2JLODRUQmREdjZkRmZINi1qZ1ZvaWpCWGpLYjl0MjE3aE40eVhVUllkUFRrMTdBaEt6TzJZbEl2Ty1fVWZ2ek9TSzdsY1lGdG1NMC1jMF9xa1VIT2hZUW16aFJ0OGhHS3pHdTNoWmc?oc=5",
-   "when": "2026-12-09T03:41+05:30",
-   "rule": "acqui|merger|demerger|stake sale|stake buy|block deal|bulk deal|open offer|ofs|qip|fund ?rais|preferential",
-   "trusted": false,
-   "stock": {
-    "nse": "RBA",
-    "name": "Restaurant Brands Asia",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "COHANCE",
-   "title": "Cohance Lifesciences Resumes Suryapet Plant Operations As TGPCB Revokes Closure For 3 Months",
-   "source": "Sahi",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTmJiR0FQbGtRRDZVTWVUdkFaWldTQ1VXTzdsUTNPaDYzbmFib1JRaXlFekpjMmdmbFlqZ2Vmd09Lc0g4ekxGd3BraWNYV0VnaGRBVmU0VWZQUFh2dExVc2F6aE1qX01LOVh2cFZpb29GZFdqNFN1OURuamYwQ3E4X2VqZ3J1V2V1VTVpZ1JXQ3ktVU4wUWwxTlF4aDRyUHo3U1ZraHg1cFRPVVdWeVpKcktMc0FpU2RhUmc?oc=5",
-   "when": "2026-12-08T20:24+05:30",
-   "rule": "guidance|outlook|plant|capacity|expansion|shutdown|fire|strike|recall",
-   "trusted": false,
-   "stock": {
-    "nse": "COHANCE",
-    "name": "Cohance Lifesciences",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "COHANCE",
-   "title": "Cohance Lifesciences gets Telangana Pollution Board nod to restart Suryapet plant",
-   "source": "CNBC TV18",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxON0E3SlVDUmZtOGtadVVGYzRHb2pvajAxQjVVUlpSbFA0WTBuU3I1S01rYWE2X0xWSHA5c2FQazJBd3dJN0daZGJpSE93dENLUzZwU2JYWnBkbG1ibnZuUDdjbXdYdDMzMzhDc0pNdHZxQ0tNekk3QnBiWU1VbWp1SFJOUzZCZHhDdHJDOVc2aThDU0RTd1Z6YmFQNUplZ2hxQlNEdkhwbW9PcUowY3hwQUMwdjVTRXJvU2RndGRtaWFTcl84dVl5b2t3NkxhT2pMcHRZRjMxdW1oSE5YZ2fSAeMBQVVfeXFMT0tESno0aXFRYUxseTExQ1MwTXhDU2ZwbVhnZnc2Vzk3Zm9WRjR0Z2tNMXdHR2ZUSkJHdFE4UkE3OHdFajVYVmdnUFhsX1dQZkxFX1Fmd216ZkZDa0ttWnhwdGxWRGtPamRwOEgydXlNb3ljdUQ4S3U1aW4zVzRWVVY1cGlqLTFGd3hMRDhsU0YyLXpJbXpuM3lIRkNpWkROeE5LY1VTdkVlTW1MYlY3dTZxaEVqTFlJUkRHZ1BoTzlaV2h5dk8yNEhPRzUwcXpEcEdFRDR2emNvMnEtZFQ2eUZsWmc?oc=5",
-   "when": "2026-12-08T20:01+05:30",
-   "rule": "guidance|outlook|plant|capacity|expansion|shutdown|fire|strike|recall",
+   "nse": "JMFINANCIL",
+   "title": "JM Financial upgrades Data Patterns: Can new capabilities and AMCA trigger 21% upside?",
+   "source": "The Financial Express",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaVhLNS1TOHFIZkZ4VHhIZWNLcEZ1bUJZRV9kWGhQRm84bm5pZkRpRG0xLW9SWm8zSUV1clQ5bXAwN1NJbEJxMUtrS2hTdm96X1A1RVpyZTdnRmd6Y2tkSVpRR3JlRXJLNDlwaUpOVU1QNTV3LWRIaXpEc3p4OHNsZE1aUVhFSFhLTXNUTmdSMnRldEZMSlpmZHpVeHJmd2hEUWREOGZVV29CaGF3aW1iNHlrdWFoMlZxaEpZX1pnV3R2TmxIcGtidFk1VVLSAdMBQVVfeXFMUDRlVzR6eXAzVTlENjRfSExRWGotOVZJeHh5N21PYVNkX29wVG1HR2JZRG9MeDFsNzA3cG13c3g3VzJlY1B5amt5V0RSejh5NnpnZzFqRDRMRWZnM0NyZmkyS19xY3NDc2Z3dDNDWWVBTmZwM0RQZHlJaVZTZEs1QkN0MnNtZ2dPb2R5T1B6bm0tMEdHRWdteFpfeWhlS1MtR1U4NEVBbzJYNkFkamVjZ1VxVVdLd2t5NElrZ185NjJjVHFOU0x6eUgxTHNsNnY0djBjZw?oc=5",
+   "when": "2026-12-10T16:12+05:30",
+   "rule": "downgrad|upgrad|rating|crisil|icra|care ratings|india ratings|moody|fitch",
    "trusted": true,
    "stock": {
-    "nse": "COHANCE",
-    "name": "Cohance Lifesciences",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "UGROCAP",
-   "title": "UGRO Capital (NSE:UGROCAP) IND A+ Rating Reaffirmed by India Ratings",
-   "source": "Kalkine India",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWnR1VTlvQUdJMlljYnFTZ3FZTlpUUjl2RnVuX0hINkNBOWloZlFmTk9tOXVSWFFhM2xyUElBclJ0VEhRU2hsWTcybjQtTjlPODZZTktGTjVoblc2Q2o1TzUyNjJTamQyMFBQQXliRG5OTVRNZEV5Rkt3Tkl4RExGcE1UUW1KaDVQZ216THUyY2k1RURzZzBwSndRYnY4dlUtT1VNTG9xXzBvUHZnMzBLbkdDUXFQVGpVWl9F?oc=5",
-   "when": "2026-12-08T19:38+05:30",
-   "rule": "downgrad|upgrad|rating|crisil|icra|care ratings|india ratings|moody|fitch",
-   "trusted": false,
-   "stock": {
-    "nse": "UGROCAP",
-    "name": "Ugro Capital",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "VOGL",
-   "title": "Vedanta Oil and Gas Ltd Downgraded to Strong Sell Amid Technical Weakness and Profitability Concerns",
-   "source": "MarketsMojo",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOdnZVREdYclItcnJTS013MktqXzhEWnB4ZmZhZ203alBSRURILVBpN1BKa2FaRU5LdU9uLXk5cFlXeU5Ld19ub2xvNG1hd2pzWFR0Qm5OUTFTWG5mcXdfTHRoVE5VZGg3NENtTlVHaURsX1ViOXlVTk04bW8wOWJuLTRWSW1QS2oxb3JSQWhVRW1FandGNDBMSzVpbXBEcndnWTF6T1hoT3g3X19pb1QwakQ5SFVESkFPdlRvVnpiMHIxQ2phaUxhbXhfaG9yN3hHT1JwSExtbU1nSjExZjhYSWVRalNiQWt4ZEVXVm81N05JdXBC?oc=5",
-   "when": "2026-12-08T18:20+05:30",
-   "rule": "downgrad|upgrad|rating|crisil|icra|care ratings|india ratings|moody|fitch",
-   "trusted": false,
-   "stock": {
-    "nse": "VOGL",
-    "name": "Vedanta Oil and Gas",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "GAIL",
-   "title": "GAIL India: Performance Update and Ongoing Capacity Expansion as of December 2026",
-   "source": "PSU Connect",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZzg4cVJqcE5WZnd5V25ERXhLeVEyWWZ4YUtGbGRzWFd3M3NGSXVIeld5TF9qUUpHMmZWNWlna3JSZGdfenFrVUo4V1VieHJYX29ncnY1eUZJRGt5cU1rTlFDLWdNcjBORkRwMGFmT2VURWdhQzl1am5ETWhBVmU4UXFacEg1UmYxMVM0QVhfN0FCV0sySjFlUlNIbWlRY3c1bnlJQWxTdVZOSkJIOGxUd2MwVVJVZVQwTlN3THBB?oc=5",
-   "when": "2026-12-08T15:14+05:30",
-   "rule": "guidance|outlook|plant|capacity|expansion|shutdown|fire|strike|recall",
-   "trusted": false,
-   "stock": {
-    "nse": "GAIL",
-    "name": "GAIL (India)",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "TIMETECHNO",
-   "title": "Time Technoplast Ltd. Downgraded to Hold Amid Mixed Technical and Valuation Signals",
-   "source": "MarketsMojo",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYWVuTU42cHkxTmFsVWhjVGpFLVlZOEVUcTRVOENnUjJYOWRSZ01URi1KeFpsMEJGQTk3NGIxY1hxOHlaOVo5eHh4MzZrb25sOVB6eUhRS3Q5YWJibDJZa0tXWWtJME9tOEZqdDhUbFBCd2N1Yy0xejJlMXdqTU94WUxNRW1VcFA5LXpuSmdWWlJINXhVR3YwRkw4VUVDdWNLSjlUN0x3Ty1aNWJsM2dyejJnNEtlN3NNWlZQU2lLZW4yUFVkZzduWXNRYmFIcGpBVmxWTFIzQy1xeE1a?oc=5",
-   "when": "2026-12-08T13:27+05:30",
-   "rule": "downgrad|upgrad|rating|crisil|icra|care ratings|india ratings|moody|fitch",
-   "trusted": false,
-   "stock": {
-    "nse": "TIMETECHNO",
-    "name": "Time Technoplast",
+    "nse": "JMFINANCIL",
+    "name": "JM Financial",
     "group": "holding"
    }
   },
   {
    "nse": "UJJIVANSFB",
-   "title": "Ujjivan Small Finance Bank raises FY27 ROA guidance to 1.8%-2.0% on lower credit costs",
-   "source": "scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPai1ER21Ec3dXblRiM3JSQ2xUa2E0Y2ZXU0tKNjJDbmZFdlF4R0NVY0J2b0tXeVRNU0xPN004MVJLZGxyTjFMYzZITEJ3ZWxTemJmcWFKMk0wU0xXcC00cmYyU3h6Mk8xWk9ZMURyX1VDRXEzZTRpUjF2MFdlZnpyMFhvZElDa18yTGM5YVhrYmxCVkkzUFZKLXNRcF90QkNfU0k4QW1GbGZ2YjE2SzFSSGdGZGxFUkFwVGt5czR3?oc=5",
-   "when": "2026-12-08T07:20+05:30",
-   "rule": "guidance|outlook|plant|capacity|expansion|shutdown|fire|strike|recall",
+   "title": "Ujjivan Small Finance Bank (NSE:UJJIVANSFB): What Does the Rs 409 Crore Preferential Allotment Mean?",
+   "source": "Kalkine India",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaTFRS2FnN2RCOVJIXzQ4S0tkVHFxeXJoNEJsQzJZNmhrYkFwYXpNa0I0QUpZR25VSTMyTy1adzFibTJBSngwcGxfUkdELURNQkNJcEI5cHBiWGtwcXNqWEpHWjc3bUpGZURJLUxtdVFkdlV5d2hoNUNEOExUcE5PRFA5Sjh4dWtNQmNjMDFvUThMaHlZNGdUb3NpU0dxaVQyRWFXT0g5cU9yQUVDU2NfSVhyZXZtcWhsWUhXYmltRVFqYkF3UThBSG9VRFVPSFRMUXBpb2Z3NkNUeVk?oc=5",
+   "when": "2026-12-10T15:05+05:30",
+   "rule": "acqui|merger|demerger|stake sale|stake buy|block deal|bulk deal|open offer|ofs|qip|fund ?rais|preferential",
    "trusted": false,
    "stock": {
     "nse": "UJJIVANSFB",
     "name": "Ujjivan Small Finance Bank",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "SAMHI",
+   "title": "Meesho drops 3% after block deal; Samhi Hotels rises 2% on Kotak buy call",
+   "source": "FlipItMoney",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZkRhVlNNQXFWOW93V2Z1dGktVm1HTnpFel9oNEU4NXU2dC1qNzFmYzJOenJoLW01SHVTYmxHdnZUYkpZR1JfZWQzNGpJaXc1M1A1aVNIa194Nm5EbmVYRVZJQ2RhdElUeG1JZTJWZjFMZkVweUo1UjgyRWxkd3luLTFGcHM4Mkp5cnhOQXlRUWRFTm4xbm1nczR4Zk4xUQ?oc=5",
+   "when": "2026-12-10T11:28+05:30",
+   "rule": "acqui|merger|demerger|stake sale|stake buy|block deal|bulk deal|open offer|ofs|qip|fund ?rais|preferential",
+   "trusted": false,
+   "stock": {
+    "nse": "SAMHI",
+    "name": "SAMHI Hotels",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "VIYASH",
+   "title": "Viyash Scientific appoints Vibhu Manya and approves new incentives plan",
+   "source": "Business Upturn",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQ09zZ0UyamhnS1E5OG9SWkdaOFZ3QndhemNtNTRDZkhzOWZDdHRFbzNpX2RKeWdWZWYzX1hNVF9tODFtYTJmMVBGVzkxbEZ4U29ydXpDTWpkbXRPYTB5WUFLZkRXaE51Nzl4bHJGRWRCaTVOTmViNUVtY0pQbGcyOGo4Vy1LZUVfVzU1UFA0MnM2ZnRNV2t0d3ZQdzE5SEx0SEhrUlJEQ1h4SGxp?oc=5",
+   "when": "2026-12-10T10:03+05:30",
+   "rule": "fraud|forensic|whistleblower|default|resign|steps down|quits|exit of|appoint",
+   "trusted": false,
+   "stock": {
+    "nse": "VIYASH",
+    "name": "Viyash Scientific",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "BANKINDIA",
+   "title": "PSU Bank Stocks Rally After RBI Hike: Bank of India Up 12.8%",
+   "source": "Univest",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XS2ROcEtoU0Y5U3hyUVZLNGJpQnZ1Qkk0NG9iV3RKN1FXNEp6Y29DaVh3SjRSQlpKM3NiWnlLODluaVhFeXltOF9PQU00bUFMaEVOLU1YZjBsUHJGUzdTYk5VX0ZYVXhLQWh1b3pPTHRaY3Bld2JGZmZRQnlGc0U?oc=5",
+   "when": "2026-12-10T09:56+05:30",
+   "rule": "probe|\\braid|\\bsearch(es)?\\b|\\bED\\b|enforcement directorate|sebi|\\brbi\\b|penalt|\\bfined?\\b|\\bban(s|ned)?\\b|show.?cause|nclt|insolvency",
+   "trusted": false,
+   "stock": {
+    "nse": "BANKINDIA",
+    "name": "Bank of India",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "JMFINANCIL",
+   "title": "Dixon Tech shares get a 'double downgrade' from JM Financial on two major headwinds - CNBC TV18",
+   "source": "LinkedIn",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZmZhNmNpVUhORUdkYkk4WUJqNHluUF9Sal9pV3ljOG9zZ25MNExKRFRXSEVmTGdYYmI3RXhmblo5a19fWFFoN0F0UEtLa0hKNjc3dWRKS2k4ODF2OEl0WVVVdzAtdVhZbGIxVmZRYVQyeEZrNUlKU2Vha2dMZEprUnJMVGl4N0JhSTJ2andUcDRDaVpOaDdrcGJMQ1lVRDlHRGhOUlphdzI0SE9pM1dDNGtDdXFjdw?oc=5",
+   "when": "2026-12-09T12:25+05:30",
+   "rule": "downgrad|upgrad|rating|crisil|icra|care ratings|india ratings|moody|fitch",
+   "trusted": false,
+   "stock": {
+    "nse": "JMFINANCIL",
+    "name": "JM Financial",
     "group": "holding"
    }
   }
@@ -758,10 +805,10 @@
  "backtest_days": null,
  "diagnostics": [
   "BSE scrip list unavailable (HTTPError)",
-  "BSE codes taken from bhavcopy 08 Dec",
-  "BSE announcements failed (JSONDecodeError)",
+  "BSE codes taken from bhavcopy 09 Dec",
   "BSE announcements failed (HTTPError)",
+  "BSE announcements failed (JSONDecodeError)",
   "BSE announcements failed (ReadTimeout)",
-  "Google News: 3 of 54 searches failed, 10 empty (HTTPError 522, ReadTimeout)"
+  "Google News: 1 of 54 searches failed, 13 empty (HTTPError 522)"
  ]
 }
