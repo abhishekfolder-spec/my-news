@@ -1,65 +1,140 @@
 {
- "generated": "2026-12-10T21:07+05:30",
- "since": "2026-12-09T15:07+05:30",
+ "generated": "2026-12-11T22:16+05:30",
+ "since": "2026-12-10T16:16+05:30",
  "stock_count": 45,
  "health": {
-  "NSE": "ok · 15",
+  "NSE": "ok · 16",
   "BSE": "unavailable",
   "News": "ok · 6"
  },
  "high": [
   {
-   "nse": "UJJIVANSFB",
+   "nse": "VOGL",
    "exchange": "NSE",
-   "when": "2026-12-10T15:05+05:30",
-   "subject": "Allotment of Securities",
-   "detail": "Ujjivan Small Finance Bank Limited has informed the Exchange regarding allotment of 63191619 securities pursuant to Preferential Issue on December 10, 2026",
-   "link": "https://nsearchives.nseindia.in/corporate/UJJIVANBANK_10122026150518_Intimation_Preferential_Allotment_10122026.pdf",
-   "text": "Allotment of Securities Ujjivan Small Finance Bank Limited has informed the Exchange regarding allotment of 63191619 securities pursuant to Preferential Issue on December 10, 2026",
+   "when": "2026-12-11T18:09+05:30",
+   "subject": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+   "detail": "Vedanta Oil and Gas Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+   "link": "https://nsearchives.nseindia.in/corporate/VOGL1_11122026180906_Litigation.pdf",
+   "text": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company Vedanta Oil and Gas Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
    "tier": "high",
-   "rule": "qip|qualified institutions? placement|preferential (issue|allotment)|rights issue|warrants",
+   "rule": "fraud|forensic|whistle ?blower|litigation|arbitration award|court order|disclosure under regulation 30.*(litigation|dispute)",
    "exchange_set": [
     "NSE"
    ],
    "links": [
     [
      "NSE",
-     "https://nsearchives.nseindia.in/corporate/UJJIVANBANK_10122026150518_Intimation_Preferential_Allotment_10122026.pdf"
+     "https://nsearchives.nseindia.in/corporate/VOGL1_11122026180906_Litigation.pdf"
     ]
    ],
    "stock": {
-    "nse": "UJJIVANSFB",
-    "name": "Ujjivan Small Finance Bank",
+    "nse": "VOGL",
+    "name": "Vedanta Oil and Gas",
     "group": "holding"
    }
   },
   {
-   "nse": "VIYASH",
+   "nse": "MEDIASSIST",
    "exchange": "NSE",
-   "when": "2026-12-10T09:52+05:30",
-   "subject": "Resignation",
-   "detail": "Viyash Scientific Limited has informed the Exchange regarding Resignation of Mr Anuj Poddar as Non- Executive Director of the company w.e.f. December 10, 2026.",
-   "link": "https://nsearchives.nseindia.in/corporate/SEQUENT2_10122026095217_BM_Outcome_-_10_Dec_2026.pdf",
-   "text": "Resignation Viyash Scientific Limited has informed the Exchange regarding Resignation of Mr Anuj Poddar as Non- Executive Director of the company w.e.f. December 10, 2026.",
+   "when": "2026-12-11T14:56+05:30",
+   "subject": "Post Buyback Public Announcement",
+   "detail": "Medi Assist Healthcare Services Limited has informed the Exchange about post Buyback Public Announcement",
+   "link": "https://nsearchives.nseindia.in/corporate/MEDIASSIST_11122026145634_MAHSPostbuybackPAsd.pdf",
+   "text": "Post Buyback Public Announcement Medi Assist Healthcare Services Limited has informed the Exchange about post Buyback Public Announcement",
    "tier": "high",
-   "rule": "resignation|cessation|appointment of .{0,60}(\\bmd\\b|\\bceo\\b|\\bcfo\\b|managing director|chief executive|chief financial|whole[- ]time)",
+   "rule": "buy-?back|bonus issue|stock split|sub-?division",
    "exchange_set": [
     "NSE"
    ],
    "links": [
     [
      "NSE",
-     "https://nsearchives.nseindia.in/corporate/SEQUENT2_10122026095217_BM_Outcome_-_10_Dec_2026.pdf"
+     "https://nsearchives.nseindia.in/corporate/MEDIASSIST_11122026145634_MAHSPostbuybackPAsd.pdf"
     ]
    ],
    "stock": {
-    "nse": "VIYASH",
-    "name": "Viyash Scientific",
+    "nse": "MEDIASSIST",
+    "name": "Medi Assist Healthcare Services",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "POWERGRID",
+   "exchange": "NSE",
+   "when": "2026-12-10T23:37+05:30",
+   "subject": "General Updates",
+   "detail": "Power Grid Corporation of India Limited has informed the Exchange about Incorporation of Joint Venture Company India-Nepal Cross Border Transmission Company Limited .",
+   "link": "https://nsearchives.nseindia.in/corporate/POWERGRID1_10122026233712_JVIntimation10122026.pdf",
+   "text": "General Updates Power Grid Corporation of India Limited has informed the Exchange about Incorporation of Joint Venture Company India-Nepal Cross Border Transmission Company Limited .",
+   "tier": "high",
+   "rule": "acquisition|amalgamation|merger|demerger|scheme of arrangement|divest|slump sale|joint venture|stake sale",
+   "exchange_set": [
+    "NSE"
+   ],
+   "links": [
+    [
+     "NSE",
+     "https://nsearchives.nseindia.in/corporate/POWERGRID1_10122026233712_JVIntimation10122026.pdf"
+    ]
+   ],
+   "stock": {
+    "nse": "POWERGRID",
+    "name": "Power Grid Corporation of India",
     "group": "holding"
    }
   }
  ],
  "medium": [
+  {
+   "nse": "ADVENZYMES",
+   "exchange": "NSE",
+   "when": "2026-12-11T17:40+05:30",
+   "subject": "Change in Director(s)",
+   "detail": "Advanced Enzyme Technologies Limited has informed the Exchange regarding Change in Director(s) of the company.",
+   "link": "https://nsearchives.nseindia.in/corporate/AETL_11122026174003_Intimation.pdf",
+   "text": "Change in Director(s) Advanced Enzyme Technologies Limited has informed the Exchange regarding Change in Director(s) of the company.",
+   "tier": "medium",
+   "rule": "change in (senior )?management|change in director|nominee director|change in status|subsidiary|\\bfine[sd]?\\b|medium term note|bond issue",
+   "exchange_set": [
+    "NSE"
+   ],
+   "links": [
+    [
+     "NSE",
+     "https://nsearchives.nseindia.in/corporate/AETL_11122026174003_Intimation.pdf"
+    ]
+   ],
+   "stock": {
+    "nse": "ADVENZYMES",
+    "name": "Advanced Enzyme Technologies",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "BANKINDIA",
+   "exchange": "NSE",
+   "when": "2026-12-11T14:48+05:30",
+   "subject": "Outcome of Board Meeting",
+   "detail": "Bank Of India has informed the Exchange regarding Outcome of Board Meeting held on December 11, 2026.",
+   "link": "https://nsearchives.nseindia.in/corporate/BANKINDIA5_11122026144746_Outcome.pdf",
+   "text": "Outcome of Board Meeting Bank Of India has informed the Exchange regarding Outcome of Board Meeting held on December 11, 2026.",
+   "tier": "medium",
+   "rule": "board meeting|intimation of board",
+   "exchange_set": [
+    "NSE"
+   ],
+   "links": [
+    [
+     "NSE",
+     "https://nsearchives.nseindia.in/corporate/BANKINDIA5_11122026144746_Outcome.pdf"
+    ]
+   ],
+   "stock": {
+    "nse": "BANKINDIA",
+    "name": "Bank of India",
+    "group": "holding"
+   }
+  },
   {
    "nse": "EQUITASBNK",
    "exchange": "NSE",
@@ -109,42 +184,17 @@
     "name": "Advanced Enzyme Technologies",
     "group": "holding"
    }
-  },
-  {
-   "nse": "VIYASH",
-   "exchange": "NSE",
-   "when": "2026-12-10T09:50+05:30",
-   "subject": "Change in Director(s)",
-   "detail": "Viyash Scientific Limited has informed the Exchange regarding Change in Director(s) of the company.",
-   "link": "https://nsearchives.nseindia.in/corporate/SEQUENT2_10122026095004_BM_Outcome_-_10_Dec_2026.pdf",
-   "text": "Change in Director(s) Viyash Scientific Limited has informed the Exchange regarding Change in Director(s) of the company.",
-   "tier": "medium",
-   "rule": "change in (senior )?management|change in director|nominee director|change in status|subsidiary|\\bfine[sd]?\\b|medium term note|bond issue",
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/SEQUENT2_10122026095004_BM_Outcome_-_10_Dec_2026.pdf"
-    ]
-   ],
-   "stock": {
-    "nse": "VIYASH",
-    "name": "Viyash Scientific",
-    "group": "holding"
-   }
   }
  ],
  "other": [
   {
-   "nse": "JUBLINGREA",
+   "nse": "GAIL",
    "exchange": "NSE",
-   "when": "2026-12-10T15:17+05:30",
+   "when": "2026-12-11T17:26+05:30",
    "subject": "General Updates",
-   "detail": "Jubilant Ingrevia Limited has informed the Exchange about General Updates",
-   "link": "https://nsearchives.nseindia.in/corporate/JUBLINGREA_10122026151711_Intimation_of_ESOP_10122026.pdf",
-   "text": "General Updates Jubilant Ingrevia Limited has informed the Exchange about General Updates",
+   "detail": "GAIL (India) Limited has informed the Exchange about General Updates",
+   "link": "https://nsearchives.nseindia.in/corporate/DEVIKA_11122026172518_Letter.pdf",
+   "text": "General Updates GAIL (India) Limited has informed the Exchange about General Updates",
    "tier": "other",
    "rule": null,
    "exchange_set": [
@@ -153,23 +203,23 @@
    "links": [
     [
      "NSE",
-     "https://nsearchives.nseindia.in/corporate/JUBLINGREA_10122026151711_Intimation_of_ESOP_10122026.pdf"
+     "https://nsearchives.nseindia.in/corporate/DEVIKA_11122026172518_Letter.pdf"
     ]
    ],
    "stock": {
-    "nse": "JUBLINGREA",
-    "name": "Jubilant Ingrevia",
+    "nse": "GAIL",
+    "name": "GAIL (India)",
     "group": "holding"
    }
   },
   {
-   "nse": "VIYASH",
+   "nse": "MEDIASSIST",
    "exchange": "NSE",
-   "when": "2026-12-10T09:54+05:30",
-   "subject": "Updates",
-   "detail": "Viyash Scientific Limited has informed the Exchange regarding 'General Update'.",
-   "link": "https://nsearchives.nseindia.in/corporate/SEQUENT2_10122026095409_BM_Outcome_-_10_Dec_2026.pdf",
-   "text": "Updates Viyash Scientific Limited has informed the Exchange regarding 'General Update'.",
+   "when": "2026-12-11T15:30+05:30",
+   "subject": "Appointment",
+   "detail": "Medi Assist Healthcare Services Limited has informed the Exchange regarding Appointment of Mr. Narasimha Prasad Bulusu, Chief People Officer as Senior Management Personnel of the Company",
+   "link": "https://nsearchives.nseindia.in/corporate/MEDIASSIST_11122026153043_MAHSAppointmetofSMPChiefPeopleOfficersd.pdf",
+   "text": "Appointment Medi Assist Healthcare Services Limited has informed the Exchange regarding Appointment of Mr. Narasimha Prasad Bulusu, Chief People Officer as Senior Management Personnel of the Company",
    "tier": "other",
    "rule": null,
    "exchange_set": [
@@ -178,93 +228,60 @@
    "links": [
     [
      "NSE",
-     "https://nsearchives.nseindia.in/corporate/SEQUENT2_10122026095409_BM_Outcome_-_10_Dec_2026.pdf"
+     "https://nsearchives.nseindia.in/corporate/MEDIASSIST_11122026153043_MAHSAppointmetofSMPChiefPeopleOfficersd.pdf"
     ]
    ],
    "stock": {
-    "nse": "VIYASH",
-    "name": "Viyash Scientific",
+    "nse": "MEDIASSIST",
+    "name": "Medi Assist Healthcare Services",
+    "group": "holding"
+   }
+  }
+ ],
+ "dropped": 7,
+ "news": [
+  {
+   "nse": "MEDIASSIST",
+   "title": "Medi Assist appoints Narasimha Prasad Bulusu as Chief People Officer",
+   "source": "scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVjl6S2pQbVhMWXlfa3kxOXowUnRRYk1ZbnJEOGhhM2dSVE10Vk9GYm5yOFVtVl80U1hrOVN6bGo0dDMzMEdfOE1OMTAyRkttN2tsUGFTbGVNLUhkSnRfMS00ZTdENHpUV1pIVUNBenJhRTczc1Via0ViMTdfVHJWckttS1dlenV1VEtlRDFYS21HZ3hEbnJwSTZLbjlmaklzMnprTUg2d1gzMjBudVYzV3JsOVNZTlFEV2kxRDZURQ?oc=5",
+   "when": "2026-12-11T15:58+05:30",
+   "rule": "fraud|forensic|whistleblower|default|resign|steps down|quits|exit of|appoint",
+   "trusted": false,
+   "stock": {
+    "nse": "MEDIASSIST",
+    "name": "Medi Assist Healthcare Services",
     "group": "holding"
    }
   },
   {
-   "nse": "UGROCAP",
-   "exchange": "NSE",
-   "when": "2026-12-09T17:30+05:30",
-   "subject": "Allotment of Securities",
-   "detail": "Ugro Capital Limited has informed the Exchange regarding allotment of 1,35,133 equity shares pursuant to conversion of Compulsorily Convertible Debentures on December 09, 2026",
-   "link": "https://nsearchives.nseindia.in/corporate/UGROCAP_09122026173024_DisclosureunderReg30AllotmentofSecurities081226.pdf",
-   "text": "Allotment of Securities Ugro Capital Limited has informed the Exchange regarding allotment of 1,35,133 equity shares pursuant to conversion of Compulsorily Convertible Debentures on December 09, 2026",
-   "tier": "other",
-   "rule": null,
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/UGROCAP_09122026173024_DisclosureunderReg30AllotmentofSecurities081226.pdf"
-    ]
-   ],
+   "nse": "JMFINANCIL",
+   "title": "JM Financial promoter to acquire up to 5 lakh shares from Kampani",
+   "source": "scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT1NZU3FJR0VqSndjbE9DaF9MMVhyeUhYY0xVc3VHbkEyN0pkSVJXc3Q0Qy0wNEV6QVJmdzBmSHpxbUR4TTR5M083RU9mUm5ReFNsZ2dET3Juc05HTlVhU2ZQdlVpRHhEeS1ESFJxTlQ0V1lxVzVXd3gtTkNXNWdxSWRVeVhBLS1CVGZrZmR1ZzU0djh4N0pkZHQxNUNRX1huVXFzbkhHV040djJnc2RvUg?oc=5",
+   "when": "2026-12-11T10:47+05:30",
+   "rule": "acqui|merger|demerger|stake sale|stake buy|block deal|bulk deal|open offer|ofs|qip|fund ?rais|preferential",
+   "trusted": false,
    "stock": {
-    "nse": "UGROCAP",
-    "name": "Ugro Capital",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "SATIN",
-   "exchange": "NSE",
-   "when": "2026-12-09T17:11+05:30",
-   "subject": "Allotment of Securities",
-   "detail": "Allotment of 27,900 Non Convertible Debentures on private placement basis",
-   "link": "https://nsearchives.nseindia.in/corporate/SATIN_09122026171100_SATIN_Allotment_Intimation.pdf",
-   "text": "Allotment of Securities Allotment of 27,900 Non Convertible Debentures on private placement basis",
-   "tier": "other",
-   "rule": null,
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/SATIN_09122026171100_SATIN_Allotment_Intimation.pdf"
-    ]
-   ],
-   "stock": {
-    "nse": "SATIN",
-    "name": "Satin Creditcare Network",
+    "nse": "JMFINANCIL",
+    "name": "JM Financial",
     "group": "holding"
    }
   },
   {
    "nse": "POWERGRID",
-   "exchange": "NSE",
-   "when": "2026-12-09T15:24+05:30",
-   "subject": "General Updates",
-   "detail": "Power Grid Corporation of India Limited has informed the Exchange about ISTS Scheme allotted to POWERGRID under Regulated Tariff Mechanism",
-   "link": "https://nsearchives.nseindia.in/corporate/POWERGRID1_09122026152410_BSENSEReg30DT09122026LOI_Signed.pdf",
-   "text": "General Updates Power Grid Corporation of India Limited has informed the Exchange about ISTS Scheme allotted to POWERGRID under Regulated Tariff Mechanism",
-   "tier": "other",
-   "rule": null,
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/POWERGRID1_09122026152410_BSENSEReg30DT09122026LOI_Signed.pdf"
-    ]
-   ],
+   "title": "Rs 270 Calls on Power Grid Corporation of India Ltd See Heavy Activity — What the Strike Price Tells You",
+   "source": "MarketsMojo",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeUFzTzJVQkk0dTNnbGg3ZTdkZEU2VDNVOUpEY0NyaExDTV9lU0EzRHZuVVZSdGVTV0Eydk1qcFZNRmNfSUVYZm5kbVJQcWhWdWV6Tzl4Y1hRb2NVR1pQbXpLRWFtelhVeHBGdGQ1UlBBeThfRWs0YXV2YjZZR0hMbmlfaFM3UjR2YU9TeFkza3pVa0JNLUx5dHRMSjlUd1I4RndMQVlxSDlJd3JiY1YyUzZzY1YtNEY0T3JITWk2NzRLWE1QQ3lrUTRVQlRNbzha?oc=5",
+   "when": "2026-12-11T08:25+05:30",
+   "rule": "guidance|outlook|plant|capacity|expansion|shutdown|fire|strike|recall",
+   "trusted": false,
    "stock": {
     "nse": "POWERGRID",
     "name": "Power Grid Corporation of India",
     "group": "holding"
    }
-  }
- ],
- "dropped": 5,
- "news": [
+  },
   {
    "nse": "JMFINANCIL",
    "title": "JM Financial upgrades Data Patterns: Can new capabilities and AMCA trigger 21% upside?",
@@ -304,48 +321,6 @@
    "stock": {
     "nse": "SAMHI",
     "name": "SAMHI Hotels",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "VIYASH",
-   "title": "Viyash Scientific appoints Vibhu Manya and approves new incentives plan",
-   "source": "Business Upturn",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQ09zZ0UyamhnS1E5OG9SWkdaOFZ3QndhemNtNTRDZkhzOWZDdHRFbzNpX2RKeWdWZWYzX1hNVF9tODFtYTJmMVBGVzkxbEZ4U29ydXpDTWpkbXRPYTB5WUFLZkRXaE51Nzl4bHJGRWRCaTVOTmViNUVtY0pQbGcyOGo4Vy1LZUVfVzU1UFA0MnM2ZnRNV2t0d3ZQdzE5SEx0SEhrUlJEQ1h4SGxp?oc=5",
-   "when": "2026-12-10T10:03+05:30",
-   "rule": "fraud|forensic|whistleblower|default|resign|steps down|quits|exit of|appoint",
-   "trusted": false,
-   "stock": {
-    "nse": "VIYASH",
-    "name": "Viyash Scientific",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "BANKINDIA",
-   "title": "PSU Bank Stocks Rally After RBI Hike: Bank of India Up 12.8%",
-   "source": "Univest",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XS2ROcEtoU0Y5U3hyUVZLNGJpQnZ1Qkk0NG9iV3RKN1FXNEp6Y29DaVh3SjRSQlpKM3NiWnlLODluaVhFeXltOF9PQU00bUFMaEVOLU1YZjBsUHJGUzdTYk5VX0ZYVXhLQWh1b3pPTHRaY3Bld2JGZmZRQnlGc0U?oc=5",
-   "when": "2026-12-10T09:56+05:30",
-   "rule": "probe|\\braid|\\bsearch(es)?\\b|\\bED\\b|enforcement directorate|sebi|\\brbi\\b|penalt|\\bfined?\\b|\\bban(s|ned)?\\b|show.?cause|nclt|insolvency",
-   "trusted": false,
-   "stock": {
-    "nse": "BANKINDIA",
-    "name": "Bank of India",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "JMFINANCIL",
-   "title": "Dixon Tech shares get a 'double downgrade' from JM Financial on two major headwinds - CNBC TV18",
-   "source": "LinkedIn",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZmZhNmNpVUhORUdkYkk4WUJqNHluUF9Sal9pV3ljOG9zZ25MNExKRFRXSEVmTGdYYmI3RXhmblo5a19fWFFoN0F0UEtLa0hKNjc3dWRKS2k4ODF2OEl0WVVVdzAtdVhZbGIxVmZRYVQyeEZrNUlKU2Vha2dMZEprUnJMVGl4N0JhSTJ2andUcDRDaVpOaDdrcGJMQ1lVRDlHRGhOUlphdzI0SE9pM1dDNGtDdXFjdw?oc=5",
-   "when": "2026-12-09T12:25+05:30",
-   "rule": "downgrad|upgrad|rating|crisil|icra|care ratings|india ratings|moody|fitch",
-   "trusted": false,
-   "stock": {
-    "nse": "JMFINANCIL",
-    "name": "JM Financial",
     "group": "holding"
    }
   }
@@ -805,10 +780,9 @@
  "backtest_days": null,
  "diagnostics": [
   "BSE scrip list unavailable (HTTPError)",
-  "BSE codes taken from bhavcopy 09 Dec",
+  "BSE codes taken from bhavcopy 10 Dec",
   "BSE announcements failed (HTTPError)",
   "BSE announcements failed (JSONDecodeError)",
-  "BSE announcements failed (ReadTimeout)",
-  "Google News: 1 of 54 searches failed, 13 empty (HTTPError 522)"
+  "BSE announcements failed (ReadTimeout)"
  ]
 }
