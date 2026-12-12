@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-11T22:16+05:30",
- "since": "2026-12-10T16:16+05:30",
+ "generated": "2026-12-12T21:17+05:30",
+ "since": "2026-12-11T15:17+05:30",
  "stock_count": 45,
  "health": {
-  "NSE": "ok · 16",
+  "NSE": "ok · 10",
   "BSE": "unavailable",
   "News": "ok · 6"
  },
@@ -30,56 +30,6 @@
    "stock": {
     "nse": "VOGL",
     "name": "Vedanta Oil and Gas",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "MEDIASSIST",
-   "exchange": "NSE",
-   "when": "2026-12-11T14:56+05:30",
-   "subject": "Post Buyback Public Announcement",
-   "detail": "Medi Assist Healthcare Services Limited has informed the Exchange about post Buyback Public Announcement",
-   "link": "https://nsearchives.nseindia.in/corporate/MEDIASSIST_11122026145634_MAHSPostbuybackPAsd.pdf",
-   "text": "Post Buyback Public Announcement Medi Assist Healthcare Services Limited has informed the Exchange about post Buyback Public Announcement",
-   "tier": "high",
-   "rule": "buy-?back|bonus issue|stock split|sub-?division",
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/MEDIASSIST_11122026145634_MAHSPostbuybackPAsd.pdf"
-    ]
-   ],
-   "stock": {
-    "nse": "MEDIASSIST",
-    "name": "Medi Assist Healthcare Services",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "POWERGRID",
-   "exchange": "NSE",
-   "when": "2026-12-10T23:37+05:30",
-   "subject": "General Updates",
-   "detail": "Power Grid Corporation of India Limited has informed the Exchange about Incorporation of Joint Venture Company India-Nepal Cross Border Transmission Company Limited .",
-   "link": "https://nsearchives.nseindia.in/corporate/POWERGRID1_10122026233712_JVIntimation10122026.pdf",
-   "text": "General Updates Power Grid Corporation of India Limited has informed the Exchange about Incorporation of Joint Venture Company India-Nepal Cross Border Transmission Company Limited .",
-   "tier": "high",
-   "rule": "acquisition|amalgamation|merger|demerger|scheme of arrangement|divest|slump sale|joint venture|stake sale",
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/POWERGRID1_10122026233712_JVIntimation10122026.pdf"
-    ]
-   ],
-   "stock": {
-    "nse": "POWERGRID",
-    "name": "Power Grid Corporation of India",
     "group": "holding"
    }
   }
@@ -109,84 +59,34 @@
     "name": "Advanced Enzyme Technologies",
     "group": "holding"
    }
-  },
-  {
-   "nse": "BANKINDIA",
-   "exchange": "NSE",
-   "when": "2026-12-11T14:48+05:30",
-   "subject": "Outcome of Board Meeting",
-   "detail": "Bank Of India has informed the Exchange regarding Outcome of Board Meeting held on December 11, 2026.",
-   "link": "https://nsearchives.nseindia.in/corporate/BANKINDIA5_11122026144746_Outcome.pdf",
-   "text": "Outcome of Board Meeting Bank Of India has informed the Exchange regarding Outcome of Board Meeting held on December 11, 2026.",
-   "tier": "medium",
-   "rule": "board meeting|intimation of board",
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/BANKINDIA5_11122026144746_Outcome.pdf"
-    ]
-   ],
-   "stock": {
-    "nse": "BANKINDIA",
-    "name": "Bank of India",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "EQUITASBNK",
-   "exchange": "NSE",
-   "when": "2026-12-10T20:02+05:30",
-   "subject": "Change in Management",
-   "detail": "Equitas Small Finance Bank Limited has informed the Exchanges about change in Senior Management personnel of the Bank",
-   "link": "https://nsearchives.nseindia.in/corporate/EQUITASBNK_10122026200156_cismfinal.pdf",
-   "text": "Change in Management Equitas Small Finance Bank Limited has informed the Exchanges about change in Senior Management personnel of the Bank",
-   "tier": "medium",
-   "rule": "change in (senior )?management|change in director|nominee director|change in status|subsidiary|\\bfine[sd]?\\b|medium term note|bond issue",
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/EQUITASBNK_10122026200156_cismfinal.pdf"
-    ]
-   ],
-   "stock": {
-    "nse": "EQUITASBNK",
-    "name": "Equitas Small Finance Bank",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "ADVENZYMES",
-   "exchange": "NSE",
-   "when": "2026-12-10T17:08+05:30",
-   "subject": "Updates",
-   "detail": "Advanced Enzyme Technologies Limited has informed the Exchange regarding 'Withdrawal of reclassification application by few Promoter Group members'.",
-   "link": "https://nsearchives.nseindia.in/corporate/AETL_10122026170757_Intimation.pdf",
-   "text": "Updates Advanced Enzyme Technologies Limited has informed the Exchange regarding 'Withdrawal of reclassification application by few Promoter Group members'.",
-   "tier": "medium",
-   "rule": "reclassification|promoter group",
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/AETL_10122026170757_Intimation.pdf"
-    ]
-   ],
-   "stock": {
-    "nse": "ADVENZYMES",
-    "name": "Advanced Enzyme Technologies",
-    "group": "holding"
-   }
   }
  ],
  "other": [
+  {
+   "nse": "MEDIASSIST",
+   "exchange": "NSE",
+   "when": "2026-12-11T22:52+05:30",
+   "subject": "Closure of Buy Back",
+   "detail": "Medi Assist Healthcare Services Limited has informed the Exchange regarding Closure of Buy Back with effect from December 11, 2026",
+   "link": "https://nsearchives.nseindia.in/corporate/MEDIASSIST_11122026225153_MAHSIntimationOnExtinguishmentOfSharessd.pdf",
+   "text": "Closure of Buy Back Medi Assist Healthcare Services Limited has informed the Exchange regarding Closure of Buy Back with effect from December 11, 2026",
+   "tier": "other",
+   "rule": null,
+   "exchange_set": [
+    "NSE"
+   ],
+   "links": [
+    [
+     "NSE",
+     "https://nsearchives.nseindia.in/corporate/MEDIASSIST_11122026225153_MAHSIntimationOnExtinguishmentOfSharessd.pdf"
+    ]
+   ],
+   "stock": {
+    "nse": "MEDIASSIST",
+    "name": "Medi Assist Healthcare Services",
+    "group": "holding"
+   }
+  },
   {
    "nse": "GAIL",
    "exchange": "NSE",
@@ -238,8 +138,50 @@
    }
   }
  ],
- "dropped": 7,
+ "dropped": 5,
  "news": [
+  {
+   "nse": "JMFINANCIL",
+   "title": "JM Financial awarded ESG rating of 77, recognised as 'Very Good'",
+   "source": "Business Upturn",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTXVYSUprRUFZR1FFQWxEcXg2VXZIbUFqdFpoQWlKVENTQmY1cU5vOFhpVkdIQzVGNENxS29wVWFYQ29Ob2dkVVBJZkQtV3hyTGw2aWwwNWt0NkhoRDhNU2JWSkdGRTNERkU5SE1YdXczLXVBRnpQamp1UlVJckF2bjBTWmdMQUQxdEE5Yzd1MzlPMmphSnF0ZGtpLXI4ZTN1OXJsZQ?oc=5",
+   "when": "2026-12-12T16:17+05:30",
+   "rule": "downgrad|upgrad|rating|crisil|icra|care ratings|india ratings|moody|fitch",
+   "trusted": false,
+   "stock": {
+    "nse": "JMFINANCIL",
+    "name": "JM Financial",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "JMFINANCIL",
+   "title": "JM Financial ESG Rating B+ Grade: What Investors Should Know",
+   "source": "Kalkine India",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTUEzd1RjWFE2V0g0Z3Mzb2JsR0dDdi16N2ZIRnZiQW53YjZ6R2RRbTFBY05zZ1M2OE1uWlpuNVVkM054ZzNrLVlDc1VjU3FYUU9DNTFfT0Y0WmhhYWlRcGJNQkcwd05oNnR1UzJxNW0xejRGWURHaG8wMUROTDc1ZDdFVDJFN3d4ZjRzUnExWUg0SERCY0F0aGU3WWRrUmNzNzdLRm1IcGRwTUJWcTg0Y0x0bWFUOHp5SXZGTGpQaw?oc=5",
+   "when": "2026-12-12T16:03+05:30",
+   "rule": "downgrad|upgrad|rating|crisil|icra|care ratings|india ratings|moody|fitch",
+   "trusted": false,
+   "stock": {
+    "nse": "JMFINANCIL",
+    "name": "JM Financial",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "ITC",
+   "title": "India clears ITC Infotech's Happiest Minds merger toward $758M combine",
+   "source": "Dealroom",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRnhiUmlDREdkcVEzSUd6SXR1Uko4SGxhWjNiOW9CRDlyc3YzQ19iZmVNUE9mVXk5d1RkMjdwYlVxd3pFQ19Ud0lNT2Z4eEIxNUlVd1BRZXZtMmtVTWQ5ajhrOXJFNDh3aG5ldy0wWXpQYXp6bnhHTEdGdjBXU0JJblE3UU9wcldxdFBIdW1tUm4tTEtlTHoxQWphVmUxS0IwWWpoZk93?oc=5",
+   "when": "2026-12-12T07:01+05:30",
+   "rule": "acqui|merger|demerger|stake sale|stake buy|block deal|bulk deal|open offer|ofs|qip|fund ?rais|preferential",
+   "trusted": false,
+   "stock": {
+    "nse": "ITC",
+    "name": "ITC Limited",
+    "group": "holding"
+   }
+  },
   {
    "nse": "MEDIASSIST",
    "title": "Medi Assist appoints Narasimha Prasad Bulusu as Chief People Officer",
@@ -255,6 +197,20 @@
    }
   },
   {
+   "nse": "UFBL",
+   "title": "Barbeque Nation Appoints New Cluster Chef, Noida",
+   "source": "https://safariindia.com/",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1teDUybEU2T0VfZ0tMMWU2bDBuWk02aS1CTml5TmwwbVNEUHd1NmIwNW13UFBfMXBXRUk3SWwyOHZ4TUlkTm52REItWEM1aVRGRGJ5NkFuV3FSeHlTSmFSdEZNNVNVYlF0bHRCM192MTB3bF9MNWNBT1duUEc?oc=5",
+   "when": "2026-12-11T15:04+05:30",
+   "rule": "fraud|forensic|whistleblower|default|resign|steps down|quits|exit of|appoint",
+   "trusted": false,
+   "stock": {
+    "nse": "UFBL",
+    "name": "United Foodbrands",
+    "group": "holding"
+   }
+  },
+  {
    "nse": "JMFINANCIL",
    "title": "JM Financial promoter to acquire up to 5 lakh shares from Kampani",
    "source": "scanx.trade",
@@ -265,62 +221,6 @@
    "stock": {
     "nse": "JMFINANCIL",
     "name": "JM Financial",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "POWERGRID",
-   "title": "Rs 270 Calls on Power Grid Corporation of India Ltd See Heavy Activity — What the Strike Price Tells You",
-   "source": "MarketsMojo",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeUFzTzJVQkk0dTNnbGg3ZTdkZEU2VDNVOUpEY0NyaExDTV9lU0EzRHZuVVZSdGVTV0Eydk1qcFZNRmNfSUVYZm5kbVJQcWhWdWV6Tzl4Y1hRb2NVR1pQbXpLRWFtelhVeHBGdGQ1UlBBeThfRWs0YXV2YjZZR0hMbmlfaFM3UjR2YU9TeFkza3pVa0JNLUx5dHRMSjlUd1I4RndMQVlxSDlJd3JiY1YyUzZzY1YtNEY0T3JITWk2NzRLWE1QQ3lrUTRVQlRNbzha?oc=5",
-   "when": "2026-12-11T08:25+05:30",
-   "rule": "guidance|outlook|plant|capacity|expansion|shutdown|fire|strike|recall",
-   "trusted": false,
-   "stock": {
-    "nse": "POWERGRID",
-    "name": "Power Grid Corporation of India",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "JMFINANCIL",
-   "title": "JM Financial upgrades Data Patterns: Can new capabilities and AMCA trigger 21% upside?",
-   "source": "The Financial Express",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaVhLNS1TOHFIZkZ4VHhIZWNLcEZ1bUJZRV9kWGhQRm84bm5pZkRpRG0xLW9SWm8zSUV1clQ5bXAwN1NJbEJxMUtrS2hTdm96X1A1RVpyZTdnRmd6Y2tkSVpRR3JlRXJLNDlwaUpOVU1QNTV3LWRIaXpEc3p4OHNsZE1aUVhFSFhLTXNUTmdSMnRldEZMSlpmZHpVeHJmd2hEUWREOGZVV29CaGF3aW1iNHlrdWFoMlZxaEpZX1pnV3R2TmxIcGtidFk1VVLSAdMBQVVfeXFMUDRlVzR6eXAzVTlENjRfSExRWGotOVZJeHh5N21PYVNkX29wVG1HR2JZRG9MeDFsNzA3cG13c3g3VzJlY1B5amt5V0RSejh5NnpnZzFqRDRMRWZnM0NyZmkyS19xY3NDc2Z3dDNDWWVBTmZwM0RQZHlJaVZTZEs1QkN0MnNtZ2dPb2R5T1B6bm0tMEdHRWdteFpfeWhlS1MtR1U4NEVBbzJYNkFkamVjZ1VxVVdLd2t5NElrZ185NjJjVHFOU0x6eUgxTHNsNnY0djBjZw?oc=5",
-   "when": "2026-12-10T16:12+05:30",
-   "rule": "downgrad|upgrad|rating|crisil|icra|care ratings|india ratings|moody|fitch",
-   "trusted": true,
-   "stock": {
-    "nse": "JMFINANCIL",
-    "name": "JM Financial",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "UJJIVANSFB",
-   "title": "Ujjivan Small Finance Bank (NSE:UJJIVANSFB): What Does the Rs 409 Crore Preferential Allotment Mean?",
-   "source": "Kalkine India",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaTFRS2FnN2RCOVJIXzQ4S0tkVHFxeXJoNEJsQzJZNmhrYkFwYXpNa0I0QUpZR25VSTMyTy1adzFibTJBSngwcGxfUkdELURNQkNJcEI5cHBiWGtwcXNqWEpHWjc3bUpGZURJLUxtdVFkdlV5d2hoNUNEOExUcE5PRFA5Sjh4dWtNQmNjMDFvUThMaHlZNGdUb3NpU0dxaVQyRWFXT0g5cU9yQUVDU2NfSVhyZXZtcWhsWUhXYmltRVFqYkF3UThBSG9VRFVPSFRMUXBpb2Z3NkNUeVk?oc=5",
-   "when": "2026-12-10T15:05+05:30",
-   "rule": "acqui|merger|demerger|stake sale|stake buy|block deal|bulk deal|open offer|ofs|qip|fund ?rais|preferential",
-   "trusted": false,
-   "stock": {
-    "nse": "UJJIVANSFB",
-    "name": "Ujjivan Small Finance Bank",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "SAMHI",
-   "title": "Meesho drops 3% after block deal; Samhi Hotels rises 2% on Kotak buy call",
-   "source": "FlipItMoney",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZkRhVlNNQXFWOW93V2Z1dGktVm1HTnpFel9oNEU4NXU2dC1qNzFmYzJOenJoLW01SHVTYmxHdnZUYkpZR1JfZWQzNGpJaXc1M1A1aVNIa194Nm5EbmVYRVZJQ2RhdElUeG1JZTJWZjFMZkVweUo1UjgyRWxkd3luLTFGcHM4Mkp5cnhOQXlRUWRFTm4xbm1nczR4Zk4xUQ?oc=5",
-   "when": "2026-12-10T11:28+05:30",
-   "rule": "acqui|merger|demerger|stake sale|stake buy|block deal|bulk deal|open offer|ofs|qip|fund ?rais|preferential",
-   "trusted": false,
-   "stock": {
-    "nse": "SAMHI",
-    "name": "SAMHI Hotels",
     "group": "holding"
    }
   }
@@ -780,9 +680,8 @@
  "backtest_days": null,
  "diagnostics": [
   "BSE scrip list unavailable (HTTPError)",
-  "BSE codes taken from bhavcopy 10 Dec",
+  "BSE codes taken from bhavcopy 11 Dec",
   "BSE announcements failed (HTTPError)",
-  "BSE announcements failed (JSONDecodeError)",
-  "BSE announcements failed (ReadTimeout)"
+  "BSE announcements failed (JSONDecodeError)"
  ]
 }
