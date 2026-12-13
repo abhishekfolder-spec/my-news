@@ -1,151 +1,23 @@
 {
- "generated": "2026-12-12T21:17+05:30",
- "since": "2026-12-11T15:17+05:30",
+ "generated": "2026-12-13T20:13+05:30",
+ "since": "2026-12-12T14:13+05:30",
  "stock_count": 45,
  "health": {
-  "NSE": "ok · 10",
+  "NSE": "ok · 1",
   "BSE": "unavailable",
-  "News": "ok · 6"
+  "News": "ok · 2"
  },
- "high": [
-  {
-   "nse": "VOGL",
-   "exchange": "NSE",
-   "when": "2026-12-11T18:09+05:30",
-   "subject": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
-   "detail": "Vedanta Oil and Gas Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
-   "link": "https://nsearchives.nseindia.in/corporate/VOGL1_11122026180906_Litigation.pdf",
-   "text": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company Vedanta Oil and Gas Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
-   "tier": "high",
-   "rule": "fraud|forensic|whistle ?blower|litigation|arbitration award|court order|disclosure under regulation 30.*(litigation|dispute)",
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/VOGL1_11122026180906_Litigation.pdf"
-    ]
-   ],
-   "stock": {
-    "nse": "VOGL",
-    "name": "Vedanta Oil and Gas",
-    "group": "holding"
-   }
-  }
- ],
- "medium": [
-  {
-   "nse": "ADVENZYMES",
-   "exchange": "NSE",
-   "when": "2026-12-11T17:40+05:30",
-   "subject": "Change in Director(s)",
-   "detail": "Advanced Enzyme Technologies Limited has informed the Exchange regarding Change in Director(s) of the company.",
-   "link": "https://nsearchives.nseindia.in/corporate/AETL_11122026174003_Intimation.pdf",
-   "text": "Change in Director(s) Advanced Enzyme Technologies Limited has informed the Exchange regarding Change in Director(s) of the company.",
-   "tier": "medium",
-   "rule": "change in (senior )?management|change in director|nominee director|change in status|subsidiary|\\bfine[sd]?\\b|medium term note|bond issue",
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/AETL_11122026174003_Intimation.pdf"
-    ]
-   ],
-   "stock": {
-    "nse": "ADVENZYMES",
-    "name": "Advanced Enzyme Technologies",
-    "group": "holding"
-   }
-  }
- ],
- "other": [
-  {
-   "nse": "MEDIASSIST",
-   "exchange": "NSE",
-   "when": "2026-12-11T22:52+05:30",
-   "subject": "Closure of Buy Back",
-   "detail": "Medi Assist Healthcare Services Limited has informed the Exchange regarding Closure of Buy Back with effect from December 11, 2026",
-   "link": "https://nsearchives.nseindia.in/corporate/MEDIASSIST_11122026225153_MAHSIntimationOnExtinguishmentOfSharessd.pdf",
-   "text": "Closure of Buy Back Medi Assist Healthcare Services Limited has informed the Exchange regarding Closure of Buy Back with effect from December 11, 2026",
-   "tier": "other",
-   "rule": null,
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/MEDIASSIST_11122026225153_MAHSIntimationOnExtinguishmentOfSharessd.pdf"
-    ]
-   ],
-   "stock": {
-    "nse": "MEDIASSIST",
-    "name": "Medi Assist Healthcare Services",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "GAIL",
-   "exchange": "NSE",
-   "when": "2026-12-11T17:26+05:30",
-   "subject": "General Updates",
-   "detail": "GAIL (India) Limited has informed the Exchange about General Updates",
-   "link": "https://nsearchives.nseindia.in/corporate/DEVIKA_11122026172518_Letter.pdf",
-   "text": "General Updates GAIL (India) Limited has informed the Exchange about General Updates",
-   "tier": "other",
-   "rule": null,
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/DEVIKA_11122026172518_Letter.pdf"
-    ]
-   ],
-   "stock": {
-    "nse": "GAIL",
-    "name": "GAIL (India)",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "MEDIASSIST",
-   "exchange": "NSE",
-   "when": "2026-12-11T15:30+05:30",
-   "subject": "Appointment",
-   "detail": "Medi Assist Healthcare Services Limited has informed the Exchange regarding Appointment of Mr. Narasimha Prasad Bulusu, Chief People Officer as Senior Management Personnel of the Company",
-   "link": "https://nsearchives.nseindia.in/corporate/MEDIASSIST_11122026153043_MAHSAppointmetofSMPChiefPeopleOfficersd.pdf",
-   "text": "Appointment Medi Assist Healthcare Services Limited has informed the Exchange regarding Appointment of Mr. Narasimha Prasad Bulusu, Chief People Officer as Senior Management Personnel of the Company",
-   "tier": "other",
-   "rule": null,
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/MEDIASSIST_11122026153043_MAHSAppointmetofSMPChiefPeopleOfficersd.pdf"
-    ]
-   ],
-   "stock": {
-    "nse": "MEDIASSIST",
-    "name": "Medi Assist Healthcare Services",
-    "group": "holding"
-   }
-  }
- ],
- "dropped": 5,
+ "high": [],
+ "medium": [],
+ "other": [],
+ "dropped": 1,
  "news": [
   {
    "nse": "JMFINANCIL",
    "title": "JM Financial awarded ESG rating of 77, recognised as 'Very Good'",
    "source": "Business Upturn",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTXVYSUprRUFZR1FFQWxEcXg2VXZIbUFqdFpoQWlKVENTQmY1cU5vOFhpVkdIQzVGNENxS29wVWFYQ29Ob2dkVVBJZkQtV3hyTGw2aWwwNWt0NkhoRDhNU2JWSkdGRTNERkU5SE1YdXczLXVBRnpQamp1UlVJckF2bjBTWmdMQUQxdEE5Yzd1MzlPMmphSnF0ZGtpLXI4ZTN1OXJsZQ?oc=5",
-   "when": "2026-12-12T16:17+05:30",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbl9kcXNxOThaMk10OFdSQ1J1dS1oQ2E3bkxubm1OR1hnT1FKNHB3ZFFhMnVrM1h5Qnk0UDhBdjQwOEtnSHQ5RkRhOGRUTnJ2ZnJfb2hKTnVUWVI1cnM2Mmg4NkpYb1daOGFwU0x1R25NOU43NW9CaHBnMlgxYVluTEVpTFZOQWd0a284azJ1bV9pc0k5eC1LbTg2LWI2SVU?oc=5",
+   "when": "2026-12-12T17:11+05:30",
    "rule": "downgrad|upgrad|rating|crisil|icra|care ratings|india ratings|moody|fitch",
    "trusted": false,
    "stock": {
@@ -161,62 +33,6 @@
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTUEzd1RjWFE2V0g0Z3Mzb2JsR0dDdi16N2ZIRnZiQW53YjZ6R2RRbTFBY05zZ1M2OE1uWlpuNVVkM054ZzNrLVlDc1VjU3FYUU9DNTFfT0Y0WmhhYWlRcGJNQkcwd05oNnR1UzJxNW0xejRGWURHaG8wMUROTDc1ZDdFVDJFN3d4ZjRzUnExWUg0SERCY0F0aGU3WWRrUmNzNzdLRm1IcGRwTUJWcTg0Y0x0bWFUOHp5SXZGTGpQaw?oc=5",
    "when": "2026-12-12T16:03+05:30",
    "rule": "downgrad|upgrad|rating|crisil|icra|care ratings|india ratings|moody|fitch",
-   "trusted": false,
-   "stock": {
-    "nse": "JMFINANCIL",
-    "name": "JM Financial",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "ITC",
-   "title": "India clears ITC Infotech's Happiest Minds merger toward $758M combine",
-   "source": "Dealroom",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRnhiUmlDREdkcVEzSUd6SXR1Uko4SGxhWjNiOW9CRDlyc3YzQ19iZmVNUE9mVXk5d1RkMjdwYlVxd3pFQ19Ud0lNT2Z4eEIxNUlVd1BRZXZtMmtVTWQ5ajhrOXJFNDh3aG5ldy0wWXpQYXp6bnhHTEdGdjBXU0JJblE3UU9wcldxdFBIdW1tUm4tTEtlTHoxQWphVmUxS0IwWWpoZk93?oc=5",
-   "when": "2026-12-12T07:01+05:30",
-   "rule": "acqui|merger|demerger|stake sale|stake buy|block deal|bulk deal|open offer|ofs|qip|fund ?rais|preferential",
-   "trusted": false,
-   "stock": {
-    "nse": "ITC",
-    "name": "ITC Limited",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "MEDIASSIST",
-   "title": "Medi Assist appoints Narasimha Prasad Bulusu as Chief People Officer",
-   "source": "scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVjl6S2pQbVhMWXlfa3kxOXowUnRRYk1ZbnJEOGhhM2dSVE10Vk9GYm5yOFVtVl80U1hrOVN6bGo0dDMzMEdfOE1OMTAyRkttN2tsUGFTbGVNLUhkSnRfMS00ZTdENHpUV1pIVUNBenJhRTczc1Via0ViMTdfVHJWckttS1dlenV1VEtlRDFYS21HZ3hEbnJwSTZLbjlmaklzMnprTUg2d1gzMjBudVYzV3JsOVNZTlFEV2kxRDZURQ?oc=5",
-   "when": "2026-12-11T15:58+05:30",
-   "rule": "fraud|forensic|whistleblower|default|resign|steps down|quits|exit of|appoint",
-   "trusted": false,
-   "stock": {
-    "nse": "MEDIASSIST",
-    "name": "Medi Assist Healthcare Services",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "UFBL",
-   "title": "Barbeque Nation Appoints New Cluster Chef, Noida",
-   "source": "https://safariindia.com/",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1teDUybEU2T0VfZ0tMMWU2bDBuWk02aS1CTml5TmwwbVNEUHd1NmIwNW13UFBfMXBXRUk3SWwyOHZ4TUlkTm52REItWEM1aVRGRGJ5NkFuV3FSeHlTSmFSdEZNNVNVYlF0bHRCM192MTB3bF9MNWNBT1duUEc?oc=5",
-   "when": "2026-12-11T15:04+05:30",
-   "rule": "fraud|forensic|whistleblower|default|resign|steps down|quits|exit of|appoint",
-   "trusted": false,
-   "stock": {
-    "nse": "UFBL",
-    "name": "United Foodbrands",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "JMFINANCIL",
-   "title": "JM Financial promoter to acquire up to 5 lakh shares from Kampani",
-   "source": "scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT1NZU3FJR0VqSndjbE9DaF9MMVhyeUhYY0xVc3VHbkEyN0pkSVJXc3Q0Qy0wNEV6QVJmdzBmSHpxbUR4TTR5M083RU9mUm5ReFNsZ2dET3Juc05HTlVhU2ZQdlVpRHhEeS1ESFJxTlQ0V1lxVzVXd3gtTkNXNWdxSWRVeVhBLS1CVGZrZmR1ZzU0djh4N0pkZHQxNUNRX1huVXFzbkhHV040djJnc2RvUg?oc=5",
-   "when": "2026-12-11T10:47+05:30",
-   "rule": "acqui|merger|demerger|stake sale|stake buy|block deal|bulk deal|open offer|ofs|qip|fund ?rais|preferential",
    "trusted": false,
    "stock": {
     "nse": "JMFINANCIL",
@@ -682,6 +498,7 @@
   "BSE scrip list unavailable (HTTPError)",
   "BSE codes taken from bhavcopy 11 Dec",
   "BSE announcements failed (HTTPError)",
-  "BSE announcements failed (JSONDecodeError)"
+  "BSE announcements failed (JSONDecodeError)",
+  "Google News: 3 of 54 searches failed, 14 empty (HTTPError 500, HTTPError 522)"
  ]
 }
