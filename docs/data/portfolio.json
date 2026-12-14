@@ -1,42 +1,172 @@
 {
- "generated": "2026-12-13T20:13+05:30",
- "since": "2026-12-12T14:13+05:30",
+ "generated": "2026-12-14T21:29+05:30",
+ "since": "2026-12-13T15:29+05:30",
  "stock_count": 45,
  "health": {
-  "NSE": "ok · 1",
+  "NSE": "ok · 6",
   "BSE": "unavailable",
-  "News": "ok · 2"
+  "News": "ok · 4"
  },
- "high": [],
- "medium": [],
- "other": [],
- "dropped": 1,
- "news": [
+ "high": [
   {
    "nse": "JMFINANCIL",
-   "title": "JM Financial awarded ESG rating of 77, recognised as 'Very Good'",
-   "source": "Business Upturn",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbl9kcXNxOThaMk10OFdSQ1J1dS1oQ2E3bkxubm1OR1hnT1FKNHB3ZFFhMnVrM1h5Qnk0UDhBdjQwOEtnSHQ5RkRhOGRUTnJ2ZnJfb2hKTnVUWVI1cnM2Mmg4NkpYb1daOGFwU0x1R25NOU43NW9CaHBnMlgxYVluTEVpTFZOQWd0a284azJ1bV9pc0k5eC1LbTg2LWI2SVU?oc=5",
-   "when": "2026-12-12T17:11+05:30",
-   "rule": "downgrad|upgrad|rating|crisil|icra|care ratings|india ratings|moody|fitch",
-   "trusted": false,
+   "exchange": "NSE",
+   "when": "2026-12-14T19:31+05:30",
+   "subject": "Disclosure under SEBI Takeover Regulations",
+   "detail": "J M Financial and Investment Consultancy Services Private Ltd has Submitted to the Exchange a copy of Disclosure under Regulation 10 (5) of the Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011.",
+   "link": "https://nsearchives.nseindia.in/corporate/team_bbodade_14122026190446_JMFINANCIL.pdf",
+   "text": "Disclosure under SEBI Takeover Regulations J M Financial and Investment Consultancy Services Private Ltd has Submitted to the Exchange a copy of Disclosure under Regulation 10 (5) of the Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011.",
+   "tier": "high",
+   "rule": "substantial acquisition|regulation 29|sast|open offer|offer for sale|\\bofs\\b",
+   "exchange_set": [
+    "NSE"
+   ],
+   "links": [
+    [
+     "NSE",
+     "https://nsearchives.nseindia.in/corporate/team_bbodade_14122026190446_JMFINANCIL.pdf"
+    ]
+   ],
    "stock": {
     "nse": "JMFINANCIL",
     "name": "JM Financial",
     "group": "holding"
    }
+  }
+ ],
+ "medium": [],
+ "other": [
+  {
+   "nse": "TIMETECHNO",
+   "exchange": "NSE",
+   "when": "2026-12-14T20:17+05:30",
+   "subject": "Updates",
+   "detail": "Time Technoplast Limited has informed the Exchange regarding 'Government's Approval for Resumption of New Domestic LPG Connections Exclusively through 10 kg Composite LPG Cylinders Opens Up Significant Growth Opportunities for Company'.",
+   "link": "https://nsearchives.nseindia.in/corporate/TIMETECHNO_14122026201627_Intimation14122026.pdf",
+   "text": "Updates Time Technoplast Limited has informed the Exchange regarding 'Government's Approval for Resumption of New Domestic LPG Connections Exclusively through 10 kg Composite LPG Cylinders Opens Up Significant Growth Opportunities for Company'.",
+   "tier": "other",
+   "rule": null,
+   "exchange_set": [
+    "NSE"
+   ],
+   "links": [
+    [
+     "NSE",
+     "https://nsearchives.nseindia.in/corporate/TIMETECHNO_14122026201627_Intimation14122026.pdf"
+    ]
+   ],
+   "stock": {
+    "nse": "TIMETECHNO",
+    "name": "Time Technoplast",
+    "group": "holding"
+   }
   },
   {
-   "nse": "JMFINANCIL",
-   "title": "JM Financial ESG Rating B+ Grade: What Investors Should Know",
-   "source": "Kalkine India",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTUEzd1RjWFE2V0g0Z3Mzb2JsR0dDdi16N2ZIRnZiQW53YjZ6R2RRbTFBY05zZ1M2OE1uWlpuNVVkM054ZzNrLVlDc1VjU3FYUU9DNTFfT0Y0WmhhYWlRcGJNQkcwd05oNnR1UzJxNW0xejRGWURHaG8wMUROTDc1ZDdFVDJFN3d4ZjRzUnExWUg0SERCY0F0aGU3WWRrUmNzNzdLRm1IcGRwTUJWcTg0Y0x0bWFUOHp5SXZGTGpQaw?oc=5",
-   "when": "2026-12-12T16:03+05:30",
-   "rule": "downgrad|upgrad|rating|crisil|icra|care ratings|india ratings|moody|fitch",
+   "nse": "ITC",
+   "exchange": "NSE",
+   "when": "2026-12-14T19:05+05:30",
+   "subject": "General Updates",
+   "detail": "ITC Limited has informed the Exchange about Strategic combination of ITC Infotech India Limited and Happiest Minds Technologies Limited Update",
+   "link": "https://nsearchives.nseindia.in/corporate/ITC_14122026184925_SE_HMTL_.pdf",
+   "text": "General Updates ITC Limited has informed the Exchange about Strategic combination of ITC Infotech India Limited and Happiest Minds Technologies Limited Update",
+   "tier": "other",
+   "rule": null,
+   "exchange_set": [
+    "NSE"
+   ],
+   "links": [
+    [
+     "NSE",
+     "https://nsearchives.nseindia.in/corporate/ITC_14122026184925_SE_HMTL_.pdf"
+    ]
+   ],
+   "stock": {
+    "nse": "ITC",
+    "name": "ITC Limited",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "RBA",
+   "exchange": "NSE",
+   "when": "2026-12-14T17:04+05:30",
+   "subject": "Appointment",
+   "detail": "Restaurant Brands Asia Limited has informed the Exchange regarding Appointment of Ms. Nithyalakshmi Subramanian (DIN: 11183504) as an Additional Director (Non-Executive and Independent) of the company w.e.f. December 15, 2026.",
+   "link": "https://nsearchives.nseindia.in/corporate/RBA_14122026170433_Finalupload.pdf",
+   "text": "Appointment Restaurant Brands Asia Limited has informed the Exchange regarding Appointment of Ms. Nithyalakshmi Subramanian (DIN: 11183504) as an Additional Director (Non-Executive and Independent) of the company w.e.f. December 15, 2026.",
+   "tier": "other",
+   "rule": null,
+   "exchange_set": [
+    "NSE"
+   ],
+   "links": [
+    [
+     "NSE",
+     "https://nsearchives.nseindia.in/corporate/RBA_14122026170433_Finalupload.pdf"
+    ]
+   ],
+   "stock": {
+    "nse": "RBA",
+    "name": "Restaurant Brands Asia",
+    "group": "holding"
+   }
+  }
+ ],
+ "dropped": 2,
+ "news": [
+  {
+   "nse": "ITC",
+   "title": "ITC Ltd Completes 11% Happiest Minds Stake Acquisition",
+   "source": "Multibagg AI",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPd20xTldTOHRVN0VkNFMwdjZ5MWpuQnN4dWJaSExmLUFMMFBKRDVMNlV2RGN2N3BpSl9sU1dmeUJtQkxoWi03NXAwQnBwbnBCaUxrSEQtNFgzWnBvLUxpQWtCM1ozeThTVjlZdnI3dEo5ODMzOVdoSTN5cEtBYkZLRFQxSUNtUkZwQ3JB?oc=5",
+   "when": "2026-12-14T19:06+05:30",
+   "rule": "acqui|merger|demerger|stake sale|stake buy|block deal|bulk deal|open offer|ofs|qip|fund ?rais|preferential",
    "trusted": false,
    "stock": {
-    "nse": "JMFINANCIL",
-    "name": "JM Financial",
+    "nse": "ITC",
+    "name": "ITC Limited",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "MEDIASSIST",
+   "title": "Medi Assist Appoints Narasimha Prasad Bulusu As CPO",
+   "source": "BW People",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZk1JaTRlNWRfN2ZuNjBUbnhQcjI1d1hxeUQ4MHBJNjhoZ0hWNzJ3Wjk1ZFg4NC1PUll3dllvMWhsNFlOdl9BQ0F6ZVItMmQyLWRyc2tjTXRhS2kwMlJUSHY4NVE4NTU4Tk1IdDZXMnE5MEN0QjFtOXdDdFNzaHZCdWlKV3BvZ0NjeDlXc3pmSXNRSjJq?oc=5",
+   "when": "2026-12-14T13:39+05:30",
+   "rule": "fraud|forensic|whistleblower|default|resign|steps down|quits|exit of|appoint",
+   "trusted": false,
+   "stock": {
+    "nse": "MEDIASSIST",
+    "name": "Medi Assist Healthcare Services",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "SOLARA",
+   "title": "Solara Active Pharma Sciences appoints Ajit Manocha as CIO",
+   "source": "scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWFV6ZnpQeXJwRU5VWmpGM21ycFF1aE81bmw0NWJXQ1BxNXdWaXM5M0loT01fLUpaMk9udjl1RmVWRGIzZV9DYTQxd2lZOWRxOS1TS1VxcWNsd2FndXZZdF9ya1owX3B5Q2pmR0xrQ2R3bkNzX09xMjRUS3o5VUhiWnRZNUZ1ZGZKaGt1azNacEZRYTBEYlN3SHBUTkRhX0p0MFRaT2Y0cU9HWVJOUnBnRkZ0TUcyUQ?oc=5",
+   "when": "2026-12-13T14:28+05:30",
+   "rule": "fraud|forensic|whistleblower|default|resign|steps down|quits|exit of|appoint",
+   "trusted": false,
+   "stock": {
+    "nse": "SOLARA",
+    "name": "Solara Active Pharma Sciences",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "RBA",
+   "title": "Open offer for Restaurant Brands Asia at ₹70.39 per share",
+   "source": "scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT3pwSER0OTQ0cS1IR0VGUTJCTVRyemhXMHBMaEJMMENXNUZiN3lKT0NqcHhuWTNoZ09Cd05tb3JObzR2Q2JLODRUQmREdjZkRmZINi1qZ1ZvaWpCWGpLYjl0MjE3aE40eVhVUllkUFRrMTdBaEt6TzJZbEl2Ty1fVWZ2ek9TSzdsY1lGdG1NMC1jMF9xa1VIT2hZUW16aFJ0OGhHS3pHdTNoWmc?oc=5",
+   "when": "2026-12-13T10:00+05:30",
+   "rule": "acqui|merger|demerger|stake sale|stake buy|block deal|bulk deal|open offer|ofs|qip|fund ?rais|preferential",
+   "trusted": false,
+   "stock": {
+    "nse": "RBA",
+    "name": "Restaurant Brands Asia",
     "group": "holding"
    }
   }
@@ -499,6 +629,7 @@
   "BSE codes taken from bhavcopy 11 Dec",
   "BSE announcements failed (HTTPError)",
   "BSE announcements failed (JSONDecodeError)",
-  "Google News: 3 of 54 searches failed, 14 empty (HTTPError 500, HTTPError 522)"
+  "BSE announcements failed (ReadTimeout)",
+  "Google News: 1 of 54 searches failed, 14 empty (HTTPError 522)"
  ]
 }
