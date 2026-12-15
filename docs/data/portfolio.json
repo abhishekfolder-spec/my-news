@@ -1,41 +1,117 @@
 {
- "generated": "2026-12-14T21:29+05:30",
- "since": "2026-12-13T15:29+05:30",
+ "generated": "2026-12-16T02:06+05:30",
+ "since": "2026-12-14T20:06+05:30",
  "stock_count": 45,
  "health": {
-  "NSE": "ok · 6",
+  "NSE": "ok · 9",
   "BSE": "unavailable",
   "News": "ok · 4"
  },
  "high": [
   {
-   "nse": "JMFINANCIL",
+   "nse": "ALLETEC",
    "exchange": "NSE",
-   "when": "2026-12-14T19:31+05:30",
-   "subject": "Disclosure under SEBI Takeover Regulations",
-   "detail": "J M Financial and Investment Consultancy Services Private Ltd has Submitted to the Exchange a copy of Disclosure under Regulation 10 (5) of the Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011.",
-   "link": "https://nsearchives.nseindia.in/corporate/team_bbodade_14122026190446_JMFINANCIL.pdf",
-   "text": "Disclosure under SEBI Takeover Regulations J M Financial and Investment Consultancy Services Private Ltd has Submitted to the Exchange a copy of Disclosure under Regulation 10 (5) of the Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011.",
+   "when": "2026-12-15T16:21+05:30",
+   "subject": "Resignation",
+   "detail": "All E Technologies Limited has informed the Exchange regarding Resignation of M/s. Nath Ahuja & Co. as Internal Auditor of the company w.e.f. December 15, 2026.",
+   "link": "https://nsearchives.nseindia.in/corporate/ALLETECH_15122026161904_Alletec_Resignation_of_Auditor.pdf",
+   "text": "Resignation All E Technologies Limited has informed the Exchange regarding Resignation of M/s. Nath Ahuja & Co. as Internal Auditor of the company w.e.f. December 15, 2026.",
    "tier": "high",
-   "rule": "substantial acquisition|regulation 29|sast|open offer|offer for sale|\\bofs\\b",
+   "rule": "resignation|cessation|appointment of .{0,60}(\\bmd\\b|\\bceo\\b|\\bcfo\\b|managing director|chief executive|chief financial|whole[- ]time)",
    "exchange_set": [
     "NSE"
    ],
    "links": [
     [
      "NSE",
-     "https://nsearchives.nseindia.in/corporate/team_bbodade_14122026190446_JMFINANCIL.pdf"
+     "https://nsearchives.nseindia.in/corporate/ALLETECH_15122026161904_Alletec_Resignation_of_Auditor.pdf"
     ]
    ],
    "stock": {
-    "nse": "JMFINANCIL",
-    "name": "JM Financial",
+    "nse": "ALLETEC",
+    "name": "All E Technologies",
     "group": "holding"
    }
   }
  ],
- "medium": [],
+ "medium": [
+  {
+   "nse": "ALLETEC",
+   "exchange": "NSE",
+   "when": "2026-12-15T18:28+05:30",
+   "subject": "General Updates",
+   "detail": "All E Technologies Limited has informed the Exchange regarding dissolution of its subsidiary, All e Technologies (Switzerland) GmbH.",
+   "link": "https://nsearchives.nseindia.in/corporate/ALLETECH_15122026182801_Disclosure_under_Reg_30_All_e_Technologies_GmbH.pdf",
+   "text": "General Updates All E Technologies Limited has informed the Exchange regarding dissolution of its subsidiary, All e Technologies (Switzerland) GmbH.",
+   "tier": "medium",
+   "rule": "change in (senior )?management|change in director|nominee director|change in status|subsidiary|\\bfine[sd]?\\b|medium term note|bond issue",
+   "exchange_set": [
+    "NSE"
+   ],
+   "links": [
+    [
+     "NSE",
+     "https://nsearchives.nseindia.in/corporate/ALLETECH_15122026182801_Disclosure_under_Reg_30_All_e_Technologies_GmbH.pdf"
+    ]
+   ],
+   "stock": {
+    "nse": "ALLETEC",
+    "name": "All E Technologies",
+    "group": "holding"
+   }
+  }
+ ],
  "other": [
+  {
+   "nse": "VIYASH",
+   "exchange": "NSE",
+   "when": "2026-12-15T18:42+05:30",
+   "subject": "Shareholders meeting",
+   "detail": "Viyash Scientific Limited has informed the Exchange regarding Notice of Postal Ballot",
+   "link": "https://nsearchives.nseindia.in/corporate/SEQUENT2_15122026183914_SE_Intimation___Postal_Ballot_Notice.pdf",
+   "text": "Shareholders meeting Viyash Scientific Limited has informed the Exchange regarding Notice of Postal Ballot",
+   "tier": "other",
+   "rule": null,
+   "exchange_set": [
+    "NSE"
+   ],
+   "links": [
+    [
+     "NSE",
+     "https://nsearchives.nseindia.in/corporate/SEQUENT2_15122026183914_SE_Intimation___Postal_Ballot_Notice.pdf"
+    ]
+   ],
+   "stock": {
+    "nse": "VIYASH",
+    "name": "Viyash Scientific",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "CDSL",
+   "exchange": "NSE",
+   "when": "2026-12-15T11:40+05:30",
+   "subject": "Updates",
+   "detail": "CDSL has informed the Exchange regarding 'Clarification regarding news article published in BW Businessworld '.",
+   "link": "https://nsearchives.nseindia.in/corporate/CDSL_15122026113950_NV.pdf",
+   "text": "Updates CDSL has informed the Exchange regarding 'Clarification regarding news article published in BW Businessworld '.",
+   "tier": "other",
+   "rule": null,
+   "exchange_set": [
+    "NSE"
+   ],
+   "links": [
+    [
+     "NSE",
+     "https://nsearchives.nseindia.in/corporate/CDSL_15122026113950_NV.pdf"
+    ]
+   ],
+   "stock": {
+    "nse": "CDSL",
+    "name": "Central Depository Services",
+    "group": "holding"
+   }
+  },
   {
    "nse": "TIMETECHNO",
    "exchange": "NSE",
@@ -60,60 +136,52 @@
     "name": "Time Technoplast",
     "group": "holding"
    }
-  },
-  {
-   "nse": "ITC",
-   "exchange": "NSE",
-   "when": "2026-12-14T19:05+05:30",
-   "subject": "General Updates",
-   "detail": "ITC Limited has informed the Exchange about Strategic combination of ITC Infotech India Limited and Happiest Minds Technologies Limited Update",
-   "link": "https://nsearchives.nseindia.in/corporate/ITC_14122026184925_SE_HMTL_.pdf",
-   "text": "General Updates ITC Limited has informed the Exchange about Strategic combination of ITC Infotech India Limited and Happiest Minds Technologies Limited Update",
-   "tier": "other",
-   "rule": null,
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/ITC_14122026184925_SE_HMTL_.pdf"
-    ]
-   ],
-   "stock": {
-    "nse": "ITC",
-    "name": "ITC Limited",
-    "group": "holding"
-   }
-  },
+  }
+ ],
+ "dropped": 4,
+ "news": [
   {
    "nse": "RBA",
-   "exchange": "NSE",
-   "when": "2026-12-14T17:04+05:30",
-   "subject": "Appointment",
-   "detail": "Restaurant Brands Asia Limited has informed the Exchange regarding Appointment of Ms. Nithyalakshmi Subramanian (DIN: 11183504) as an Additional Director (Non-Executive and Independent) of the company w.e.f. December 15, 2026.",
-   "link": "https://nsearchives.nseindia.in/corporate/RBA_14122026170433_Finalupload.pdf",
-   "text": "Appointment Restaurant Brands Asia Limited has informed the Exchange regarding Appointment of Ms. Nithyalakshmi Subramanian (DIN: 11183504) as an Additional Director (Non-Executive and Independent) of the company w.e.f. December 15, 2026.",
-   "tier": "other",
-   "rule": null,
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/RBA_14122026170433_Finalupload.pdf"
-    ]
-   ],
+   "title": "Restaurant Brands Asia Ltd appoints Ms. Nithyalakshmi Subramanian as Addl. Director",
+   "source": "Whispers in the Corridors",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRElBTWRNYUtwZU1GNVpoNDV4OWhxNkZ0R09MYVhCSzNNc1lMMmVTZGhTREhVcV9ESFdiby00cGhxQTNCbi1adUtZYXdrRUl0aDdhdUFmVm1WWHNOMlUwRUZndlNkYUJoNjdQVTROWTI1aEtXTFlzdlI3SVprOXRZLXZnNi14SWxkbHE0di1JRURQTjJxYUpLTkdSWXR0LUhwc2paNjlMemljaG51VmxsM2JWS2RkalpBT2w4ZQ?oc=5",
+   "when": "2026-12-15T10:54+05:30",
+   "rule": "fraud|forensic|whistleblower|default|resign|steps down|quits|exit of|appoint",
+   "trusted": false,
    "stock": {
     "nse": "RBA",
     "name": "Restaurant Brands Asia",
     "group": "holding"
    }
-  }
- ],
- "dropped": 2,
- "news": [
+  },
+  {
+   "nse": "RBA",
+   "title": "Open offer for Restaurant Brands Asia at ₹70.39 per share",
+   "source": "scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT3pwSER0OTQ0cS1IR0VGUTJCTVRyemhXMHBMaEJMMENXNUZiN3lKT0NqcHhuWTNoZ09Cd05tb3JObzR2Q2JLODRUQmREdjZkRmZINi1qZ1ZvaWpCWGpLYjl0MjE3aE40eVhVUllkUFRrMTdBaEt6TzJZbEl2Ty1fVWZ2ek9TSzdsY1lGdG1NMC1jMF9xa1VIT2hZUW16aFJ0OGhHS3pHdTNoWmc?oc=5",
+   "when": "2026-12-15T10:04+05:30",
+   "rule": "acqui|merger|demerger|stake sale|stake buy|block deal|bulk deal|open offer|ofs|qip|fund ?rais|preferential",
+   "trusted": false,
+   "stock": {
+    "nse": "RBA",
+    "name": "Restaurant Brands Asia",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "JMFINANCIL",
+   "title": "MTAR Technologies' Telangana expansion lifts JM Financial's FY29 outlook",
+   "source": "machinetools.economictimes.indiatimes.com",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOblptdUFJWDIzS09yOV9KYnVHaEVwb1ZnUzFXR25zcDVtdUZzT2k3X0xxUjAtWjZ5a0F1NmtPdE1CNUFHbDNaaHlDMW5kN19UblRNYW9sQjM1Z2ZMSFBjb19ad2ZaVzl4YzJrbTNoLUFWaklwZ01OVjV0Z1Z4d2hPcmR5UW9XU3E5dWlSZWdzWk9VVm85RkFKYjFJRlV5bjN1NlZHbUVRNlJjWVluUTlOQXdpRGNpZDBPdFdkSjZkNlpCN0RjV2xlQW9oZ2NFNTBsaXhfdHBLdUFUSzhRMlNUUXM0X0xFTGt5Y0pPR0c5amE0QQ?oc=5",
+   "when": "2026-12-14T23:14+05:30",
+   "rule": "guidance|outlook|plant|capacity|expansion|shutdown|fire|strike|recall",
+   "trusted": false,
+   "stock": {
+    "nse": "JMFINANCIL",
+    "name": "JM Financial",
+    "group": "holding"
+   }
+  },
   {
    "nse": "ITC",
    "title": "ITC Ltd Completes 11% Happiest Minds Stake Acquisition",
@@ -125,48 +193,6 @@
    "stock": {
     "nse": "ITC",
     "name": "ITC Limited",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "MEDIASSIST",
-   "title": "Medi Assist Appoints Narasimha Prasad Bulusu As CPO",
-   "source": "BW People",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZk1JaTRlNWRfN2ZuNjBUbnhQcjI1d1hxeUQ4MHBJNjhoZ0hWNzJ3Wjk1ZFg4NC1PUll3dllvMWhsNFlOdl9BQ0F6ZVItMmQyLWRyc2tjTXRhS2kwMlJUSHY4NVE4NTU4Tk1IdDZXMnE5MEN0QjFtOXdDdFNzaHZCdWlKV3BvZ0NjeDlXc3pmSXNRSjJq?oc=5",
-   "when": "2026-12-14T13:39+05:30",
-   "rule": "fraud|forensic|whistleblower|default|resign|steps down|quits|exit of|appoint",
-   "trusted": false,
-   "stock": {
-    "nse": "MEDIASSIST",
-    "name": "Medi Assist Healthcare Services",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "SOLARA",
-   "title": "Solara Active Pharma Sciences appoints Ajit Manocha as CIO",
-   "source": "scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWFV6ZnpQeXJwRU5VWmpGM21ycFF1aE81bmw0NWJXQ1BxNXdWaXM5M0loT01fLUpaMk9udjl1RmVWRGIzZV9DYTQxd2lZOWRxOS1TS1VxcWNsd2FndXZZdF9ya1owX3B5Q2pmR0xrQ2R3bkNzX09xMjRUS3o5VUhiWnRZNUZ1ZGZKaGt1azNacEZRYTBEYlN3SHBUTkRhX0p0MFRaT2Y0cU9HWVJOUnBnRkZ0TUcyUQ?oc=5",
-   "when": "2026-12-13T14:28+05:30",
-   "rule": "fraud|forensic|whistleblower|default|resign|steps down|quits|exit of|appoint",
-   "trusted": false,
-   "stock": {
-    "nse": "SOLARA",
-    "name": "Solara Active Pharma Sciences",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "RBA",
-   "title": "Open offer for Restaurant Brands Asia at ₹70.39 per share",
-   "source": "scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT3pwSER0OTQ0cS1IR0VGUTJCTVRyemhXMHBMaEJMMENXNUZiN3lKT0NqcHhuWTNoZ09Cd05tb3JObzR2Q2JLODRUQmREdjZkRmZINi1qZ1ZvaWpCWGpLYjl0MjE3aE40eVhVUllkUFRrMTdBaEt6TzJZbEl2Ty1fVWZ2ek9TSzdsY1lGdG1NMC1jMF9xa1VIT2hZUW16aFJ0OGhHS3pHdTNoWmc?oc=5",
-   "when": "2026-12-13T10:00+05:30",
-   "rule": "acqui|merger|demerger|stake sale|stake buy|block deal|bulk deal|open offer|ofs|qip|fund ?rais|preferential",
-   "trusted": false,
-   "stock": {
-    "nse": "RBA",
-    "name": "Restaurant Brands Asia",
     "group": "holding"
    }
   }
@@ -626,10 +652,9 @@
  "backtest_days": null,
  "diagnostics": [
   "BSE scrip list unavailable (HTTPError)",
-  "BSE codes taken from bhavcopy 11 Dec",
+  "BSE codes taken from bhavcopy 15 Dec",
   "BSE announcements failed (HTTPError)",
   "BSE announcements failed (JSONDecodeError)",
-  "BSE announcements failed (ReadTimeout)",
-  "Google News: 1 of 54 searches failed, 14 empty (HTTPError 522)"
+  "BSE announcements failed (ReadTimeout)"
  ]
 }
