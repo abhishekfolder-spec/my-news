@@ -1,13 +1,38 @@
 {
- "generated": "2026-12-16T02:06+05:30",
- "since": "2026-12-14T20:06+05:30",
+ "generated": "2026-12-16T18:11+05:30",
+ "since": "2026-12-15T12:11+05:30",
  "stock_count": 45,
  "health": {
-  "NSE": "ok · 9",
+  "NSE": "ok · 12",
   "BSE": "unavailable",
   "News": "ok · 4"
  },
  "high": [
+  {
+   "nse": "SJLOGISTIC",
+   "exchange": "NSE",
+   "when": "2026-12-16T17:49+05:30",
+   "subject": "Allotment of Securities",
+   "detail": "S J Logistics (India) Limited has informed the Exchange regarding allotment of 10,00,000 Equity Shares to Abakkus Venture Opportunities Fund pursuant to Preferential Issue at its meeting held on December 16, 2026",
+   "link": "https://nsearchives.nseindia.in/corporate/SJLOGISTICS_16122026174913_Reg30_allotment16122026.pdf",
+   "text": "Allotment of Securities S J Logistics (India) Limited has informed the Exchange regarding allotment of 10,00,000 Equity Shares to Abakkus Venture Opportunities Fund pursuant to Preferential Issue at its meeting held on December 16, 2026",
+   "tier": "high",
+   "rule": "qip|qualified institutions? placement|preferential (issue|allotment)|rights issue|warrants",
+   "exchange_set": [
+    "NSE"
+   ],
+   "links": [
+    [
+     "NSE",
+     "https://nsearchives.nseindia.in/corporate/SJLOGISTICS_16122026174913_Reg30_allotment16122026.pdf"
+    ]
+   ],
+   "stock": {
+    "nse": "SJLOGISTIC",
+    "name": "S J Logistics",
+    "group": "holding"
+   }
+  },
   {
    "nse": "ALLETEC",
    "exchange": "NSE",
@@ -36,6 +61,56 @@
  ],
  "medium": [
   {
+   "nse": "GAIL",
+   "exchange": "NSE",
+   "when": "2026-12-16T12:41+05:30",
+   "subject": "Record Date",
+   "detail": "GAIL (India) Limited has informed the Exchange that Record date for the purpose of Dividend is 22-Dec-2026.",
+   "link": "https://nsearchives.nseindia.in/corporate/DEVIKA_16122026124052_outcome.pdf",
+   "text": "Record Date GAIL (India) Limited has informed the Exchange that Record date for the purpose of Dividend is 22-Dec-2026.",
+   "tier": "medium",
+   "rule": "dividend|record date",
+   "exchange_set": [
+    "NSE"
+   ],
+   "links": [
+    [
+     "NSE",
+     "https://nsearchives.nseindia.in/corporate/DEVIKA_16122026124052_outcome.pdf"
+    ]
+   ],
+   "stock": {
+    "nse": "GAIL",
+    "name": "GAIL (India)",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "GAIL",
+   "exchange": "NSE",
+   "when": "2026-12-16T12:39+05:30",
+   "subject": "Dividend",
+   "detail": "GAIL (India) Limited has informed the Exchange that Board of Directors at its meeting held on December 16, 2026, declared Interim Dividend of Rs. 5 per equity share.",
+   "link": "https://nsearchives.nseindia.in/corporate/DEVIKA_16122026123901_outcome.pdf",
+   "text": "Dividend GAIL (India) Limited has informed the Exchange that Board of Directors at its meeting held on December 16, 2026, declared Interim Dividend of Rs. 5 per equity share.",
+   "tier": "medium",
+   "rule": "dividend|record date",
+   "exchange_set": [
+    "NSE"
+   ],
+   "links": [
+    [
+     "NSE",
+     "https://nsearchives.nseindia.in/corporate/DEVIKA_16122026123901_outcome.pdf"
+    ]
+   ],
+   "stock": {
+    "nse": "GAIL",
+    "name": "GAIL (India)",
+    "group": "holding"
+   }
+  },
+  {
    "nse": "ALLETEC",
    "exchange": "NSE",
    "when": "2026-12-15T18:28+05:30",
@@ -63,6 +138,56 @@
  ],
  "other": [
   {
+   "nse": "SATIN",
+   "exchange": "NSE",
+   "when": "2026-12-16T17:19+05:30",
+   "subject": "Allotment of Securities",
+   "detail": "Allotment of 9,300 Non-convertible Debentures on private placement basis",
+   "link": "https://nsearchives.nseindia.in/corporate/SATIN_16122026171706_SATIN_Allotment_Intimation.pdf",
+   "text": "Allotment of Securities Allotment of 9,300 Non-convertible Debentures on private placement basis",
+   "tier": "other",
+   "rule": null,
+   "exchange_set": [
+    "NSE"
+   ],
+   "links": [
+    [
+     "NSE",
+     "https://nsearchives.nseindia.in/corporate/SATIN_16122026171706_SATIN_Allotment_Intimation.pdf"
+    ]
+   ],
+   "stock": {
+    "nse": "SATIN",
+    "name": "Satin Creditcare Network",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "TEJASNET",
+   "exchange": "NSE",
+   "when": "2026-12-16T13:33+05:30",
+   "subject": "Action(s) taken or orders passed",
+   "detail": "Tejas Networks Limited has informed the Exchange about Action(s) taken or orders passed",
+   "link": "https://nsearchives.nseindia.in/corporate/TEJASNET_16122026133306_December_16-2026-Intimation-under-Reg-30-of-LODR_Signed.pdf",
+   "text": "Action(s) taken or orders passed Tejas Networks Limited has informed the Exchange about Action(s) taken or orders passed",
+   "tier": "other",
+   "rule": null,
+   "exchange_set": [
+    "NSE"
+   ],
+   "links": [
+    [
+     "NSE",
+     "https://nsearchives.nseindia.in/corporate/TEJASNET_16122026133306_December_16-2026-Intimation-under-Reg-30-of-LODR_Signed.pdf"
+    ]
+   ],
+   "stock": {
+    "nse": "TEJASNET",
+    "name": "Tejas Networks",
+    "group": "holding"
+   }
+  },
+  {
    "nse": "VIYASH",
    "exchange": "NSE",
    "when": "2026-12-15T18:42+05:30",
@@ -86,60 +211,24 @@
     "name": "Viyash Scientific",
     "group": "holding"
    }
-  },
-  {
-   "nse": "CDSL",
-   "exchange": "NSE",
-   "when": "2026-12-15T11:40+05:30",
-   "subject": "Updates",
-   "detail": "CDSL has informed the Exchange regarding 'Clarification regarding news article published in BW Businessworld '.",
-   "link": "https://nsearchives.nseindia.in/corporate/CDSL_15122026113950_NV.pdf",
-   "text": "Updates CDSL has informed the Exchange regarding 'Clarification regarding news article published in BW Businessworld '.",
-   "tier": "other",
-   "rule": null,
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/CDSL_15122026113950_NV.pdf"
-    ]
-   ],
-   "stock": {
-    "nse": "CDSL",
-    "name": "Central Depository Services",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "TIMETECHNO",
-   "exchange": "NSE",
-   "when": "2026-12-14T20:17+05:30",
-   "subject": "Updates",
-   "detail": "Time Technoplast Limited has informed the Exchange regarding 'Government's Approval for Resumption of New Domestic LPG Connections Exclusively through 10 kg Composite LPG Cylinders Opens Up Significant Growth Opportunities for Company'.",
-   "link": "https://nsearchives.nseindia.in/corporate/TIMETECHNO_14122026201627_Intimation14122026.pdf",
-   "text": "Updates Time Technoplast Limited has informed the Exchange regarding 'Government's Approval for Resumption of New Domestic LPG Connections Exclusively through 10 kg Composite LPG Cylinders Opens Up Significant Growth Opportunities for Company'.",
-   "tier": "other",
-   "rule": null,
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/TIMETECHNO_14122026201627_Intimation14122026.pdf"
-    ]
-   ],
-   "stock": {
-    "nse": "TIMETECHNO",
-    "name": "Time Technoplast",
-    "group": "holding"
-   }
   }
  ],
  "dropped": 4,
  "news": [
+  {
+   "nse": "UJJIVANSFB",
+   "title": "RBI approves Carol Furtado extension as Ujjivan SFB interim CEO",
+   "source": "scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ0tqdjI3RlpQOGRGN1paWVpORTV4Mnk1V2FxSndadkx1eWVTc1hEeDFoQWZvRkJZWkd4R3RCQTRFVV9MOUlBOWJGUlVvTkFsc2lqUWxKSGlHZmh3bEFxRGJ6TUxmYkVleHVkMnNXeVR4OERtSkJiQWJYY3YtQ3JaUHNZTXZLcnEyVzEtSXZEZjI3V29OTGVzeU1KQVo0SFY3TDExQ2dWVTNDREZjVnNyZ2J0UnRQNTAyNkNnNm11UQ?oc=5",
+   "when": "2026-12-15T19:19+05:30",
+   "rule": "probe|\\braid|\\bsearch(es)?\\b|\\bED\\b|enforcement directorate|sebi|\\brbi\\b|penalt|\\bfined?\\b|\\bban(s|ned)?\\b|show.?cause|nclt|insolvency",
+   "trusted": false,
+   "stock": {
+    "nse": "UJJIVANSFB",
+    "name": "Ujjivan Small Finance Bank",
+    "group": "holding"
+   }
+  },
   {
    "nse": "RBA",
    "title": "Restaurant Brands Asia Ltd appoints Ms. Nithyalakshmi Subramanian as Addl. Director",
@@ -155,6 +244,20 @@
    }
   },
   {
+   "nse": "COHANCE",
+   "title": "Cohance Lifesciences Issues Postal Ballot for Chairman/CEO Appointment, Remuneration and ESOP 2026",
+   "source": "scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQZkI2WndmSGZiVTZWWXFnZlc2QmpPR0xHelZxclBFTmE4TW5rdlhwSHdPYlByRFVfSkJJaHA3NHpBRndkUDhNa1FrTVlBYjk3QmEtTW5zSU9vcHQtYnNRYkE5dkc2bGVueEN2aGgtcTQwWFBGUEJNTzM2bWZ3dWQtcDl5S1h4aUVULXRxYkFLczNBYXJnZDNHTnhPeXE1NDNzRHFYdkkyWXNNU3hJSV84N2NGRVBDM0FYdUpOVk5wNExSNmNUN3gxcndQODVBSmE3bGkxU29iSVQxal9GTFB1MHlPU3NxMkxVN1BQdGpkVWdzT29hUWlMUEFUYXFUbkU?oc=5",
+   "when": "2026-12-15T10:25+05:30",
+   "rule": "fraud|forensic|whistleblower|default|resign|steps down|quits|exit of|appoint",
+   "trusted": false,
+   "stock": {
+    "nse": "COHANCE",
+    "name": "Cohance Lifesciences",
+    "group": "holding"
+   }
+  },
+  {
    "nse": "RBA",
    "title": "Open offer for Restaurant Brands Asia at ₹70.39 per share",
    "source": "scanx.trade",
@@ -165,34 +268,6 @@
    "stock": {
     "nse": "RBA",
     "name": "Restaurant Brands Asia",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "JMFINANCIL",
-   "title": "MTAR Technologies' Telangana expansion lifts JM Financial's FY29 outlook",
-   "source": "machinetools.economictimes.indiatimes.com",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOblptdUFJWDIzS09yOV9KYnVHaEVwb1ZnUzFXR25zcDVtdUZzT2k3X0xxUjAtWjZ5a0F1NmtPdE1CNUFHbDNaaHlDMW5kN19UblRNYW9sQjM1Z2ZMSFBjb19ad2ZaVzl4YzJrbTNoLUFWaklwZ01OVjV0Z1Z4d2hPcmR5UW9XU3E5dWlSZWdzWk9VVm85RkFKYjFJRlV5bjN1NlZHbUVRNlJjWVluUTlOQXdpRGNpZDBPdFdkSjZkNlpCN0RjV2xlQW9oZ2NFNTBsaXhfdHBLdUFUSzhRMlNUUXM0X0xFTGt5Y0pPR0c5amE0QQ?oc=5",
-   "when": "2026-12-14T23:14+05:30",
-   "rule": "guidance|outlook|plant|capacity|expansion|shutdown|fire|strike|recall",
-   "trusted": false,
-   "stock": {
-    "nse": "JMFINANCIL",
-    "name": "JM Financial",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "ITC",
-   "title": "ITC Ltd Completes 11% Happiest Minds Stake Acquisition",
-   "source": "Multibagg AI",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPd20xTldTOHRVN0VkNFMwdjZ5MWpuQnN4dWJaSExmLUFMMFBKRDVMNlV2RGN2N3BpSl9sU1dmeUJtQkxoWi03NXAwQnBwbnBCaUxrSEQtNFgzWnBvLUxpQWtCM1ozeThTVjlZdnI3dEo5ODMzOVdoSTN5cEtBYkZLRFQxSUNtUkZwQ3JB?oc=5",
-   "when": "2026-12-14T19:06+05:30",
-   "rule": "acqui|merger|demerger|stake sale|stake buy|block deal|bulk deal|open offer|ofs|qip|fund ?rais|preferential",
-   "trusted": false,
-   "stock": {
-    "nse": "ITC",
-    "name": "ITC Limited",
     "group": "holding"
    }
   }
@@ -655,6 +730,7 @@
   "BSE codes taken from bhavcopy 15 Dec",
   "BSE announcements failed (HTTPError)",
   "BSE announcements failed (JSONDecodeError)",
-  "BSE announcements failed (ReadTimeout)"
+  "BSE announcements failed (ReadTimeout)",
+  "Google News: 1 of 54 searches failed, 12 empty (HTTPError 522)"
  ]
 }
