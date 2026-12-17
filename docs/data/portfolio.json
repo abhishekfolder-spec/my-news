@@ -1,13 +1,88 @@
 {
- "generated": "2026-12-16T18:11+05:30",
- "since": "2026-12-15T12:11+05:30",
+ "generated": "2026-12-17T13:01+05:30",
+ "since": "2026-12-16T07:01+05:30",
  "stock_count": 45,
  "health": {
-  "NSE": "ok · 12",
+  "NSE": "ok · 13",
   "BSE": "unavailable",
-  "News": "ok · 4"
+  "News": "ok · 5"
  },
  "high": [
+  {
+   "nse": "ARMANFIN",
+   "exchange": "NSE",
+   "when": "2026-12-17T12:37+05:30",
+   "subject": "Credit Rating",
+   "detail": "Arman Financial Services Limited has informed the Exchange about Credit Rating",
+   "link": "https://nsearchives.nseindia.in/corporate/ARMANFIN_17122026123612_Arman_Credit_Rating_Intimation_Acuite.pdf",
+   "text": "Credit Rating Arman Financial Services Limited has informed the Exchange about Credit Rating",
+   "tier": "high",
+   "rule": "credit rating|rating (action|revis|downgrad|upgrad|reaffirm)",
+   "exchange_set": [
+    "NSE"
+   ],
+   "links": [
+    [
+     "NSE",
+     "https://nsearchives.nseindia.in/corporate/ARMANFIN_17122026123612_Arman_Credit_Rating_Intimation_Acuite.pdf"
+    ]
+   ],
+   "stock": {
+    "nse": "ARMANFIN",
+    "name": "Arman Financial Services",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "JMFINANCIL",
+   "exchange": "NSE",
+   "when": "2026-12-17T11:50+05:30",
+   "subject": "Disclosure under SEBI Takeover Regulations",
+   "detail": "JM Financial Limited has submitted to the Exchange a copy of Disclosures under Regulation 10(6)-Report to stock Exchange in respect of any acquisition made in reliance upon exemption provided for in regulation 10 of SEBI (SAST) Regulations, 2011.",
+   "link": "https://nsearchives.nseindia.in/corporate/team_jfutak_17122026105653_Dis2.pdf",
+   "text": "Disclosure under SEBI Takeover Regulations JM Financial Limited has submitted to the Exchange a copy of Disclosures under Regulation 10(6)-Report to stock Exchange in respect of any acquisition made in reliance upon exemption provided for in regulation 10 of SEBI (SAST) Regulations, 2011.",
+   "tier": "high",
+   "rule": "substantial acquisition|regulation 29|sast|open offer|offer for sale|\\bofs\\b",
+   "exchange_set": [
+    "NSE"
+   ],
+   "links": [
+    [
+     "NSE",
+     "https://nsearchives.nseindia.in/corporate/team_jfutak_17122026105653_Dis2.pdf"
+    ]
+   ],
+   "stock": {
+    "nse": "JMFINANCIL",
+    "name": "JM Financial",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "VOGL",
+   "exchange": "NSE",
+   "when": "2026-12-16T19:30+05:30",
+   "subject": "Credit Rating",
+   "detail": "Vedanta Oil and Gas Limited has informed the Exchange about Credit Rating",
+   "link": "https://nsearchives.nseindia.in/corporate/VOGL1_16122026192915_FINALVOGLSEIntimationCreditRatingCRISIL.pdf",
+   "text": "Credit Rating Vedanta Oil and Gas Limited has informed the Exchange about Credit Rating",
+   "tier": "high",
+   "rule": "credit rating|rating (action|revis|downgrad|upgrad|reaffirm)",
+   "exchange_set": [
+    "NSE"
+   ],
+   "links": [
+    [
+     "NSE",
+     "https://nsearchives.nseindia.in/corporate/VOGL1_16122026192915_FINALVOGLSEIntimationCreditRatingCRISIL.pdf"
+    ]
+   ],
+   "stock": {
+    "nse": "VOGL",
+    "name": "Vedanta Oil and Gas",
+    "group": "holding"
+   }
+  },
   {
    "nse": "SJLOGISTIC",
    "exchange": "NSE",
@@ -32,34 +107,34 @@
     "name": "S J Logistics",
     "group": "holding"
    }
-  },
+  }
+ ],
+ "medium": [
   {
-   "nse": "ALLETEC",
+   "nse": "MEDIASSIST",
    "exchange": "NSE",
-   "when": "2026-12-15T16:21+05:30",
-   "subject": "Resignation",
-   "detail": "All E Technologies Limited has informed the Exchange regarding Resignation of M/s. Nath Ahuja & Co. as Internal Auditor of the company w.e.f. December 15, 2026.",
-   "link": "https://nsearchives.nseindia.in/corporate/ALLETECH_15122026161904_Alletec_Resignation_of_Auditor.pdf",
-   "text": "Resignation All E Technologies Limited has informed the Exchange regarding Resignation of M/s. Nath Ahuja & Co. as Internal Auditor of the company w.e.f. December 15, 2026.",
-   "tier": "high",
-   "rule": "resignation|cessation|appointment of .{0,60}(\\bmd\\b|\\bceo\\b|\\bcfo\\b|managing director|chief executive|chief financial|whole[- ]time)",
+   "when": "2026-12-17T11:34+05:30",
+   "subject": "Updates",
+   "detail": "Medi Assist Healthcare Services Limited has informed the Exchange regarding 'Press Release-Medi Assist appoints Narasimha Prasad Bulusu as Chief People Officer'.",
+   "link": "https://nsearchives.nseindia.in/corporate/MEDIASSIST_17122026113313_MAHSPressreleaseCPO171226.pdf",
+   "text": "Updates Medi Assist Healthcare Services Limited has informed the Exchange regarding 'Press Release-Medi Assist appoints Narasimha Prasad Bulusu as Chief People Officer'.",
+   "tier": "medium",
+   "rule": "press release|media release",
    "exchange_set": [
     "NSE"
    ],
    "links": [
     [
      "NSE",
-     "https://nsearchives.nseindia.in/corporate/ALLETECH_15122026161904_Alletec_Resignation_of_Auditor.pdf"
+     "https://nsearchives.nseindia.in/corporate/MEDIASSIST_17122026113313_MAHSPressreleaseCPO171226.pdf"
     ]
    ],
    "stock": {
-    "nse": "ALLETEC",
-    "name": "All E Technologies",
+    "nse": "MEDIASSIST",
+    "name": "Medi Assist Healthcare Services",
     "group": "holding"
    }
-  }
- ],
- "medium": [
+  },
   {
    "nse": "GAIL",
    "exchange": "NSE",
@@ -107,31 +182,6 @@
    "stock": {
     "nse": "GAIL",
     "name": "GAIL (India)",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "ALLETEC",
-   "exchange": "NSE",
-   "when": "2026-12-15T18:28+05:30",
-   "subject": "General Updates",
-   "detail": "All E Technologies Limited has informed the Exchange regarding dissolution of its subsidiary, All e Technologies (Switzerland) GmbH.",
-   "link": "https://nsearchives.nseindia.in/corporate/ALLETECH_15122026182801_Disclosure_under_Reg_30_All_e_Technologies_GmbH.pdf",
-   "text": "General Updates All E Technologies Limited has informed the Exchange regarding dissolution of its subsidiary, All e Technologies (Switzerland) GmbH.",
-   "tier": "medium",
-   "rule": "change in (senior )?management|change in director|nominee director|change in status|subsidiary|\\bfine[sd]?\\b|medium term note|bond issue",
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/ALLETECH_15122026182801_Disclosure_under_Reg_30_All_e_Technologies_GmbH.pdf"
-    ]
-   ],
-   "stock": {
-    "nse": "ALLETEC",
-    "name": "All E Technologies",
     "group": "holding"
    }
   }
@@ -186,88 +236,77 @@
     "name": "Tejas Networks",
     "group": "holding"
    }
-  },
-  {
-   "nse": "VIYASH",
-   "exchange": "NSE",
-   "when": "2026-12-15T18:42+05:30",
-   "subject": "Shareholders meeting",
-   "detail": "Viyash Scientific Limited has informed the Exchange regarding Notice of Postal Ballot",
-   "link": "https://nsearchives.nseindia.in/corporate/SEQUENT2_15122026183914_SE_Intimation___Postal_Ballot_Notice.pdf",
-   "text": "Shareholders meeting Viyash Scientific Limited has informed the Exchange regarding Notice of Postal Ballot",
-   "tier": "other",
-   "rule": null,
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/SEQUENT2_15122026183914_SE_Intimation___Postal_Ballot_Notice.pdf"
-    ]
-   ],
-   "stock": {
-    "nse": "VIYASH",
-    "name": "Viyash Scientific",
-    "group": "holding"
-   }
   }
  ],
  "dropped": 4,
  "news": [
   {
-   "nse": "UJJIVANSFB",
-   "title": "RBI approves Carol Furtado extension as Ujjivan SFB interim CEO",
+   "nse": "MEDIASSIST",
+   "title": "Medi Assist appoints Narasimha Prasad Bulusu as Chief People Officer",
    "source": "scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ0tqdjI3RlpQOGRGN1paWVpORTV4Mnk1V2FxSndadkx1eWVTc1hEeDFoQWZvRkJZWkd4R3RCQTRFVV9MOUlBOWJGUlVvTkFsc2lqUWxKSGlHZmh3bEFxRGJ6TUxmYkVleHVkMnNXeVR4OERtSkJiQWJYY3YtQ3JaUHNZTXZLcnEyVzEtSXZEZjI3V29OTGVzeU1KQVo0SFY3TDExQ2dWVTNDREZjVnNyZ2J0UnRQNTAyNkNnNm11UQ?oc=5",
-   "when": "2026-12-15T19:19+05:30",
-   "rule": "probe|\\braid|\\bsearch(es)?\\b|\\bED\\b|enforcement directorate|sebi|\\brbi\\b|penalt|\\bfined?\\b|\\bban(s|ned)?\\b|show.?cause|nclt|insolvency",
-   "trusted": false,
-   "stock": {
-    "nse": "UJJIVANSFB",
-    "name": "Ujjivan Small Finance Bank",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "RBA",
-   "title": "Restaurant Brands Asia Ltd appoints Ms. Nithyalakshmi Subramanian as Addl. Director",
-   "source": "Whispers in the Corridors",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRElBTWRNYUtwZU1GNVpoNDV4OWhxNkZ0R09MYVhCSzNNc1lMMmVTZGhTREhVcV9ESFdiby00cGhxQTNCbi1adUtZYXdrRUl0aDdhdUFmVm1WWHNOMlUwRUZndlNkYUJoNjdQVTROWTI1aEtXTFlzdlI3SVprOXRZLXZnNi14SWxkbHE0di1JRURQTjJxYUpLTkdSWXR0LUhwc2paNjlMemljaG51VmxsM2JWS2RkalpBT2w4ZQ?oc=5",
-   "when": "2026-12-15T10:54+05:30",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVjl6S2pQbVhMWXlfa3kxOXowUnRRYk1ZbnJEOGhhM2dSVE10Vk9GYm5yOFVtVl80U1hrOVN6bGo0dDMzMEdfOE1OMTAyRkttN2tsUGFTbGVNLUhkSnRfMS00ZTdENHpUV1pIVUNBenJhRTczc1Via0ViMTdfVHJWckttS1dlenV1VEtlRDFYS21HZ3hEbnJwSTZLbjlmaklzMnprTUg2d1gzMjBudVYzV3JsOVNZTlFEV2kxRDZURQ?oc=5",
+   "when": "2026-12-17T12:21+05:30",
    "rule": "fraud|forensic|whistleblower|default|resign|steps down|quits|exit of|appoint",
    "trusted": false,
    "stock": {
-    "nse": "RBA",
-    "name": "Restaurant Brands Asia",
+    "nse": "MEDIASSIST",
+    "name": "Medi Assist Healthcare Services",
     "group": "holding"
    }
   },
   {
-   "nse": "COHANCE",
-   "title": "Cohance Lifesciences Issues Postal Ballot for Chairman/CEO Appointment, Remuneration and ESOP 2026",
+   "nse": "SAMHI",
+   "title": "Can SAMHI Hotels’ ₹2,600 Cr Expansion Boost ROCE from 10% to 17% by FY32?",
+   "source": "FlipItMoney",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYXZzSUVUY29HUGpHb2VrTGdZb0t1d2pSeWJiTzE1WWxkRkpMTE1jcWJQWUxWSEVsV1RVR1RjN0dLeXUxakVBMlV0cnZKbUdSc2dlNWRCMHR3SlZZMGFVbjNPclBtUXpuT3hSeDhWNlh5VG1naEt2VmZvQkNKQUtQa1JXQWNGQ01IS1V6WTFoaVNlZzhiV1N6V1VidEM?oc=5",
+   "when": "2026-12-17T10:04+05:30",
+   "rule": "guidance|outlook|plant|capacity|expansion|shutdown|fire|strike|recall",
+   "trusted": false,
+   "stock": {
+    "nse": "SAMHI",
+    "name": "SAMHI Hotels",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "TIMETECHNO",
+   "title": "Time Technoplast seeks shareholder nod for Bharat Kumar Vageria's MD re-appointment",
    "source": "scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQZkI2WndmSGZiVTZWWXFnZlc2QmpPR0xHelZxclBFTmE4TW5rdlhwSHdPYlByRFVfSkJJaHA3NHpBRndkUDhNa1FrTVlBYjk3QmEtTW5zSU9vcHQtYnNRYkE5dkc2bGVueEN2aGgtcTQwWFBGUEJNTzM2bWZ3dWQtcDl5S1h4aUVULXRxYkFLczNBYXJnZDNHTnhPeXE1NDNzRHFYdkkyWXNNU3hJSV84N2NGRVBDM0FYdUpOVk5wNExSNmNUN3gxcndQODVBSmE3bGkxU29iSVQxal9GTFB1MHlPU3NxMkxVN1BQdGpkVWdzT29hUWlMUEFUYXFUbkU?oc=5",
-   "when": "2026-12-15T10:25+05:30",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTG9GMl9UN1A5bWRNWDVQSlpHcExjT2dZODVPYjhBYUwyQm1FU25NdW9nUGRmX2l4enNCdDBWQS1Kem8wWTVhd2dkaUZod2Z1S1ZuUWEzdEk4Z0ZsVmRhaHFXbzRUQko2NFJaY0loamxkSU1qaGJLbDZVTUxpUDNtQmkwTzJMYk5UdnVmdmxISnNxa1hqMElLbmJjOGRzVTNrM0dud2Joc0dTR2QtYUU4Ny1SUFlLQ3hCUGtPQkN1MWNGdw?oc=5",
+   "when": "2026-12-17T03:20+05:30",
    "rule": "fraud|forensic|whistleblower|default|resign|steps down|quits|exit of|appoint",
    "trusted": false,
    "stock": {
-    "nse": "COHANCE",
-    "name": "Cohance Lifesciences",
+    "nse": "TIMETECHNO",
+    "name": "Time Technoplast",
     "group": "holding"
    }
   },
   {
-   "nse": "RBA",
-   "title": "Open offer for Restaurant Brands Asia at ₹70.39 per share",
+   "nse": "JMFINANCIL",
+   "title": "JM Financial promoter completes acquisition of 5 lakh shares from Kampani",
    "source": "scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT3pwSER0OTQ0cS1IR0VGUTJCTVRyemhXMHBMaEJMMENXNUZiN3lKT0NqcHhuWTNoZ09Cd05tb3JObzR2Q2JLODRUQmREdjZkRmZINi1qZ1ZvaWpCWGpLYjl0MjE3aE40eVhVUllkUFRrMTdBaEt6TzJZbEl2Ty1fVWZ2ek9TSzdsY1lGdG1NMC1jMF9xa1VIT2hZUW16aFJ0OGhHS3pHdTNoWmc?oc=5",
-   "when": "2026-12-15T10:04+05:30",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT1NZU3FJR0VqSndjbE9DaF9MMVhyeUhYY0xVc3VHbkEyN0pkSVJXc3Q0Qy0wNEV6QVJmdzBmSHpxbUR4TTR5M083RU9mUm5ReFNsZ2dET3Juc05HTlVhU2ZQdlVpRHhEeS1ESFJxTlQ0V1lxVzVXd3gtTkNXNWdxSWRVeVhBLS1CVGZrZmR1ZzU0djh4N0pkZHQxNUNRX1huVXFzbkhHV040djJnc2RvUg?oc=5",
+   "when": "2026-12-16T23:07+05:30",
    "rule": "acqui|merger|demerger|stake sale|stake buy|block deal|bulk deal|open offer|ofs|qip|fund ?rais|preferential",
    "trusted": false,
    "stock": {
-    "nse": "RBA",
-    "name": "Restaurant Brands Asia",
+    "nse": "JMFINANCIL",
+    "name": "JM Financial",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "VAIBHAVGBL",
+   "title": "Vaibhav Global Share Price Analysis 2027: Q2, Guidance, Risks",
+   "source": "Univest",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4wYnNJTG5WcTRPdy1TYWR4anF3Z1NpaHZMQ0x6NVFJMEk0eTFOZHM0Z0NNQndtbW9ZNl9EeGVNbW1vUlVCMWw5U3RSQnZ1NGE0dE1pRWxFQU1tcm5NWi1NRGx0eG4zN3d3RjlyeA?oc=5",
+   "when": "2026-12-16T16:51+05:30",
+   "rule": "guidance|outlook|plant|capacity|expansion|shutdown|fire|strike|recall",
+   "trusted": false,
+   "stock": {
+    "nse": "VAIBHAVGBL",
+    "name": "Vaibhav Global",
     "group": "holding"
    }
   }
@@ -727,10 +766,8 @@
  "backtest_days": null,
  "diagnostics": [
   "BSE scrip list unavailable (HTTPError)",
-  "BSE codes taken from bhavcopy 15 Dec",
-  "BSE announcements failed (HTTPError)",
+  "BSE codes taken from bhavcopy 16 Dec",
   "BSE announcements failed (JSONDecodeError)",
-  "BSE announcements failed (ReadTimeout)",
-  "Google News: 1 of 54 searches failed, 12 empty (HTTPError 522)"
+  "BSE announcements failed (HTTPError)"
  ]
 }
