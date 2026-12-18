@@ -1,13 +1,63 @@
 {
- "generated": "2026-12-17T13:01+05:30",
- "since": "2026-12-16T07:01+05:30",
+ "generated": "2026-12-18T12:24+05:30",
+ "since": "2026-12-17T06:24+05:30",
  "stock_count": 45,
  "health": {
   "NSE": "ok · 13",
   "BSE": "unavailable",
-  "News": "ok · 5"
+  "News": "ok · 8"
  },
  "high": [
+  {
+   "nse": "SATIN",
+   "exchange": "NSE",
+   "when": "2026-12-18T07:43+05:30",
+   "subject": "Press Release",
+   "detail": "Satin Creditcare Network Limited has informed the Exchange regarding a press release dated December 18, 2026, titled \"Business Update on Maharashtra; No Material Impact on Asset Quality\".",
+   "link": "https://nsearchives.nseindia.in/corporate/SATIN_18122026074309_SCNL_Press_Release.pdf",
+   "text": "Press Release Satin Creditcare Network Limited has informed the Exchange regarding a press release dated December 18, 2026, titled \"Business Update on Maharashtra; No Material Impact on Asset Quality\".",
+   "tier": "high",
+   "rule": "guidance|business update|operational update|provisional (business|disbursement|figures)",
+   "exchange_set": [
+    "NSE"
+   ],
+   "links": [
+    [
+     "NSE",
+     "https://nsearchives.nseindia.in/corporate/SATIN_18122026074309_SCNL_Press_Release.pdf"
+    ]
+   ],
+   "stock": {
+    "nse": "SATIN",
+    "name": "Satin Creditcare Network",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "SJLOGISTIC",
+   "exchange": "NSE",
+   "when": "2026-12-17T14:54+05:30",
+   "subject": "Allotment of Securities",
+   "detail": "S J Logistics (India) Limited has informed the Exchange regarding allotment of 1,00,000 Equity Shares to Public Category individual and 370000 Warrants to Promoter Group individual pursuant to Preferential Issue at its meeting held on December 17, 2026",
+   "link": "https://nsearchives.nseindia.in/corporate/SJLOGISTICS_17122026145436_Reg30_disclosure1712.pdf",
+   "text": "Allotment of Securities S J Logistics (India) Limited has informed the Exchange regarding allotment of 1,00,000 Equity Shares to Public Category individual and 370000 Warrants to Promoter Group individual pursuant to Preferential Issue at its meeting held on December 17, 2026",
+   "tier": "high",
+   "rule": "qip|qualified institutions? placement|preferential (issue|allotment)|rights issue|warrants",
+   "exchange_set": [
+    "NSE"
+   ],
+   "links": [
+    [
+     "NSE",
+     "https://nsearchives.nseindia.in/corporate/SJLOGISTICS_17122026145436_Reg30_disclosure1712.pdf"
+    ]
+   ],
+   "stock": {
+    "nse": "SJLOGISTIC",
+    "name": "S J Logistics",
+    "group": "holding"
+   }
+  },
   {
    "nse": "ARMANFIN",
    "exchange": "NSE",
@@ -57,56 +107,6 @@
     "name": "JM Financial",
     "group": "holding"
    }
-  },
-  {
-   "nse": "VOGL",
-   "exchange": "NSE",
-   "when": "2026-12-16T19:30+05:30",
-   "subject": "Credit Rating",
-   "detail": "Vedanta Oil and Gas Limited has informed the Exchange about Credit Rating",
-   "link": "https://nsearchives.nseindia.in/corporate/VOGL1_16122026192915_FINALVOGLSEIntimationCreditRatingCRISIL.pdf",
-   "text": "Credit Rating Vedanta Oil and Gas Limited has informed the Exchange about Credit Rating",
-   "tier": "high",
-   "rule": "credit rating|rating (action|revis|downgrad|upgrad|reaffirm)",
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/VOGL1_16122026192915_FINALVOGLSEIntimationCreditRatingCRISIL.pdf"
-    ]
-   ],
-   "stock": {
-    "nse": "VOGL",
-    "name": "Vedanta Oil and Gas",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "SJLOGISTIC",
-   "exchange": "NSE",
-   "when": "2026-12-16T17:49+05:30",
-   "subject": "Allotment of Securities",
-   "detail": "S J Logistics (India) Limited has informed the Exchange regarding allotment of 10,00,000 Equity Shares to Abakkus Venture Opportunities Fund pursuant to Preferential Issue at its meeting held on December 16, 2026",
-   "link": "https://nsearchives.nseindia.in/corporate/SJLOGISTICS_16122026174913_Reg30_allotment16122026.pdf",
-   "text": "Allotment of Securities S J Logistics (India) Limited has informed the Exchange regarding allotment of 10,00,000 Equity Shares to Abakkus Venture Opportunities Fund pursuant to Preferential Issue at its meeting held on December 16, 2026",
-   "tier": "high",
-   "rule": "qip|qualified institutions? placement|preferential (issue|allotment)|rights issue|warrants",
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/SJLOGISTICS_16122026174913_Reg30_allotment16122026.pdf"
-    ]
-   ],
-   "stock": {
-    "nse": "SJLOGISTIC",
-    "name": "S J Logistics",
-    "group": "holding"
-   }
   }
  ],
  "medium": [
@@ -134,67 +134,17 @@
     "name": "Medi Assist Healthcare Services",
     "group": "holding"
    }
-  },
-  {
-   "nse": "GAIL",
-   "exchange": "NSE",
-   "when": "2026-12-16T12:41+05:30",
-   "subject": "Record Date",
-   "detail": "GAIL (India) Limited has informed the Exchange that Record date for the purpose of Dividend is 22-Dec-2026.",
-   "link": "https://nsearchives.nseindia.in/corporate/DEVIKA_16122026124052_outcome.pdf",
-   "text": "Record Date GAIL (India) Limited has informed the Exchange that Record date for the purpose of Dividend is 22-Dec-2026.",
-   "tier": "medium",
-   "rule": "dividend|record date",
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/DEVIKA_16122026124052_outcome.pdf"
-    ]
-   ],
-   "stock": {
-    "nse": "GAIL",
-    "name": "GAIL (India)",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "GAIL",
-   "exchange": "NSE",
-   "when": "2026-12-16T12:39+05:30",
-   "subject": "Dividend",
-   "detail": "GAIL (India) Limited has informed the Exchange that Board of Directors at its meeting held on December 16, 2026, declared Interim Dividend of Rs. 5 per equity share.",
-   "link": "https://nsearchives.nseindia.in/corporate/DEVIKA_16122026123901_outcome.pdf",
-   "text": "Dividend GAIL (India) Limited has informed the Exchange that Board of Directors at its meeting held on December 16, 2026, declared Interim Dividend of Rs. 5 per equity share.",
-   "tier": "medium",
-   "rule": "dividend|record date",
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/DEVIKA_16122026123901_outcome.pdf"
-    ]
-   ],
-   "stock": {
-    "nse": "GAIL",
-    "name": "GAIL (India)",
-    "group": "holding"
-   }
   }
  ],
  "other": [
   {
-   "nse": "SATIN",
+   "nse": "SUNTECK",
    "exchange": "NSE",
-   "when": "2026-12-16T17:19+05:30",
-   "subject": "Allotment of Securities",
-   "detail": "Allotment of 9,300 Non-convertible Debentures on private placement basis",
-   "link": "https://nsearchives.nseindia.in/corporate/SATIN_16122026171706_SATIN_Allotment_Intimation.pdf",
-   "text": "Allotment of Securities Allotment of 9,300 Non-convertible Debentures on private placement basis",
+   "when": "2026-12-17T18:35+05:30",
+   "subject": "General Updates",
+   "detail": "Sunteck Realty Limited has informed the Exchange about General Updates",
+   "link": "https://nsearchives.nseindia.in/corporate/SUNTECK_17122026183519_SRL.pdf",
+   "text": "General Updates Sunteck Realty Limited has informed the Exchange about General Updates",
    "tier": "other",
    "rule": null,
    "exchange_set": [
@@ -203,23 +153,23 @@
    "links": [
     [
      "NSE",
-     "https://nsearchives.nseindia.in/corporate/SATIN_16122026171706_SATIN_Allotment_Intimation.pdf"
+     "https://nsearchives.nseindia.in/corporate/SUNTECK_17122026183519_SRL.pdf"
     ]
    ],
    "stock": {
-    "nse": "SATIN",
-    "name": "Satin Creditcare Network",
+    "nse": "SUNTECK",
+    "name": "Sunteck Realty",
     "group": "holding"
    }
   },
   {
-   "nse": "TEJASNET",
+   "nse": "BSE",
    "exchange": "NSE",
-   "when": "2026-12-16T13:33+05:30",
-   "subject": "Action(s) taken or orders passed",
-   "detail": "Tejas Networks Limited has informed the Exchange about Action(s) taken or orders passed",
-   "link": "https://nsearchives.nseindia.in/corporate/TEJASNET_16122026133306_December_16-2026-Intimation-under-Reg-30-of-LODR_Signed.pdf",
-   "text": "Action(s) taken or orders passed Tejas Networks Limited has informed the Exchange about Action(s) taken or orders passed",
+   "when": "2026-12-17T18:14+05:30",
+   "subject": "Updates",
+   "detail": "BSE Limited has informed the Exchange regarding 'Intimation regarding revision in transaction charges and trading member level throttle limit/ Messages Per Second (MPS) charges'.",
+   "link": "https://nsearchives.nseindia.in/corporate/BSE1_17122026181430_NSEIntimation.pdf",
+   "text": "Updates BSE Limited has informed the Exchange regarding 'Intimation regarding revision in transaction charges and trading member level throttle limit/ Messages Per Second (MPS) charges'.",
    "tier": "other",
    "rule": null,
    "exchange_set": [
@@ -228,29 +178,85 @@
    "links": [
     [
      "NSE",
-     "https://nsearchives.nseindia.in/corporate/TEJASNET_16122026133306_December_16-2026-Intimation-under-Reg-30-of-LODR_Signed.pdf"
+     "https://nsearchives.nseindia.in/corporate/BSE1_17122026181430_NSEIntimation.pdf"
     ]
    ],
    "stock": {
-    "nse": "TEJASNET",
-    "name": "Tejas Networks",
+    "nse": "BSE",
+    "name": "BSE Limited",
     "group": "holding"
    }
   }
  ],
- "dropped": 4,
+ "dropped": 6,
  "news": [
+  {
+   "nse": "PARAGMILK",
+   "title": "Parag Milk Foods Share Price Jumps on ₹200 Crore Block Deal",
+   "source": "Business Upturn",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQm9ZR3pzbHBObkE2YWJ1cm5sRHBMX2lrOWNmNmM4UXBiWUhwaWl5dVZPVlZfUDFGU1BQWUxqdUtEMlpsY0RJWDVHZnpoWHdDVFk2ckJqcl9JLTZxckVCLTFlbkJjLTI3bUVVWjNlSmdFSHdWY2s3aTFHMnVBM0t4RHdrZ1diSERaclNVRWVIT0N3NnFDRmhDX05IWVdXdzkyVmhXTFIxd29HU3lmNUx6TGN2bkMzYjgybnk4ZUpvRWxscWxoX2tKUXF6b3FpSG5XRk9N?oc=5",
+   "when": "2026-12-18T11:33+05:30",
+   "rule": "acqui|merger|demerger|stake sale|stake buy|block deal|bulk deal|open offer|ofs|qip|fund ?rais|preferential",
+   "trusted": false,
+   "stock": {
+    "nse": "PARAGMILK",
+    "name": "Parag Milk Foods",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "BSE",
+   "title": "Options repricing boost: BSE shares zoom 6%, MOFSL ups TP; NSE at new high",
+   "source": "Business Standard",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPNFY2c0VRN2xJMWR1ZUtKTVViUVhIR2pSM2VQUEdHdU82YjZvclJsOG1FSS1EeFJtQndwQ0ZHcWotWXFjeVpLdFRKRzJSZkFfMmFWQURMbk1rSjdxblVzUzJEb0JHaEpHRjhyV1ctRDl1SThQc3dHMW9femk2aGVJT3BiVkNxbWtpa3NPWjJqYTQ4cXRON0lhVG1EcnNmRmdFSkxGeWF3RF8xVHVYdE9TWkhPLTVLYUY0ZGVGOFQxdFlPcnJRdFp2WWdISEkwdTBKUFZZYTg2ekRZV1dQUmNKOHBPRdIB6AFBVV95cUxPMVBYSkNHdUQzQmVYdng4aWtid0tPLUNHc1Y0M2JiN3BJZFE3dlBUakxLT3BlUTg3TXEyVVVELTh1Mmh5R3M5X2d4bFpNUzREQ2NHeEcxSkVvMXFVWHJBWHZVMGJ6eWFwTkdHcWN5ZkhtNGpiVmpUZ1NvWGJ1U2ZBQmJqZVZPNUllREp4c0J6RXlIeENwR0dxZzhaSXh3c0pCaUVtV3BOWlk0ZmxmdU9LcHJZbjdYNzAtZE5rTHhBOHkzOFA3THZxX0h4WHZjM3lzT0h6V21WaTlURnAxcnE3RkZXTnR2elNi?oc=5",
+   "when": "2026-12-18T10:05+05:30",
+   "rule": "acqui|merger|demerger|stake sale|stake buy|block deal|bulk deal|open offer|ofs|qip|fund ?rais|preferential",
+   "trusted": true,
+   "stock": {
+    "nse": "BSE",
+    "name": "BSE Limited",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "JMFINANCIL",
+   "title": "JM Financial Asset Management Ltd. Appoints Vishal Solanki As CFO and COO",
+   "source": "Realty Plus Magazine",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNY2txRFhZc19EeTgtc1YzOFRDb0ItUDVtaDVWY19hV19TdmMweURRbDlfR0prQlVCcWJiMVczaFUxeFNHaHM3MWpaa0FOX1Y4eGI3MGNHLThYc2d4QVl5UURXNjhBeEpUYVZvNVJVR1FEZVdxenlMNDl3VklJNVZLZkZHc2FzMkhRTkZjN25rUEdJZFlBdFJpV0hzOFRDR181aHljUi1YWTRNcDhKbFBuNElQWHlZUnEzRThHTWREWGF2Zw?oc=5",
+   "when": "2026-12-18T09:56+05:30",
+   "rule": "fraud|forensic|whistleblower|default|resign|steps down|quits|exit of|appoint",
+   "trusted": false,
+   "stock": {
+    "nse": "JMFINANCIL",
+    "name": "JM Financial",
+    "group": "holding"
+   }
+  },
   {
    "nse": "MEDIASSIST",
    "title": "Medi Assist appoints Narasimha Prasad Bulusu as Chief People Officer",
-   "source": "scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVjl6S2pQbVhMWXlfa3kxOXowUnRRYk1ZbnJEOGhhM2dSVE10Vk9GYm5yOFVtVl80U1hrOVN6bGo0dDMzMEdfOE1OMTAyRkttN2tsUGFTbGVNLUhkSnRfMS00ZTdENHpUV1pIVUNBenJhRTczc1Via0ViMTdfVHJWckttS1dlenV1VEtlRDFYS21HZ3hEbnJwSTZLbjlmaklzMnprTUg2d1gzMjBudVYzV3JsOVNZTlFEV2kxRDZURQ?oc=5",
-   "when": "2026-12-17T12:21+05:30",
+   "source": "BioSpectrum India",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOU1UzamhIclFMNkdDeldZWThKeHRzOWp2Vkt1NVlUSmQwVUpRRXB4bkdrcUJvV1RBWDBUakVwcG9TOUlPZFF4dk5NLVQtMF9wejZYbG5UcGZxVjhsXy1fOEd5dVJZMmlkR2FIWEh0NFdaUEVwRkVrUGlBeWhmSVVDeWdQMmhPaUZKZkFwNVNDSjlKbnZMdnpvSDVxRHFVREZYR3M0eE5vdmNab01wRDF4enpmajZNb244UE9PVg?oc=5",
+   "when": "2026-12-18T07:46+05:30",
    "rule": "fraud|forensic|whistleblower|default|resign|steps down|quits|exit of|appoint",
    "trusted": false,
    "stock": {
     "nse": "MEDIASSIST",
     "name": "Medi Assist Healthcare Services",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "SUNTECK",
+   "title": "Sunteck Realty Ltd's subsidiary to acquire land parcel at Mira Road, Mumbai | EquityBulls",
+   "source": "Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5CRE9TZVBkQjJfOHBueENNMXREeEt4MnQxODhobWVIVXVVYzlxcEVGSFdBSzRkekJsU2pn?oc=5",
+   "when": "2026-12-17T20:46+05:30",
+   "rule": "acqui|merger|demerger|stake sale|stake buy|block deal|bulk deal|open offer|ofs|qip|fund ?rais|preferential",
+   "trusted": false,
+   "stock": {
+    "nse": "SUNTECK",
+    "name": "Sunteck Realty",
     "group": "holding"
    }
   },
@@ -287,26 +293,12 @@
    "title": "JM Financial promoter completes acquisition of 5 lakh shares from Kampani",
    "source": "scanx.trade",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT1NZU3FJR0VqSndjbE9DaF9MMVhyeUhYY0xVc3VHbkEyN0pkSVJXc3Q0Qy0wNEV6QVJmdzBmSHpxbUR4TTR5M083RU9mUm5ReFNsZ2dET3Juc05HTlVhU2ZQdlVpRHhEeS1ESFJxTlQ0V1lxVzVXd3gtTkNXNWdxSWRVeVhBLS1CVGZrZmR1ZzU0djh4N0pkZHQxNUNRX1huVXFzbkhHV040djJnc2RvUg?oc=5",
-   "when": "2026-12-16T23:07+05:30",
+   "when": "2026-12-17T02:25+05:30",
    "rule": "acqui|merger|demerger|stake sale|stake buy|block deal|bulk deal|open offer|ofs|qip|fund ?rais|preferential",
    "trusted": false,
    "stock": {
     "nse": "JMFINANCIL",
     "name": "JM Financial",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "VAIBHAVGBL",
-   "title": "Vaibhav Global Share Price Analysis 2027: Q2, Guidance, Risks",
-   "source": "Univest",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4wYnNJTG5WcTRPdy1TYWR4anF3Z1NpaHZMQ0x6NVFJMEk0eTFOZHM0Z0NNQndtbW9ZNl9EeGVNbW1vUlVCMWw5U3RSQnZ1NGE0dE1pRWxFQU1tcm5NWi1NRGx0eG4zN3d3RjlyeA?oc=5",
-   "when": "2026-12-16T16:51+05:30",
-   "rule": "guidance|outlook|plant|capacity|expansion|shutdown|fire|strike|recall",
-   "trusted": false,
-   "stock": {
-    "nse": "VAIBHAVGBL",
-    "name": "Vaibhav Global",
     "group": "holding"
    }
   }
@@ -766,8 +758,9 @@
  "backtest_days": null,
  "diagnostics": [
   "BSE scrip list unavailable (HTTPError)",
-  "BSE codes taken from bhavcopy 16 Dec",
+  "BSE codes taken from bhavcopy 17 Dec",
+  "BSE announcements failed (HTTPError)",
   "BSE announcements failed (JSONDecodeError)",
-  "BSE announcements failed (HTTPError)"
+  "BSE announcements failed (ReadTimeout)"
  ]
 }
