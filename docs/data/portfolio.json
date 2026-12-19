@@ -1,195 +1,143 @@
 {
- "generated": "2026-12-18T12:24+05:30",
- "since": "2026-12-17T06:24+05:30",
+ "generated": "2026-12-19T12:09+05:30",
+ "since": "2026-12-18T06:09+05:30",
  "stock_count": 45,
  "health": {
-  "NSE": "ok · 13",
+  "NSE": "RSS fallback · 0",
   "BSE": "unavailable",
-  "News": "ok · 8"
+  "News": "ok · 15"
  },
- "high": [
+ "high": [],
+ "medium": [],
+ "other": [],
+ "dropped": 0,
+ "news": [
   {
-   "nse": "SATIN",
-   "exchange": "NSE",
-   "when": "2026-12-18T07:43+05:30",
-   "subject": "Press Release",
-   "detail": "Satin Creditcare Network Limited has informed the Exchange regarding a press release dated December 18, 2026, titled \"Business Update on Maharashtra; No Material Impact on Asset Quality\".",
-   "link": "https://nsearchives.nseindia.in/corporate/SATIN_18122026074309_SCNL_Press_Release.pdf",
-   "text": "Press Release Satin Creditcare Network Limited has informed the Exchange regarding a press release dated December 18, 2026, titled \"Business Update on Maharashtra; No Material Impact on Asset Quality\".",
-   "tier": "high",
-   "rule": "guidance|business update|operational update|provisional (business|disbursement|figures)",
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/SATIN_18122026074309_SCNL_Press_Release.pdf"
-    ]
-   ],
+   "nse": "COHANCE",
+   "title": "Cohance Lifesciences Jaggaiahpet API Plant Gets USFDA OAI",
+   "source": "eHealth Magazine",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZk9sYUpzTEE2b3pySHBuYlQyakhsNkQ5dkJjLXhlU01GamVxel84MXRFZFRJUmFWZW81X292WWNaMlNNbk1SUE5reUdCRVppaWw4MmhSQmtqcXJadmtKS1pxeHJFRmY2Z1VzOFNHZTRKbTllcEVDWjRiMktXRzVfY1VnWXZGcGJPQVEw?oc=5",
+   "when": "2026-12-19T08:22+05:30",
+   "rule": "usfda|warning letter|form 483|import alert",
+   "trusted": false,
    "stock": {
-    "nse": "SATIN",
-    "name": "Satin Creditcare Network",
+    "nse": "COHANCE",
+    "name": "Cohance Lifesciences",
     "group": "holding"
    }
   },
   {
-   "nse": "SJLOGISTIC",
-   "exchange": "NSE",
-   "when": "2026-12-17T14:54+05:30",
-   "subject": "Allotment of Securities",
-   "detail": "S J Logistics (India) Limited has informed the Exchange regarding allotment of 1,00,000 Equity Shares to Public Category individual and 370000 Warrants to Promoter Group individual pursuant to Preferential Issue at its meeting held on December 17, 2026",
-   "link": "https://nsearchives.nseindia.in/corporate/SJLOGISTICS_17122026145436_Reg30_disclosure1712.pdf",
-   "text": "Allotment of Securities S J Logistics (India) Limited has informed the Exchange regarding allotment of 1,00,000 Equity Shares to Public Category individual and 370000 Warrants to Promoter Group individual pursuant to Preferential Issue at its meeting held on December 17, 2026",
-   "tier": "high",
-   "rule": "qip|qualified institutions? placement|preferential (issue|allotment)|rights issue|warrants",
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/SJLOGISTICS_17122026145436_Reg30_disclosure1712.pdf"
-    ]
-   ],
+   "nse": "UGROCAP",
+   "title": "UGRO Capital Bank-Facility Rating Reaffirmed at CRISIL A/Stable; Rated Amount Reduced to Rs 34.41 Crore From Rs 593.38 Crore",
+   "source": "TipRanks",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOcldpNXBOVm83US1mb3BVU3pqZFpidlhzQ2hwQkVHRVhVampBSjZDaHNRdVNmbTdLN0RlQVJodmZkOFNvOUp3RzNUUkIyLWEzVTBKUFYteXFKc3U2d3VOaE42dFo3VmpRNEFPNHV3emVKQ0FuSGVnS1VJWnBUaWZ1TWpMbFRONWlzRFk2MHdXU2ZuSmU4WEVrWW5XdTlyeFNBVWZfZENaZFFMTTRrd3BPQjcwZkU5TzFiMkFfVnprTmhCTVdCcTNEbDQ5N012NzBmaENuMlNFb1BGTnZCZGd2bGZOcmdTVDdvMnlKbkdJNVZOMXMtXzV2dV9rNTlfTkZSa05kUXhR?oc=5",
+   "when": "2026-12-18T23:56+05:30",
+   "rule": "downgrad|upgrad|rating|crisil|icra|care ratings|india ratings|moody|fitch",
+   "trusted": false,
    "stock": {
-    "nse": "SJLOGISTIC",
-    "name": "S J Logistics",
+    "nse": "UGROCAP",
+    "name": "Ugro Capital",
     "group": "holding"
    }
   },
   {
-   "nse": "ARMANFIN",
-   "exchange": "NSE",
-   "when": "2026-12-17T12:37+05:30",
-   "subject": "Credit Rating",
-   "detail": "Arman Financial Services Limited has informed the Exchange about Credit Rating",
-   "link": "https://nsearchives.nseindia.in/corporate/ARMANFIN_17122026123612_Arman_Credit_Rating_Intimation_Acuite.pdf",
-   "text": "Credit Rating Arman Financial Services Limited has informed the Exchange about Credit Rating",
-   "tier": "high",
-   "rule": "credit rating|rating (action|revis|downgrad|upgrad|reaffirm)",
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/ARMANFIN_17122026123612_Arman_Credit_Rating_Intimation_Acuite.pdf"
-    ]
-   ],
+   "nse": "UJJIVANSFB",
+   "title": "Ujjivan Small Finance Bank Says RBI Approves Kotak Mahindra Bank To Buy Up To 9.99% Stake In Co",
+   "source": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNVWdfeGxhMTkxTkVFMjQzeHd5cDByUjQ0M20tUHk5S0UzZHBoWnlJbDRnZXVOdEc1R3lDb0c4ZldXUFJVWUdubWhCb25vMWxXR0VfeDFEektLS05HM2cyelVIcW9VcExIek9kYXgtX0RaOGhoWEY3LWVRVmtZVkVZc2J2R1B1RzFsMmRnRTRSZHpzWXZseUhvbGJVaDZQYVRTQmlpbmtTaWwzbkhoazRXeTBTYjZ5UjlmR09iN2NVaU5JYWQwaEs5Y3Vrb3J1cU96NV9wUThERDM0S0ZkbWV2VFg0WGhBdzBmQlZ3T1labHlWYzNzUTc4?oc=5",
+   "when": "2026-12-18T21:00+05:30",
+   "rule": "probe|\\braid|\\bsearch(es)?\\b|\\bED\\b|enforcement directorate|sebi|\\brbi\\b|penalt|\\bfined?\\b|\\bban(s|ned)?\\b|show.?cause|nclt|insolvency",
+   "trusted": false,
    "stock": {
-    "nse": "ARMANFIN",
-    "name": "Arman Financial Services",
+    "nse": "UJJIVANSFB",
+    "name": "Ujjivan Small Finance Bank",
     "group": "holding"
    }
   },
   {
-   "nse": "JMFINANCIL",
-   "exchange": "NSE",
-   "when": "2026-12-17T11:50+05:30",
-   "subject": "Disclosure under SEBI Takeover Regulations",
-   "detail": "JM Financial Limited has submitted to the Exchange a copy of Disclosures under Regulation 10(6)-Report to stock Exchange in respect of any acquisition made in reliance upon exemption provided for in regulation 10 of SEBI (SAST) Regulations, 2011.",
-   "link": "https://nsearchives.nseindia.in/corporate/team_jfutak_17122026105653_Dis2.pdf",
-   "text": "Disclosure under SEBI Takeover Regulations JM Financial Limited has submitted to the Exchange a copy of Disclosures under Regulation 10(6)-Report to stock Exchange in respect of any acquisition made in reliance upon exemption provided for in regulation 10 of SEBI (SAST) Regulations, 2011.",
-   "tier": "high",
-   "rule": "substantial acquisition|regulation 29|sast|open offer|offer for sale|\\bofs\\b",
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/team_jfutak_17122026105653_Dis2.pdf"
-    ]
-   ],
+   "nse": "PARAGMILK",
+   "title": "IFC exits Parag Milk Foods with $20.3M stake sale to Kotak",
+   "source": "Dealroom",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdHFPT3dBdGZHd0VIMHVXMXJUaXhtbWZCME5NeXVyNV9fUVJLaUhHU2ZXY1ZWVFlURkwzdVl5UmZpRzczSkpvWExIdDhwYTI1cDhtbmVIMGhveDVHRUNfSzNlYW9HR2pGOHE1eTlnSmhvdWNUNjIydzhCYW0tQlNQajdUTUFnVFdVLTItU2dyb1ZINEZieWc?oc=5",
+   "when": "2026-12-18T20:10+05:30",
+   "rule": "acqui|merger|demerger|stake sale|stake buy|block deal|bulk deal|open offer|ofs|qip|fund ?rais|preferential",
+   "trusted": false,
    "stock": {
-    "nse": "JMFINANCIL",
-    "name": "JM Financial",
+    "nse": "PARAGMILK",
+    "name": "Parag Milk Foods",
     "group": "holding"
    }
-  }
- ],
- "medium": [
+  },
+  {
+   "nse": "UGROCAP",
+   "title": "UGRO Capital Limited Gets NCLT Sanction for Profectus Merger",
+   "source": "Multibagg AI",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPLUYxWnowR1dXZElJc0dDUk55WHY3bUFGWDhkRmZEWHc3MWhWaFo5TnkwOVBKYUhEd2tHZXYzVHNTa2pVZzlORUNzUXBfMS1mbndNc0gweFNySGVWNjJmbXo2eVdGOFpTelVBaUZPQkRfenhYVlRTTzh2dGNkUkpaLVVDUEJGRkxVM1o2Wmh3?oc=5",
+   "when": "2026-12-18T18:58+05:30",
+   "rule": "probe|\\braid|\\bsearch(es)?\\b|\\bED\\b|enforcement directorate|sebi|\\brbi\\b|penalt|\\bfined?\\b|\\bban(s|ned)?\\b|show.?cause|nclt|insolvency",
+   "trusted": false,
+   "stock": {
+    "nse": "UGROCAP",
+    "name": "Ugro Capital",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "COHANCE",
+   "title": "Cohance Lifesciences Receives USFDA OAI Rating For Jaggaiahpet Facility Contributing Under 2% Revenue",
+   "source": "Sahi",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWF83QWNleGZxVXk0RnctMTlnb1hvdUtNMDMwWlBBX0tHQVdVY1RlZFJHb3NHLWhCdmJwekNoa2h1OWtmd3ZOMncyWkZzQXgzbHpVa3NxUVJYWDJ5X2tDVnlXMWM3dmVudmp5N2YteHhkOHdxZDVhWmVGM3RMTVRPaUNNSnR6cDh5dEhlSUxKeXROZXY3VDZZTFJqTjNxY3QyQk9zVGJERFBUaWhBSDdUUXhJZnd3bHdFM2FCOUZnaEE0RXBz?oc=5",
+   "when": "2026-12-18T17:09+05:30",
+   "rule": "downgrad|upgrad|rating|crisil|icra|care ratings|india ratings|moody|fitch",
+   "trusted": false,
+   "stock": {
+    "nse": "COHANCE",
+    "name": "Cohance Lifesciences",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "COHANCE",
+   "title": "Cohance Lifesciences receives 'Official Action Indicated' classification from USFDA for Andhra Pradesh facility",
+   "source": "Business Upturn",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNb1hpTzd3ZXJtbWNYQkp0VEo1bXBGdDc4WnBrUGVrdU5kV3RONEp1N3E4RnZqSkVUNnJQcjNXdThtVEFabFFOdmtNaUxDOUNweUhTdVlHS3hwMnd2cWlkMnhTR2ZMdHJJbVFlNEEwVDI1OGFmVlE1SU02RWNleVMxNzdVSUlqLWg1akVHd1BGQ2xKUW12ZnRrWnlvVDFvVDBZaHpIQjZjc1dyTHN1U3Rzdk5XMGVqX01VTzJuOG5iSGNxRFJia09KRDFHTEFkUWZNc0lqekZXQ0lyOXoyVTE4?oc=5",
+   "when": "2026-12-18T16:49+05:30",
+   "rule": "usfda|warning letter|form 483|import alert",
+   "trusted": false,
+   "stock": {
+    "nse": "COHANCE",
+    "name": "Cohance Lifesciences",
+    "group": "holding"
+   }
+  },
   {
    "nse": "MEDIASSIST",
-   "exchange": "NSE",
-   "when": "2026-12-17T11:34+05:30",
-   "subject": "Updates",
-   "detail": "Medi Assist Healthcare Services Limited has informed the Exchange regarding 'Press Release-Medi Assist appoints Narasimha Prasad Bulusu as Chief People Officer'.",
-   "link": "https://nsearchives.nseindia.in/corporate/MEDIASSIST_17122026113313_MAHSPressreleaseCPO171226.pdf",
-   "text": "Updates Medi Assist Healthcare Services Limited has informed the Exchange regarding 'Press Release-Medi Assist appoints Narasimha Prasad Bulusu as Chief People Officer'.",
-   "tier": "medium",
-   "rule": "press release|media release",
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/MEDIASSIST_17122026113313_MAHSPressreleaseCPO171226.pdf"
-    ]
-   ],
+   "title": "Medi Assist appoints Narasimha Prasad Bulusu as Chief People Officer",
+   "source": "Indian Pharma Post",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOa2tXNHdKRFJqbElKb09NVXpOWkxYdXpvNGdyRjVDM090WG42cERXS0RKVHNUWDRLYXRpWmRTekVpVzVndTJ2azg4ZEw1UUtRUGVHWDNuV0Q3QnhaY3diNDZobHA3N0hPR0RfS1VNRHV2OGM4SVFnOHgwSmZzM29TcUtLR3htdzdLMzdkTWl1MWJSSGVZOERqT3RRNWNjbVJfaDFJSmd5cmI0Q1I1ejFDY3paYmzSAbsBQVVfeXFMTmcyYUdwZzBvR2tLS25zRUVBcU1jWDhwSUtQZHhTSlpaVFJGd0VEODVVcFFfRW5KazRSSXV4Y3g4bmNKSV9kZ1pVQ1lsa3dIZVJsYzFmVnpNSFpvbDNrZkhLMG1yOWZBRGxCNl9pbnZwQ1hQZXduMkRmc1JBQzFQRDFFVGpYOHZaSlQ1S0RlZ2dzMk1XU0xMS25nU0hYMUN5aEg2S2Y4dFdaVWhMTHhNQ083VXpVb0dzRkIyWQ?oc=5",
+   "when": "2026-12-18T14:30+05:30",
+   "rule": "fraud|forensic|whistleblower|default|resign|steps down|quits|exit of|appoint",
+   "trusted": false,
    "stock": {
     "nse": "MEDIASSIST",
     "name": "Medi Assist Healthcare Services",
     "group": "holding"
    }
-  }
- ],
- "other": [
+  },
   {
-   "nse": "SUNTECK",
-   "exchange": "NSE",
-   "when": "2026-12-17T18:35+05:30",
-   "subject": "General Updates",
-   "detail": "Sunteck Realty Limited has informed the Exchange about General Updates",
-   "link": "https://nsearchives.nseindia.in/corporate/SUNTECK_17122026183519_SRL.pdf",
-   "text": "General Updates Sunteck Realty Limited has informed the Exchange about General Updates",
-   "tier": "other",
-   "rule": null,
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/SUNTECK_17122026183519_SRL.pdf"
-    ]
-   ],
+   "nse": "UGROCAP",
+   "title": "UGRO Capital (NSE:UGROCAP) Debt Investors: Understanding CRISIL's Latest Rating Update",
+   "source": "Kalkine Media",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWll0MlBNRW1FSE0yNHJwemFDUVlmNVhJSDg4azNKdGNCa3JNckZVTDFXZ0g4MFNXMEljOWlrVThxRG5RRnBEMTh1X3RxZ1JpekUzVTh4VlBfQ1MzOE54SE5yQW5mUWM3bElMajhzMmFEc1NVaTNFTXBDbGd2dzFNQmJIemhMa0pIM0JvN21XWVJfRHp3d3hWMnNYU0h4UVhxU0k2T3V1RGpSeXkwVnE4ZzJTbm1rUTJ2cUxmTXVVWFljZFF4WjRZ?oc=5",
+   "when": "2026-12-18T13:20+05:30",
+   "rule": "downgrad|upgrad|rating|crisil|icra|care ratings|india ratings|moody|fitch",
+   "trusted": false,
    "stock": {
-    "nse": "SUNTECK",
-    "name": "Sunteck Realty",
+    "nse": "UGROCAP",
+    "name": "Ugro Capital",
     "group": "holding"
    }
   },
-  {
-   "nse": "BSE",
-   "exchange": "NSE",
-   "when": "2026-12-17T18:14+05:30",
-   "subject": "Updates",
-   "detail": "BSE Limited has informed the Exchange regarding 'Intimation regarding revision in transaction charges and trading member level throttle limit/ Messages Per Second (MPS) charges'.",
-   "link": "https://nsearchives.nseindia.in/corporate/BSE1_17122026181430_NSEIntimation.pdf",
-   "text": "Updates BSE Limited has informed the Exchange regarding 'Intimation regarding revision in transaction charges and trading member level throttle limit/ Messages Per Second (MPS) charges'.",
-   "tier": "other",
-   "rule": null,
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/BSE1_17122026181430_NSEIntimation.pdf"
-    ]
-   ],
-   "stock": {
-    "nse": "BSE",
-    "name": "BSE Limited",
-    "group": "holding"
-   }
-  }
- ],
- "dropped": 6,
- "news": [
   {
    "nse": "PARAGMILK",
    "title": "Parag Milk Foods Share Price Jumps on ₹200 Crore Block Deal",
@@ -233,54 +181,12 @@
    }
   },
   {
-   "nse": "MEDIASSIST",
-   "title": "Medi Assist appoints Narasimha Prasad Bulusu as Chief People Officer",
-   "source": "BioSpectrum India",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOU1UzamhIclFMNkdDeldZWThKeHRzOWp2Vkt1NVlUSmQwVUpRRXB4bkdrcUJvV1RBWDBUakVwcG9TOUlPZFF4dk5NLVQtMF9wejZYbG5UcGZxVjhsXy1fOEd5dVJZMmlkR2FIWEh0NFdaUEVwRkVrUGlBeWhmSVVDeWdQMmhPaUZKZkFwNVNDSjlKbnZMdnpvSDVxRHFVREZYR3M0eE5vdmNab01wRDF4enpmajZNb244UE9PVg?oc=5",
-   "when": "2026-12-18T07:46+05:30",
-   "rule": "fraud|forensic|whistleblower|default|resign|steps down|quits|exit of|appoint",
-   "trusted": false,
-   "stock": {
-    "nse": "MEDIASSIST",
-    "name": "Medi Assist Healthcare Services",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "SUNTECK",
-   "title": "Sunteck Realty Ltd's subsidiary to acquire land parcel at Mira Road, Mumbai | EquityBulls",
-   "source": "Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5CRE9TZVBkQjJfOHBueENNMXREeEt4MnQxODhobWVIVXVVYzlxcEVGSFdBSzRkekJsU2pn?oc=5",
-   "when": "2026-12-17T20:46+05:30",
-   "rule": "acqui|merger|demerger|stake sale|stake buy|block deal|bulk deal|open offer|ofs|qip|fund ?rais|preferential",
-   "trusted": false,
-   "stock": {
-    "nse": "SUNTECK",
-    "name": "Sunteck Realty",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "SAMHI",
-   "title": "Can SAMHI Hotels’ ₹2,600 Cr Expansion Boost ROCE from 10% to 17% by FY32?",
-   "source": "FlipItMoney",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYXZzSUVUY29HUGpHb2VrTGdZb0t1d2pSeWJiTzE1WWxkRkpMTE1jcWJQWUxWSEVsV1RVR1RjN0dLeXUxakVBMlV0cnZKbUdSc2dlNWRCMHR3SlZZMGFVbjNPclBtUXpuT3hSeDhWNlh5VG1naEt2VmZvQkNKQUtQa1JXQWNGQ01IS1V6WTFoaVNlZzhiV1N6V1VidEM?oc=5",
-   "when": "2026-12-17T10:04+05:30",
-   "rule": "guidance|outlook|plant|capacity|expansion|shutdown|fire|strike|recall",
-   "trusted": false,
-   "stock": {
-    "nse": "SAMHI",
-    "name": "SAMHI Hotels",
-    "group": "holding"
-   }
-  },
-  {
    "nse": "TIMETECHNO",
-   "title": "Time Technoplast seeks shareholder nod for Bharat Kumar Vageria's MD re-appointment",
+   "title": "Time Technoplast approves TPL Plastech merger, ₹50 crore venture",
    "source": "scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTG9GMl9UN1A5bWRNWDVQSlpHcExjT2dZODVPYjhBYUwyQm1FU25NdW9nUGRmX2l4enNCdDBWQS1Kem8wWTVhd2dkaUZod2Z1S1ZuUWEzdEk4Z0ZsVmRhaHFXbzRUQko2NFJaY0loamxkSU1qaGJLbDZVTUxpUDNtQmkwTzJMYk5UdnVmdmxISnNxa1hqMElLbmJjOGRzVTNrM0dud2Joc0dTR2QtYUU4Ny1SUFlLQ3hCUGtPQkN1MWNGdw?oc=5",
-   "when": "2026-12-17T03:20+05:30",
-   "rule": "fraud|forensic|whistleblower|default|resign|steps down|quits|exit of|appoint",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeW1mV3d5N1RXYVVDblZvQk9SVFJEeVBJNEZpZDZCLVBoQWdLMnNIak1GM0FXM0dTMklUOG5CZ0d1dWNDOVNkZ2pqM25La1VoNWtGYTA3TGJfTzA1a0FaQjdqV3QwZTBkd1FxRS10NUxlRVdSM214MTRZUmlUdmJmVjlTZHlZZzlwaUl1RllLdTVoOFNnQWMtM1pibjNfTFA2Mk9EM253by1sSlhqanJCaDhlNA?oc=5",
+   "when": "2026-12-18T08:22+05:30",
+   "rule": "acqui|merger|demerger|stake sale|stake buy|block deal|bulk deal|open offer|ofs|qip|fund ?rais|preferential",
    "trusted": false,
    "stock": {
     "nse": "TIMETECHNO",
@@ -289,16 +195,30 @@
    }
   },
   {
-   "nse": "JMFINANCIL",
-   "title": "JM Financial promoter completes acquisition of 5 lakh shares from Kampani",
+   "nse": "UJJIVANSFB",
+   "title": "RBI approves Carol Furtado extension as Ujjivan SFB interim CEO",
    "source": "scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT1NZU3FJR0VqSndjbE9DaF9MMVhyeUhYY0xVc3VHbkEyN0pkSVJXc3Q0Qy0wNEV6QVJmdzBmSHpxbUR4TTR5M083RU9mUm5ReFNsZ2dET3Juc05HTlVhU2ZQdlVpRHhEeS1ESFJxTlQ0V1lxVzVXd3gtTkNXNWdxSWRVeVhBLS1CVGZrZmR1ZzU0djh4N0pkZHQxNUNRX1huVXFzbkhHV040djJnc2RvUg?oc=5",
-   "when": "2026-12-17T02:25+05:30",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ0tqdjI3RlpQOGRGN1paWVpORTV4Mnk1V2FxSndadkx1eWVTc1hEeDFoQWZvRkJZWkd4R3RCQTRFVV9MOUlBOWJGUlVvTkFsc2lqUWxKSGlHZmh3bEFxRGJ6TUxmYkVleHVkMnNXeVR4OERtSkJiQWJYY3YtQ3JaUHNZTXZLcnEyVzEtSXZEZjI3V29OTGVzeU1KQVo0SFY3TDExQ2dWVTNDREZjVnNyZ2J0UnRQNTAyNkNnNm11UQ?oc=5",
+   "when": "2026-12-18T07:26+05:30",
+   "rule": "probe|\\braid|\\bsearch(es)?\\b|\\bED\\b|enforcement directorate|sebi|\\brbi\\b|penalt|\\bfined?\\b|\\bban(s|ned)?\\b|show.?cause|nclt|insolvency",
+   "trusted": false,
+   "stock": {
+    "nse": "UJJIVANSFB",
+    "name": "Ujjivan Small Finance Bank",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "VIYASH",
+   "title": "Viyash Scientific acquires BioForLife for EUR 16.975 million to expand in Europe",
+   "source": "scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPcllZS2dLNVU1SHh6bU9LTzJteE1TY0pDSC1GN2JCTm4yeWFnR1JRRFl6bS1sdVVrQlVlMXFzR3VOOGdkTTI1dzRESm5CeHc3dllKNWZvaTNjS2pCbWMwU2d3Vkh5STVGNWJUN1QzbTVUQi1jSWxaeXh6NlM4SUxPUmJJdUhmbVhLOGY0RnY5Q3JHWmlHOExzSTcyYnhrWWRhcnZwaVdYV1NSdVl1Y04xbXFRNkpCcVFGMkwtVDZUdlktZEZqRFlRc3QzM3RWMnktUnc3aENYYWJwc3VPT3pFT01hVkpLREwtblY0ZnpJM2pFN0lvV0dpM0MxMVlPTFoxNHBWa0VoYWctREJ3QkRYZ1QwQjhkenB3?oc=5",
+   "when": "2026-12-18T03:30+05:30",
    "rule": "acqui|merger|demerger|stake sale|stake buy|block deal|bulk deal|open offer|ofs|qip|fund ?rais|preferential",
    "trusted": false,
    "stock": {
-    "nse": "JMFINANCIL",
-    "name": "JM Financial",
+    "nse": "VIYASH",
+    "name": "Viyash Scientific",
     "group": "holding"
    }
   }
@@ -758,9 +678,9 @@
  "backtest_days": null,
  "diagnostics": [
   "BSE scrip list unavailable (HTTPError)",
-  "BSE codes taken from bhavcopy 17 Dec",
+  "BSE codes taken from bhavcopy 18 Dec",
+  "NSE API refused (NSE API refused); used RSS",
   "BSE announcements failed (HTTPError)",
-  "BSE announcements failed (JSONDecodeError)",
-  "BSE announcements failed (ReadTimeout)"
+  "BSE announcements failed (JSONDecodeError)"
  ]
 }
