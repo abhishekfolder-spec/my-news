@@ -1,51 +1,99 @@
 {
- "generated": "2026-12-19T12:09+05:30",
- "since": "2026-12-18T06:09+05:30",
+ "generated": "2026-12-20T12:17+05:30",
+ "since": "2026-12-19T06:17+05:30",
  "stock_count": 45,
  "health": {
-  "NSE": "RSS fallback · 0",
+  "NSE": "ok · 3",
   "BSE": "unavailable",
-  "News": "ok · 15"
+  "News": "ok · 5"
  },
  "high": [],
  "medium": [],
- "other": [],
+ "other": [
+  {
+   "nse": "BANKINDIA",
+   "exchange": "NSE",
+   "when": "2026-12-19T19:23+05:30",
+   "subject": "General Updates",
+   "detail": "Bank of India has informed the Exchange about Disclosure under Regulation 30",
+   "link": "https://nsearchives.nseindia.in/corporate/BANKINDIA6_19122026192250_SKM_36726121913540.pdf",
+   "text": "General Updates Bank of India has informed the Exchange about Disclosure under Regulation 30",
+   "tier": "other",
+   "rule": null,
+   "exchange_set": [
+    "NSE"
+   ],
+   "links": [
+    [
+     "NSE",
+     "https://nsearchives.nseindia.in/corporate/BANKINDIA6_19122026192250_SKM_36726121913540.pdf"
+    ]
+   ],
+   "stock": {
+    "nse": "BANKINDIA",
+    "name": "Bank of India",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "BANKINDIA",
+   "exchange": "NSE",
+   "when": "2026-12-19T18:42+05:30",
+   "subject": "Appointment",
+   "detail": "Bank Of India has informed the Exchange regarding Appointment of SCA Firms of the company w.e.f. December 19, 2026.",
+   "link": "https://nsearchives.nseindia.in/corporate/BANKINDIA2_19122026184235_SCA.pdf",
+   "text": "Appointment Bank Of India has informed the Exchange regarding Appointment of SCA Firms of the company w.e.f. December 19, 2026.",
+   "tier": "other",
+   "rule": null,
+   "exchange_set": [
+    "NSE"
+   ],
+   "links": [
+    [
+     "NSE",
+     "https://nsearchives.nseindia.in/corporate/BANKINDIA2_19122026184235_SCA.pdf"
+    ]
+   ],
+   "stock": {
+    "nse": "BANKINDIA",
+    "name": "Bank of India",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "BANKINDIA",
+   "exchange": "NSE",
+   "when": "2026-12-19T18:25+05:30",
+   "subject": "Appointment",
+   "detail": "Bank Of India has informed the Exchange regarding Appointment of Ms SCA firms as Other of the company w.e.f. December 19, 2026.",
+   "link": "https://nsearchives.nseindia.in/corporate/BANKINDIA2_19122026182502_SCA.pdf",
+   "text": "Appointment Bank Of India has informed the Exchange regarding Appointment of Ms SCA firms as Other of the company w.e.f. December 19, 2026.",
+   "tier": "other",
+   "rule": null,
+   "exchange_set": [
+    "NSE"
+   ],
+   "links": [
+    [
+     "NSE",
+     "https://nsearchives.nseindia.in/corporate/BANKINDIA2_19122026182502_SCA.pdf"
+    ]
+   ],
+   "stock": {
+    "nse": "BANKINDIA",
+    "name": "Bank of India",
+    "group": "holding"
+   }
+  }
+ ],
  "dropped": 0,
  "news": [
   {
-   "nse": "COHANCE",
-   "title": "Cohance Lifesciences Jaggaiahpet API Plant Gets USFDA OAI",
-   "source": "eHealth Magazine",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZk9sYUpzTEE2b3pySHBuYlQyakhsNkQ5dkJjLXhlU01GamVxel84MXRFZFRJUmFWZW81X292WWNaMlNNbk1SUE5reUdCRVppaWw4MmhSQmtqcXJadmtKS1pxeHJFRmY2Z1VzOFNHZTRKbTllcEVDWjRiMktXRzVfY1VnWXZGcGJPQVEw?oc=5",
-   "when": "2026-12-19T08:22+05:30",
-   "rule": "usfda|warning letter|form 483|import alert",
-   "trusted": false,
-   "stock": {
-    "nse": "COHANCE",
-    "name": "Cohance Lifesciences",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "UGROCAP",
-   "title": "UGRO Capital Bank-Facility Rating Reaffirmed at CRISIL A/Stable; Rated Amount Reduced to Rs 34.41 Crore From Rs 593.38 Crore",
-   "source": "TipRanks",
-   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOcldpNXBOVm83US1mb3BVU3pqZFpidlhzQ2hwQkVHRVhVampBSjZDaHNRdVNmbTdLN0RlQVJodmZkOFNvOUp3RzNUUkIyLWEzVTBKUFYteXFKc3U2d3VOaE42dFo3VmpRNEFPNHV3emVKQ0FuSGVnS1VJWnBUaWZ1TWpMbFRONWlzRFk2MHdXU2ZuSmU4WEVrWW5XdTlyeFNBVWZfZENaZFFMTTRrd3BPQjcwZkU5TzFiMkFfVnprTmhCTVdCcTNEbDQ5N012NzBmaENuMlNFb1BGTnZCZGd2bGZOcmdTVDdvMnlKbkdJNVZOMXMtXzV2dV9rNTlfTkZSa05kUXhR?oc=5",
-   "when": "2026-12-18T23:56+05:30",
-   "rule": "downgrad|upgrad|rating|crisil|icra|care ratings|india ratings|moody|fitch",
-   "trusted": false,
-   "stock": {
-    "nse": "UGROCAP",
-    "name": "Ugro Capital",
-    "group": "holding"
-   }
-  },
-  {
    "nse": "UJJIVANSFB",
-   "title": "Ujjivan Small Finance Bank Says RBI Approves Kotak Mahindra Bank To Buy Up To 9.99% Stake In Co",
-   "source": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNVWdfeGxhMTkxTkVFMjQzeHd5cDByUjQ0M20tUHk5S0UzZHBoWnlJbDRnZXVOdEc1R3lDb0c4ZldXUFJVWUdubWhCb25vMWxXR0VfeDFEektLS05HM2cyelVIcW9VcExIek9kYXgtX0RaOGhoWEY3LWVRVmtZVkVZc2J2R1B1RzFsMmRnRTRSZHpzWXZseUhvbGJVaDZQYVRTQmlpbmtTaWwzbkhoazRXeTBTYjZ5UjlmR09iN2NVaU5JYWQwaEs5Y3Vrb3J1cU96NV9wUThERDM0S0ZkbWV2VFg0WGhBdzBmQlZ3T1labHlWYzNzUTc4?oc=5",
-   "when": "2026-12-18T21:00+05:30",
+   "title": "Ujjivan SFB Secures RBI Approval For Kotak Mahindra Bank 9.99% Stake Purchase",
+   "source": "Sahi",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMEFWMHFLRzBlX2RsazR2RTRJZjBZNlpuNFQyVGRvNXVFWk9veWRUdVdyVENxRDZldTkxMHFBWkJoOHNleDlxZDV4RDgtSW5GeE13MXcxakJ1Q1ExZ09lZzhFY1ZZbllYdG9NenRjNDRzOWdIZ0RtLUlFOFBJNms4d1AwTXJvdmVRRWtELUFDT0RJSlg2VngxNWFGWm9od2hDM0d1NQ?oc=5",
+   "when": "2026-12-19T10:14+05:30",
    "rule": "probe|\\braid|\\bsearch(es)?\\b|\\bED\\b|enforcement directorate|sebi|\\brbi\\b|penalt|\\bfined?\\b|\\bban(s|ned)?\\b|show.?cause|nclt|insolvency",
    "trusted": false,
    "stock": {
@@ -55,68 +103,26 @@
    }
   },
   {
-   "nse": "PARAGMILK",
-   "title": "IFC exits Parag Milk Foods with $20.3M stake sale to Kotak",
-   "source": "Dealroom",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdHFPT3dBdGZHd0VIMHVXMXJUaXhtbWZCME5NeXVyNV9fUVJLaUhHU2ZXY1ZWVFlURkwzdVl5UmZpRzczSkpvWExIdDhwYTI1cDhtbmVIMGhveDVHRUNfSzNlYW9HR2pGOHE1eTlnSmhvdWNUNjIydzhCYW0tQlNQajdUTUFnVFdVLTItU2dyb1ZINEZieWc?oc=5",
-   "when": "2026-12-18T20:10+05:30",
-   "rule": "acqui|merger|demerger|stake sale|stake buy|block deal|bulk deal|open offer|ofs|qip|fund ?rais|preferential",
+   "nse": "UJJIVANSFB",
+   "title": "Ujjivan SFB appoints Carol Furtado as interim CEO; reaffirms FY27 guidance",
+   "source": "scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUGNzRUZYUUJ5aXJrZ1FsQW1mWi1mSGtGQzF4azhKVnFnbW9PRnRyMm9wWUhLRVJkbXpmd3BfSW1fVjM1LWhHUWZXenZlQjU4OVdFLWM5dFNnaUFDRER6QjJ4YTBxVVFVVXlVY2ZTNUFTbkpXdk1HZFVRaG5mOTJpVzlia1hiZzFGbERuMUxhd1ZkOVlXRm9UWWxaQ0JwcklyYU16TVlDWF9DZUlRMUNXdV9venM?oc=5",
+   "when": "2026-12-19T09:01+05:30",
+   "rule": "fraud|forensic|whistleblower|default|resign|steps down|quits|exit of|appoint",
    "trusted": false,
    "stock": {
-    "nse": "PARAGMILK",
-    "name": "Parag Milk Foods",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "UGROCAP",
-   "title": "UGRO Capital Limited Gets NCLT Sanction for Profectus Merger",
-   "source": "Multibagg AI",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPLUYxWnowR1dXZElJc0dDUk55WHY3bUFGWDhkRmZEWHc3MWhWaFo5TnkwOVBKYUhEd2tHZXYzVHNTa2pVZzlORUNzUXBfMS1mbndNc0gweFNySGVWNjJmbXo2eVdGOFpTelVBaUZPQkRfenhYVlRTTzh2dGNkUkpaLVVDUEJGRkxVM1o2Wmh3?oc=5",
-   "when": "2026-12-18T18:58+05:30",
-   "rule": "probe|\\braid|\\bsearch(es)?\\b|\\bED\\b|enforcement directorate|sebi|\\brbi\\b|penalt|\\bfined?\\b|\\bban(s|ned)?\\b|show.?cause|nclt|insolvency",
-   "trusted": false,
-   "stock": {
-    "nse": "UGROCAP",
-    "name": "Ugro Capital",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "COHANCE",
-   "title": "Cohance Lifesciences Receives USFDA OAI Rating For Jaggaiahpet Facility Contributing Under 2% Revenue",
-   "source": "Sahi",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWF83QWNleGZxVXk0RnctMTlnb1hvdUtNMDMwWlBBX0tHQVdVY1RlZFJHb3NHLWhCdmJwekNoa2h1OWtmd3ZOMncyWkZzQXgzbHpVa3NxUVJYWDJ5X2tDVnlXMWM3dmVudmp5N2YteHhkOHdxZDVhWmVGM3RMTVRPaUNNSnR6cDh5dEhlSUxKeXROZXY3VDZZTFJqTjNxY3QyQk9zVGJERFBUaWhBSDdUUXhJZnd3bHdFM2FCOUZnaEE0RXBz?oc=5",
-   "when": "2026-12-18T17:09+05:30",
-   "rule": "downgrad|upgrad|rating|crisil|icra|care ratings|india ratings|moody|fitch",
-   "trusted": false,
-   "stock": {
-    "nse": "COHANCE",
-    "name": "Cohance Lifesciences",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "COHANCE",
-   "title": "Cohance Lifesciences receives 'Official Action Indicated' classification from USFDA for Andhra Pradesh facility",
-   "source": "Business Upturn",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNb1hpTzd3ZXJtbWNYQkp0VEo1bXBGdDc4WnBrUGVrdU5kV3RONEp1N3E4RnZqSkVUNnJQcjNXdThtVEFabFFOdmtNaUxDOUNweUhTdVlHS3hwMnd2cWlkMnhTR2ZMdHJJbVFlNEEwVDI1OGFmVlE1SU02RWNleVMxNzdVSUlqLWg1akVHd1BGQ2xKUW12ZnRrWnlvVDFvVDBZaHpIQjZjc1dyTHN1U3Rzdk5XMGVqX01VTzJuOG5iSGNxRFJia09KRDFHTEFkUWZNc0lqekZXQ0lyOXoyVTE4?oc=5",
-   "when": "2026-12-18T16:49+05:30",
-   "rule": "usfda|warning letter|form 483|import alert",
-   "trusted": false,
-   "stock": {
-    "nse": "COHANCE",
-    "name": "Cohance Lifesciences",
+    "nse": "UJJIVANSFB",
+    "name": "Ujjivan Small Finance Bank",
     "group": "holding"
    }
   },
   {
    "nse": "MEDIASSIST",
-   "title": "Medi Assist appoints Narasimha Prasad Bulusu as Chief People Officer",
-   "source": "Indian Pharma Post",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOa2tXNHdKRFJqbElKb09NVXpOWkxYdXpvNGdyRjVDM090WG42cERXS0RKVHNUWDRLYXRpWmRTekVpVzVndTJ2azg4ZEw1UUtRUGVHWDNuV0Q3QnhaY3diNDZobHA3N0hPR0RfS1VNRHV2OGM4SVFnOHgwSmZzM29TcUtLR3htdzdLMzdkTWl1MWJSSGVZOERqT3RRNWNjbVJfaDFJSmd5cmI0Q1I1ejFDY3paYmzSAbsBQVVfeXFMTmcyYUdwZzBvR2tLS25zRUVBcU1jWDhwSUtQZHhTSlpaVFJGd0VEODVVcFFfRW5KazRSSXV4Y3g4bmNKSV9kZ1pVQ1lsa3dIZVJsYzFmVnpNSFpvbDNrZkhLMG1yOWZBRGxCNl9pbnZwQ1hQZXduMkRmc1JBQzFQRDFFVGpYOHZaSlQ1S0RlZ2dzMk1XU0xMS25nU0hYMUN5aEg2S2Y4dFdaVWhMTHhNQ083VXpVb0dzRkIyWQ?oc=5",
-   "when": "2026-12-18T14:30+05:30",
-   "rule": "fraud|forensic|whistleblower|default|resign|steps down|quits|exit of|appoint",
+   "title": "Medi Assist AI upgrades cut hospital pre-authorisations to under five minutes",
+   "source": "scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOT1B2R2ZMdk5XZU44SjZMNm1MdS1MemlZaUlJU3ItMzVwSmVWb2IzTTVwOXZBYWx4TGc1Y2g0Q2pQN1owS3piZDl3UDJqbW5WRm9MYUVNeTUtcW15Vi05VWx3Zi1yZl96SHFfV1lrQWZwYUplTm1JQWFIMlBvSFlhZ1oyWUpSSXJxQ3RCZE9UVVpROWY4Rnloc285cWhZVXNvWVlHakJ3X1ZLc0trTXFna29fTVg4X3Z3Wm1qZDdLTllBb2RNSUotTHRjdjZZVUk?oc=5",
+   "when": "2026-12-19T07:38+05:30",
+   "rule": "downgrad|upgrad|rating|crisil|icra|care ratings|india ratings|moody|fitch",
    "trusted": false,
    "stock": {
     "nse": "MEDIASSIST",
@@ -125,54 +131,12 @@
    }
   },
   {
-   "nse": "UGROCAP",
-   "title": "UGRO Capital (NSE:UGROCAP) Debt Investors: Understanding CRISIL's Latest Rating Update",
-   "source": "Kalkine Media",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWll0MlBNRW1FSE0yNHJwemFDUVlmNVhJSDg4azNKdGNCa3JNckZVTDFXZ0g4MFNXMEljOWlrVThxRG5RRnBEMTh1X3RxZ1JpekUzVTh4VlBfQ1MzOE54SE5yQW5mUWM3bElMajhzMmFEc1NVaTNFTXBDbGd2dzFNQmJIemhMa0pIM0JvN21XWVJfRHp3d3hWMnNYU0h4UVhxU0k2T3V1RGpSeXkwVnE4ZzJTbm1rUTJ2cUxmTXVVWFljZFF4WjRZ?oc=5",
-   "when": "2026-12-18T13:20+05:30",
-   "rule": "downgrad|upgrad|rating|crisil|icra|care ratings|india ratings|moody|fitch",
-   "trusted": false,
-   "stock": {
-    "nse": "UGROCAP",
-    "name": "Ugro Capital",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "PARAGMILK",
-   "title": "Parag Milk Foods Share Price Jumps on ₹200 Crore Block Deal",
-   "source": "Business Upturn",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQm9ZR3pzbHBObkE2YWJ1cm5sRHBMX2lrOWNmNmM4UXBiWUhwaWl5dVZPVlZfUDFGU1BQWUxqdUtEMlpsY0RJWDVHZnpoWHdDVFk2ckJqcl9JLTZxckVCLTFlbkJjLTI3bUVVWjNlSmdFSHdWY2s3aTFHMnVBM0t4RHdrZ1diSERaclNVRWVIT0N3NnFDRmhDX05IWVdXdzkyVmhXTFIxd29HU3lmNUx6TGN2bkMzYjgybnk4ZUpvRWxscWxoX2tKUXF6b3FpSG5XRk9N?oc=5",
-   "when": "2026-12-18T11:33+05:30",
-   "rule": "acqui|merger|demerger|stake sale|stake buy|block deal|bulk deal|open offer|ofs|qip|fund ?rais|preferential",
-   "trusted": false,
-   "stock": {
-    "nse": "PARAGMILK",
-    "name": "Parag Milk Foods",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "BSE",
-   "title": "Options repricing boost: BSE shares zoom 6%, MOFSL ups TP; NSE at new high",
-   "source": "Business Standard",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPNFY2c0VRN2xJMWR1ZUtKTVViUVhIR2pSM2VQUEdHdU82YjZvclJsOG1FSS1EeFJtQndwQ0ZHcWotWXFjeVpLdFRKRzJSZkFfMmFWQURMbk1rSjdxblVzUzJEb0JHaEpHRjhyV1ctRDl1SThQc3dHMW9femk2aGVJT3BiVkNxbWtpa3NPWjJqYTQ4cXRON0lhVG1EcnNmRmdFSkxGeWF3RF8xVHVYdE9TWkhPLTVLYUY0ZGVGOFQxdFlPcnJRdFp2WWdISEkwdTBKUFZZYTg2ekRZV1dQUmNKOHBPRdIB6AFBVV95cUxPMVBYSkNHdUQzQmVYdng4aWtid0tPLUNHc1Y0M2JiN3BJZFE3dlBUakxLT3BlUTg3TXEyVVVELTh1Mmh5R3M5X2d4bFpNUzREQ2NHeEcxSkVvMXFVWHJBWHZVMGJ6eWFwTkdHcWN5ZkhtNGpiVmpUZ1NvWGJ1U2ZBQmJqZVZPNUllREp4c0J6RXlIeENwR0dxZzhaSXh3c0pCaUVtV3BOWlk0ZmxmdU9LcHJZbjdYNzAtZE5rTHhBOHkzOFA3THZxX0h4WHZjM3lzT0h6V21WaTlURnAxcnE3RkZXTnR2elNi?oc=5",
-   "when": "2026-12-18T10:05+05:30",
-   "rule": "acqui|merger|demerger|stake sale|stake buy|block deal|bulk deal|open offer|ofs|qip|fund ?rais|preferential",
-   "trusted": true,
-   "stock": {
-    "nse": "BSE",
-    "name": "BSE Limited",
-    "group": "holding"
-   }
-  },
-  {
    "nse": "JMFINANCIL",
-   "title": "JM Financial Asset Management Ltd. Appoints Vishal Solanki As CFO and COO",
-   "source": "Realty Plus Magazine",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNY2txRFhZc19EeTgtc1YzOFRDb0ItUDVtaDVWY19hV19TdmMweURRbDlfR0prQlVCcWJiMVczaFUxeFNHaHM3MWpaa0FOX1Y4eGI3MGNHLThYc2d4QVl5UURXNjhBeEpUYVZvNVJVR1FEZVdxenlMNDl3VklJNVZLZkZHc2FzMkhRTkZjN25rUEdJZFlBdFJpV0hzOFRDR181aHljUi1YWTRNcDhKbFBuNElQWHlZUnEzRThHTWREWGF2Zw?oc=5",
-   "when": "2026-12-18T09:56+05:30",
-   "rule": "fraud|forensic|whistleblower|default|resign|steps down|quits|exit of|appoint",
+   "title": "JM Financial promoter completes acquisition of 5 lakh shares from Kampani",
+   "source": "scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT1NZU3FJR0VqSndjbE9DaF9MMVhyeUhYY0xVc3VHbkEyN0pkSVJXc3Q0Qy0wNEV6QVJmdzBmSHpxbUR4TTR5M083RU9mUm5ReFNsZ2dET3Juc05HTlVhU2ZQdlVpRHhEeS1ESFJxTlQ0V1lxVzVXd3gtTkNXNWdxSWRVeVhBLS1CVGZrZmR1ZzU0djh4N0pkZHQxNUNRX1huVXFzbkhHV040djJnc2RvUg?oc=5",
+   "when": "2026-12-19T06:20+05:30",
+   "rule": "acqui|merger|demerger|stake sale|stake buy|block deal|bulk deal|open offer|ofs|qip|fund ?rais|preferential",
    "trusted": false,
    "stock": {
     "nse": "JMFINANCIL",
@@ -181,44 +145,16 @@
    }
   },
   {
-   "nse": "TIMETECHNO",
-   "title": "Time Technoplast approves TPL Plastech merger, ₹50 crore venture",
+   "nse": "TEJASNET",
+   "title": "Tejas Networks wins Rs 1537 crore order from Tata Consultancy Services for BSNL 4G",
    "source": "scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeW1mV3d5N1RXYVVDblZvQk9SVFJEeVBJNEZpZDZCLVBoQWdLMnNIak1GM0FXM0dTMklUOG5CZ0d1dWNDOVNkZ2pqM25La1VoNWtGYTA3TGJfTzA1a0FaQjdqV3QwZTBkd1FxRS10NUxlRVdSM214MTRZUmlUdmJmVjlTZHlZZzlwaUl1RllLdTVoOFNnQWMtM1pibjNfTFA2Mk9EM253by1sSlhqanJCaDhlNA?oc=5",
-   "when": "2026-12-18T08:22+05:30",
-   "rule": "acqui|merger|demerger|stake sale|stake buy|block deal|bulk deal|open offer|ofs|qip|fund ?rais|preferential",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPa1FHeG9jVmRMOE5JOHFNeFhmWUhkenFCUlQxbGVWNDVsNmJDZ0ZIUlo1WXVybjhpSEwxQWNiZDk3cm15S2g4dFBBcUJ6c3NBWDdPbXh5bENWekhOZXktOXp3Q0xvd1pKT0c0WEc0MjlYRDFfZmZ5UXFOUTFjZWdudV9Iay1Gd3lQeWJnc1ZVUkZjaDdhQnFXeDZ0aTc3YjdwUmJRSXpHU0M0dnRiVWJHTms4NndWU3poa09EZjZBcw?oc=5",
+   "when": "2026-12-19T05:53+05:30",
+   "rule": "order (win|worth|from)|bags|wins .*order|contract worth|letter of award",
    "trusted": false,
    "stock": {
-    "nse": "TIMETECHNO",
-    "name": "Time Technoplast",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "UJJIVANSFB",
-   "title": "RBI approves Carol Furtado extension as Ujjivan SFB interim CEO",
-   "source": "scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ0tqdjI3RlpQOGRGN1paWVpORTV4Mnk1V2FxSndadkx1eWVTc1hEeDFoQWZvRkJZWkd4R3RCQTRFVV9MOUlBOWJGUlVvTkFsc2lqUWxKSGlHZmh3bEFxRGJ6TUxmYkVleHVkMnNXeVR4OERtSkJiQWJYY3YtQ3JaUHNZTXZLcnEyVzEtSXZEZjI3V29OTGVzeU1KQVo0SFY3TDExQ2dWVTNDREZjVnNyZ2J0UnRQNTAyNkNnNm11UQ?oc=5",
-   "when": "2026-12-18T07:26+05:30",
-   "rule": "probe|\\braid|\\bsearch(es)?\\b|\\bED\\b|enforcement directorate|sebi|\\brbi\\b|penalt|\\bfined?\\b|\\bban(s|ned)?\\b|show.?cause|nclt|insolvency",
-   "trusted": false,
-   "stock": {
-    "nse": "UJJIVANSFB",
-    "name": "Ujjivan Small Finance Bank",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "VIYASH",
-   "title": "Viyash Scientific acquires BioForLife for EUR 16.975 million to expand in Europe",
-   "source": "scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPcllZS2dLNVU1SHh6bU9LTzJteE1TY0pDSC1GN2JCTm4yeWFnR1JRRFl6bS1sdVVrQlVlMXFzR3VOOGdkTTI1dzRESm5CeHc3dllKNWZvaTNjS2pCbWMwU2d3Vkh5STVGNWJUN1QzbTVUQi1jSWxaeXh6NlM4SUxPUmJJdUhmbVhLOGY0RnY5Q3JHWmlHOExzSTcyYnhrWWRhcnZwaVdYV1NSdVl1Y04xbXFRNkpCcVFGMkwtVDZUdlktZEZqRFlRc3QzM3RWMnktUnc3aENYYWJwc3VPT3pFT01hVkpLREwtblY0ZnpJM2pFN0lvV0dpM0MxMVlPTFoxNHBWa0VoYWctREJ3QkRYZ1QwQjhkenB3?oc=5",
-   "when": "2026-12-18T03:30+05:30",
-   "rule": "acqui|merger|demerger|stake sale|stake buy|block deal|bulk deal|open offer|ofs|qip|fund ?rais|preferential",
-   "trusted": false,
-   "stock": {
-    "nse": "VIYASH",
-    "name": "Viyash Scientific",
+    "nse": "TEJASNET",
+    "name": "Tejas Networks",
     "group": "holding"
    }
   }
@@ -679,8 +615,9 @@
  "diagnostics": [
   "BSE scrip list unavailable (HTTPError)",
   "BSE codes taken from bhavcopy 18 Dec",
-  "NSE API refused (NSE API refused); used RSS",
   "BSE announcements failed (HTTPError)",
-  "BSE announcements failed (JSONDecodeError)"
+  "BSE announcements failed (JSONDecodeError)",
+  "BSE announcements failed (ReadTimeout)",
+  "Google News: 3 of 54 searches failed, 6 empty (HTTPError 522)"
  ]
 }
