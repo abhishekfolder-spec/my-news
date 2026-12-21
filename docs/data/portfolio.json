@@ -1,160 +1,93 @@
 {
- "generated": "2026-12-20T12:17+05:30",
- "since": "2026-12-19T06:17+05:30",
+ "generated": "2026-12-21T13:04+05:30",
+ "since": "2026-12-20T07:04+05:30",
  "stock_count": 45,
  "health": {
-  "NSE": "ok · 3",
+  "NSE": "ok · 2",
   "BSE": "unavailable",
-  "News": "ok · 5"
+  "News": "ok · 2"
  },
  "high": [],
- "medium": [],
- "other": [
+ "medium": [
   {
-   "nse": "BANKINDIA",
+   "nse": "TEJASNET",
    "exchange": "NSE",
-   "when": "2026-12-19T19:23+05:30",
-   "subject": "General Updates",
-   "detail": "Bank of India has informed the Exchange about Disclosure under Regulation 30",
-   "link": "https://nsearchives.nseindia.in/corporate/BANKINDIA6_19122026192250_SKM_36726121913540.pdf",
-   "text": "General Updates Bank of India has informed the Exchange about Disclosure under Regulation 30",
-   "tier": "other",
-   "rule": null,
+   "when": "2026-12-21T12:35+05:30",
+   "subject": "Press Release",
+   "detail": "Tejas Networks Limited has informed the Exchange regarding a press release dated December 21, 2026, titled \"Tejas Networks successfully delivers a multi-terabit, long-haul DWDM link to PowerTel for Data Center Interconnectivity (DCI)\".",
+   "link": "https://nsearchives.nseindia.in/corporate/TEJAS2000_21122026123414_Tejas_Networks_PowerTel_PR_-_Dec26_SD.pdf",
+   "text": "Press Release Tejas Networks Limited has informed the Exchange regarding a press release dated December 21, 2026, titled \"Tejas Networks successfully delivers a multi-terabit, long-haul DWDM link to PowerTel for Data Center Interconnectivity (DCI)\".",
+   "tier": "medium",
+   "rule": "press release|media release",
    "exchange_set": [
     "NSE"
    ],
    "links": [
     [
      "NSE",
-     "https://nsearchives.nseindia.in/corporate/BANKINDIA6_19122026192250_SKM_36726121913540.pdf"
+     "https://nsearchives.nseindia.in/corporate/TEJAS2000_21122026123414_Tejas_Networks_PowerTel_PR_-_Dec26_SD.pdf"
     ]
    ],
    "stock": {
-    "nse": "BANKINDIA",
-    "name": "Bank of India",
+    "nse": "TEJASNET",
+    "name": "Tejas Networks",
     "group": "holding"
    }
   },
   {
-   "nse": "BANKINDIA",
+   "nse": "RBA",
    "exchange": "NSE",
-   "when": "2026-12-19T18:42+05:30",
-   "subject": "Appointment",
-   "detail": "Bank Of India has informed the Exchange regarding Appointment of SCA Firms of the company w.e.f. December 19, 2026.",
-   "link": "https://nsearchives.nseindia.in/corporate/BANKINDIA2_19122026184235_SCA.pdf",
-   "text": "Appointment Bank Of India has informed the Exchange regarding Appointment of SCA Firms of the company w.e.f. December 19, 2026.",
-   "tier": "other",
-   "rule": null,
+   "when": "2026-12-21T12:16+05:30",
+   "subject": "Press Release",
+   "detail": "Restaurant Brands Asia Limited has informed the Exchange regarding a press release dated December 21, 2026, titled \"Burger King® India Brings the Epic Marvel Universe to Kids and Families with the Avengers: Doomsday-Themed King Jr. Fun Box\".",
+   "link": "https://nsearchives.nseindia.in/corporate/RBA_21122026121453_Finalupload.pdf",
+   "text": "Press Release Restaurant Brands Asia Limited has informed the Exchange regarding a press release dated December 21, 2026, titled \"Burger King® India Brings the Epic Marvel Universe to Kids and Families with the Avengers: Doomsday-Themed King Jr. Fun Box\".",
+   "tier": "medium",
+   "rule": "press release|media release",
    "exchange_set": [
     "NSE"
    ],
    "links": [
     [
      "NSE",
-     "https://nsearchives.nseindia.in/corporate/BANKINDIA2_19122026184235_SCA.pdf"
+     "https://nsearchives.nseindia.in/corporate/RBA_21122026121453_Finalupload.pdf"
     ]
    ],
    "stock": {
-    "nse": "BANKINDIA",
-    "name": "Bank of India",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "BANKINDIA",
-   "exchange": "NSE",
-   "when": "2026-12-19T18:25+05:30",
-   "subject": "Appointment",
-   "detail": "Bank Of India has informed the Exchange regarding Appointment of Ms SCA firms as Other of the company w.e.f. December 19, 2026.",
-   "link": "https://nsearchives.nseindia.in/corporate/BANKINDIA2_19122026182502_SCA.pdf",
-   "text": "Appointment Bank Of India has informed the Exchange regarding Appointment of Ms SCA firms as Other of the company w.e.f. December 19, 2026.",
-   "tier": "other",
-   "rule": null,
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/BANKINDIA2_19122026182502_SCA.pdf"
-    ]
-   ],
-   "stock": {
-    "nse": "BANKINDIA",
-    "name": "Bank of India",
+    "nse": "RBA",
+    "name": "Restaurant Brands Asia",
     "group": "holding"
    }
   }
  ],
+ "other": [],
  "dropped": 0,
  "news": [
   {
-   "nse": "UJJIVANSFB",
-   "title": "Ujjivan SFB Secures RBI Approval For Kotak Mahindra Bank 9.99% Stake Purchase",
+   "nse": "COHANCE",
+   "title": "Cohance Lifesciences Receives USFDA OAI Classification For Jaggaiahpet Unit; Impact Under 2% FY26 Sales",
    "source": "Sahi",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMEFWMHFLRzBlX2RsazR2RTRJZjBZNlpuNFQyVGRvNXVFWk9veWRUdVdyVENxRDZldTkxMHFBWkJoOHNleDlxZDV4RDgtSW5GeE13MXcxakJ1Q1ExZ09lZzhFY1ZZbllYdG9NenRjNDRzOWdIZ0RtLUlFOFBJNms4d1AwTXJvdmVRRWtELUFDT0RJSlg2VngxNWFGWm9od2hDM0d1NQ?oc=5",
-   "when": "2026-12-19T10:14+05:30",
-   "rule": "probe|\\braid|\\bsearch(es)?\\b|\\bED\\b|enforcement directorate|sebi|\\brbi\\b|penalt|\\bfined?\\b|\\bban(s|ned)?\\b|show.?cause|nclt|insolvency",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQLWtyUnpqTmpiQzdPdTgyY1R5VUQ4d1BNY2x6ZWdHbnBmNkd3UmlZdXVsOVhNdHY2QVU1Z3JZV1RWT2VMYXZycjdkUTNOVzlJQThBN0t3bzVSWDMtWi1adWhhZWRqajNWZUZIdnREcVNsVzZnLXZybmh2TEQyTkpkdE92V2d0VHN4amlsTllhblVIRnpnUkxwOXdnQ0JZdk5ZakNJNWlSdi0zTDY5YmFTekcwa0tjelVXZGFhWUNBaXpjbVp5bGc?oc=5",
+   "when": "2026-12-21T06:29+05:30",
+   "rule": "usfda|warning letter|form 483|import alert",
    "trusted": false,
    "stock": {
-    "nse": "UJJIVANSFB",
-    "name": "Ujjivan Small Finance Bank",
+    "nse": "COHANCE",
+    "name": "Cohance Lifesciences",
     "group": "holding"
    }
   },
   {
-   "nse": "UJJIVANSFB",
-   "title": "Ujjivan SFB appoints Carol Furtado as interim CEO; reaffirms FY27 guidance",
+   "nse": "COHANCE",
+   "title": "JASUB Property Holdings LLP Acquires 1.83% Stake in Cohance Lifesciences Limited",
    "source": "scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUGNzRUZYUUJ5aXJrZ1FsQW1mWi1mSGtGQzF4azhKVnFnbW9PRnRyMm9wWUhLRVJkbXpmd3BfSW1fVjM1LWhHUWZXenZlQjU4OVdFLWM5dFNnaUFDRER6QjJ4YTBxVVFVVXlVY2ZTNUFTbkpXdk1HZFVRaG5mOTJpVzlia1hiZzFGbERuMUxhd1ZkOVlXRm9UWWxaQ0JwcklyYU16TVlDWF9DZUlRMUNXdV9venM?oc=5",
-   "when": "2026-12-19T09:01+05:30",
-   "rule": "fraud|forensic|whistleblower|default|resign|steps down|quits|exit of|appoint",
-   "trusted": false,
-   "stock": {
-    "nse": "UJJIVANSFB",
-    "name": "Ujjivan Small Finance Bank",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "MEDIASSIST",
-   "title": "Medi Assist AI upgrades cut hospital pre-authorisations to under five minutes",
-   "source": "scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOT1B2R2ZMdk5XZU44SjZMNm1MdS1MemlZaUlJU3ItMzVwSmVWb2IzTTVwOXZBYWx4TGc1Y2g0Q2pQN1owS3piZDl3UDJqbW5WRm9MYUVNeTUtcW15Vi05VWx3Zi1yZl96SHFfV1lrQWZwYUplTm1JQWFIMlBvSFlhZ1oyWUpSSXJxQ3RCZE9UVVpROWY4Rnloc285cWhZVXNvWVlHakJ3X1ZLc0trTXFna29fTVg4X3Z3Wm1qZDdLTllBb2RNSUotTHRjdjZZVUk?oc=5",
-   "when": "2026-12-19T07:38+05:30",
-   "rule": "downgrad|upgrad|rating|crisil|icra|care ratings|india ratings|moody|fitch",
-   "trusted": false,
-   "stock": {
-    "nse": "MEDIASSIST",
-    "name": "Medi Assist Healthcare Services",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "JMFINANCIL",
-   "title": "JM Financial promoter completes acquisition of 5 lakh shares from Kampani",
-   "source": "scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT1NZU3FJR0VqSndjbE9DaF9MMVhyeUhYY0xVc3VHbkEyN0pkSVJXc3Q0Qy0wNEV6QVJmdzBmSHpxbUR4TTR5M083RU9mUm5ReFNsZ2dET3Juc05HTlVhU2ZQdlVpRHhEeS1ESFJxTlQ0V1lxVzVXd3gtTkNXNWdxSWRVeVhBLS1CVGZrZmR1ZzU0djh4N0pkZHQxNUNRX1huVXFzbkhHV040djJnc2RvUg?oc=5",
-   "when": "2026-12-19T06:20+05:30",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOOGRNU0c5R3FRZXVLWHR1NUo2RWI5NlRMX0hYeV9zZFJUdWZCSGJRZm9OR2FMem1fM2JnZXJfYUNHSGlkTlRjY1UwUUlsa25SdWNaY0hjc3dwQ0oyOEE1NEVJa1g5VHVCY0FSMllCak9VWkI3bWxlSGdEVS1ZYXVsaTZ5MXpVd0llbW84cGF6bzhvZ0JLLTB1Z0MyMDdqSXRPTU1Sa3VlZUxBVnZCV1BiVGdvZWl5NTNPRnprUmpQWlRTRmRTa1hWelNOYmE0aTFnWFVBbTN3?oc=5",
+   "when": "2026-12-20T14:18+05:30",
    "rule": "acqui|merger|demerger|stake sale|stake buy|block deal|bulk deal|open offer|ofs|qip|fund ?rais|preferential",
    "trusted": false,
    "stock": {
-    "nse": "JMFINANCIL",
-    "name": "JM Financial",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "TEJASNET",
-   "title": "Tejas Networks wins Rs 1537 crore order from Tata Consultancy Services for BSNL 4G",
-   "source": "scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPa1FHeG9jVmRMOE5JOHFNeFhmWUhkenFCUlQxbGVWNDVsNmJDZ0ZIUlo1WXVybjhpSEwxQWNiZDk3cm15S2g4dFBBcUJ6c3NBWDdPbXh5bENWekhOZXktOXp3Q0xvd1pKT0c0WEc0MjlYRDFfZmZ5UXFOUTFjZWdudV9Iay1Gd3lQeWJnc1ZVUkZjaDdhQnFXeDZ0aTc3YjdwUmJRSXpHU0M0dnRiVWJHTms4NndWU3poa09EZjZBcw?oc=5",
-   "when": "2026-12-19T05:53+05:30",
-   "rule": "order (win|worth|from)|bags|wins .*order|contract worth|letter of award",
-   "trusted": false,
-   "stock": {
-    "nse": "TEJASNET",
-    "name": "Tejas Networks",
+    "nse": "COHANCE",
+    "name": "Cohance Lifesciences",
     "group": "holding"
    }
   }
@@ -616,8 +549,6 @@
   "BSE scrip list unavailable (HTTPError)",
   "BSE codes taken from bhavcopy 18 Dec",
   "BSE announcements failed (HTTPError)",
-  "BSE announcements failed (JSONDecodeError)",
-  "BSE announcements failed (ReadTimeout)",
-  "Google News: 3 of 54 searches failed, 6 empty (HTTPError 522)"
+  "BSE announcements failed (JSONDecodeError)"
  ]
 }
