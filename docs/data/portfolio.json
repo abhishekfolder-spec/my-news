@@ -1,14 +1,64 @@
 {
- "generated": "2026-12-21T13:04+05:30",
- "since": "2026-12-20T07:04+05:30",
+ "generated": "2026-12-22T13:13+05:30",
+ "since": "2026-12-21T07:13+05:30",
  "stock_count": 45,
  "health": {
-  "NSE": "ok · 2",
+  "NSE": "ok · 13",
   "BSE": "unavailable",
-  "News": "ok · 2"
+  "News": "ok · 5"
  },
  "high": [],
  "medium": [
+  {
+   "nse": "RECLTD",
+   "exchange": "NSE",
+   "when": "2026-12-21T17:56+05:30",
+   "subject": "General Updates",
+   "detail": "Board comments on fine levied by the Exchanges.",
+   "link": "https://nsearchives.nseindia.in/corporate/RECLTD_21122026175119_Signed_Board_Comments_on_fine_211226.pdf",
+   "text": "General Updates Board comments on fine levied by the Exchanges.",
+   "tier": "medium",
+   "rule": "change in (senior )?management|change in director|nominee director|change in status|subsidiary|\\bfine[sd]?\\b|medium term note|bond issue",
+   "exchange_set": [
+    "NSE"
+   ],
+   "links": [
+    [
+     "NSE",
+     "https://nsearchives.nseindia.in/corporate/RECLTD_21122026175119_Signed_Board_Comments_on_fine_211226.pdf"
+    ]
+   ],
+   "stock": {
+    "nse": "RECLTD",
+    "name": "REC Limited",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "SATIN",
+   "exchange": "NSE",
+   "when": "2026-12-21T15:30+05:30",
+   "subject": "Investor Presentation",
+   "detail": "Satin Creditcare Network Limited has informed the Exchange about Investor Presentation",
+   "link": "https://nsearchives.nseindia.in/corporate/SATIN_21122026153011_SCNL_Presentation.pdf",
+   "text": "Investor Presentation Satin Creditcare Network Limited has informed the Exchange about Investor Presentation",
+   "tier": "medium",
+   "rule": "investor presentation",
+   "exchange_set": [
+    "NSE"
+   ],
+   "links": [
+    [
+     "NSE",
+     "https://nsearchives.nseindia.in/corporate/SATIN_21122026153011_SCNL_Presentation.pdf"
+    ]
+   ],
+   "stock": {
+    "nse": "SATIN",
+    "name": "Satin Creditcare Network",
+    "group": "holding"
+   }
+  },
   {
    "nse": "TEJASNET",
    "exchange": "NSE",
@@ -60,9 +110,166 @@
    }
   }
  ],
- "other": [],
- "dropped": 0,
+ "other": [
+  {
+   "nse": "ADVENZYMES",
+   "exchange": "NSE",
+   "when": "2026-12-22T10:59+05:30",
+   "subject": "Spurt in Volume",
+   "detail": "Significant increase in volume has been observed in Advanced Enzyme Technologies Limited. The Exchange, in order to ensure that investors have latest relevant information about the company and to inform the market place so that the interest of the investors is safeguarded, had written to the company. Advanced Enzyme Technologies Limited has submitted their response.",
+   "link": "https://nsearchives.nseindia.in/corporate/AETL_22122026105918_Reply.pdf",
+   "text": "Spurt in Volume Significant increase in volume has been observed in Advanced Enzyme Technologies Limited. The Exchange, in order to ensure that investors have latest relevant information about the company and to inform the market place so that the interest of the investors is safeguarded, had written to the company. Advanced Enzyme Technologies Limited has submitted their response.",
+   "tier": "other",
+   "rule": null,
+   "exchange_set": [
+    "NSE"
+   ],
+   "links": [
+    [
+     "NSE",
+     "https://nsearchives.nseindia.in/corporate/AETL_22122026105918_Reply.pdf"
+    ]
+   ],
+   "stock": {
+    "nse": "ADVENZYMES",
+    "name": "Advanced Enzyme Technologies",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "JUBLINGREA",
+   "exchange": "NSE",
+   "when": "2026-12-22T09:46+05:30",
+   "subject": "Arrangements for strategic, technical, manufacturing, or marketing tie up",
+   "detail": "Jubilant Ingrevia Limited has informed the Exchange about Arrangements for strategic, technical, manufacturing, or marketing tie up",
+   "link": "https://nsearchives.nseindia.in/corporate/JUBLINGREA_22122026094607_Stock_Exchange_intimation.pdf",
+   "text": "Arrangements for strategic, technical, manufacturing, or marketing tie up Jubilant Ingrevia Limited has informed the Exchange about Arrangements for strategic, technical, manufacturing, or marketing tie up",
+   "tier": "other",
+   "rule": null,
+   "exchange_set": [
+    "NSE"
+   ],
+   "links": [
+    [
+     "NSE",
+     "https://nsearchives.nseindia.in/corporate/JUBLINGREA_22122026094607_Stock_Exchange_intimation.pdf"
+    ]
+   ],
+   "stock": {
+    "nse": "JUBLINGREA",
+    "name": "Jubilant Ingrevia",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "BANKINDIA",
+   "exchange": "NSE",
+   "when": "2026-12-21T19:17+05:30",
+   "subject": "General Updates",
+   "detail": "Bank Of India has informed the Exchange about General Updates",
+   "link": "https://nsearchives.nseindia.in/corporate/BANKINDIA2_21122026191715_Uganda.pdf",
+   "text": "General Updates Bank Of India has informed the Exchange about General Updates",
+   "tier": "other",
+   "rule": null,
+   "exchange_set": [
+    "NSE"
+   ],
+   "links": [
+    [
+     "NSE",
+     "https://nsearchives.nseindia.in/corporate/BANKINDIA2_21122026191715_Uganda.pdf"
+    ]
+   ],
+   "stock": {
+    "nse": "BANKINDIA",
+    "name": "Bank of India",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "ADVENZYMES",
+   "exchange": "NSE",
+   "when": "2026-12-21T19:04+05:30",
+   "subject": "Spurt in Volume",
+   "detail": "Significant increase in volume has been observed in Advanced Enzyme Technologies Limited. The Exchange, in order to ensure that investors have latest relevant information about the company and to inform the market place so that the interest of the investors is safeguarded, has written to the company. The response from the company is awaited.",
+   "link": "-",
+   "text": "Spurt in Volume Significant increase in volume has been observed in Advanced Enzyme Technologies Limited. The Exchange, in order to ensure that investors have latest relevant information about the company and to inform the market place so that the interest of the investors is safeguarded, has written to the company. The response from the company is awaited.",
+   "tier": "other",
+   "rule": null,
+   "exchange_set": [
+    "NSE"
+   ],
+   "links": [
+    [
+     "NSE",
+     "-"
+    ]
+   ],
+   "stock": {
+    "nse": "ADVENZYMES",
+    "name": "Advanced Enzyme Technologies",
+    "group": "holding"
+   }
+  }
+ ],
+ "dropped": 5,
  "news": [
+  {
+   "nse": "LAURUSLABS",
+   "title": "Laurus Labs rallies 5% in weak market; Jefferies upgrades stock to 'BUY'",
+   "source": "Business Standard",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPaXVOSmVHSmMwN3l2QmRxSTJ1Ynp2SU1oaHdLZ1ZDeFVVTXNmQWYzWGlxMHBWWjQ0ZkJ4TzJEWk92YkZXVmpmYi13OGlELVFWaWhMWHpObFFWLTRiSUQzMUhGQWNqMlVEaEJUXzFrSWhTUDNPVlRvNU9FQ0tSWi1CZjlvenNBcmVkd3hKYzN2MFpTZjhUNjlDejBPOG9aVHFiRnBKOUhRMVJiTUR0NnZOSG8wNHM4X05odTdpOGxyZ0RmTzNaOUxsREV2UWlCTjAz0gHWAUFVX3lxTFBlQzFrcXR0U2pIa0hmWk11Yk8zckYtQXFpZGNWZ2JFZENnNlRvcWxRcF9uME9peDAtVnZLNFc4WnlsdTRwRXlVQVNZT2VYaTU5cmRFTXhfdmYzT1RselFyRV9IQ0ZJbFJJMFlfWVpZekY1YS1WZG8tNHFVZmZ6eU5pRUw2OFJnYjh6UGVVTTZRd1FEOGhMa3lkYWc3NlR0aTRuSjBhZ1g2Q0JaZExqTXRZcUZFWHZCdHhEV0pvVlNndjNGSUQ3THJuYVd5alFsSGlrVTZEREE?oc=5",
+   "when": "2026-12-22T10:07+05:30",
+   "rule": "downgrad|upgrad|rating|crisil|icra|care ratings|india ratings|moody|fitch",
+   "trusted": true,
+   "stock": {
+    "nse": "LAURUSLABS",
+    "name": "Laurus Labs",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "LAURUSLABS",
+   "title": "Laurus Labs shares, up 151% in 2026, get upgraded to 'buy' by Jefferies; Check further upside",
+   "source": "CNBC TV18",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNckhEdmk2aE5BUHdYSnRLRXh2cmJTdlJ3MTNhZ1FfZU90N3V6bEFKblVyWk1YNDJZWF9RMGdQOGFLS05VY3JTOTR6WXRHUC03a3VXSjdCdXNDY1oxZkN0NVBMWVNIMHJOLWlEMU9ISG5rTmVNUDJPRURDLTFiRDhtZW50ZnlCLWF6dm95aTlHY1Axc1R2VlItWFctSEthVDk0Z0t0RG5uWUhMb0ZuWVBtTEtQTUNuLTBPSC1COW9PbUtIMEhVRXpnLWppUnVnMmdLZ0dBdF9HaXZ3aGkwNkUteVFBTjNLa1d5ekx1ONIB8gFBVV95cUxPNjJKR1Z6SWtOWjItUmRLYzVlUkxlSHdwREJiZGsxN0hROFNRTWgyWUMtS0NxSUtrdGpBUmk0SVVDczlTYUJRdmJfY1Z0S1N1ZFZQeGZhdGhtQWZobExselJjaU1lU1luRXF3b2RTNml5VXo5RUUzUklFMXRBXy00Zk4tY2lzNkxmOVczSEoxQlg3YnBDTC12VmFrT1BxVGw5dzVxb2dLYkFaRXlxT1FTLVgzemd5aXoyZHRqWUY5bjBHWUt1dzZWSmJXVDYwRi1Ta21SaVpBRXVhUHFsbmRSbU5tTXFMT3FuUklqcmg2SFV3UQ?oc=5",
+   "when": "2026-12-22T09:27+05:30",
+   "rule": "downgrad|upgrad|rating|crisil|icra|care ratings|india ratings|moody|fitch",
+   "trusted": true,
+   "stock": {
+    "nse": "LAURUSLABS",
+    "name": "Laurus Labs",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "JMFINANCIL",
+   "title": "JM Financial AMC Appoints Vishal Solanki As CFO And COO",
+   "source": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ1oxQnJxZk5mSVo0SVZFXy1JLTh1UEVRTXlsLTJZNnJieXpzNjJIV0tJNVVIQU05cnhDdGo5djVYa2VTbGdiUS0yUTBtRmVpT2lwRm1LeGZ0WEdqX0NMVWg5OXZzSVBsZmZzUlhFMmFtZzRTaGp1S2FzQzFUTkEzbWhMSHF0UjZJenczUVdocmFLUUQtZ0NCUEFNaWxKeTcxck1vT0hrQkF6OTJienVrZVd3?oc=5",
+   "when": "2026-12-22T03:24+05:30",
+   "rule": "fraud|forensic|whistleblower|default|resign|steps down|quits|exit of|appoint",
+   "trusted": false,
+   "stock": {
+    "nse": "JMFINANCIL",
+    "name": "JM Financial",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "UFBL",
+   "title": "Barbeque Nation Appoints New Cluster Chef, Noida",
+   "source": "https://safariindia.com/",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1teDUybEU2T0VfZ0tMMWU2bDBuWk02aS1CTml5TmwwbVNEUHd1NmIwNW13UFBfMXBXRUk3SWwyOHZ4TUlkTm52REItWEM1aVRGRGJ5NkFuV3FSeHlTSmFSdEZNNVNVYlF0bHRCM192MTB3bF9MNWNBT1duUEc?oc=5",
+   "when": "2026-12-21T12:35+05:30",
+   "rule": "fraud|forensic|whistleblower|default|resign|steps down|quits|exit of|appoint",
+   "trusted": false,
+   "stock": {
+    "nse": "UFBL",
+    "name": "United Foodbrands",
+    "group": "holding"
+   }
+  },
   {
    "nse": "COHANCE",
    "title": "Cohance Lifesciences Receives USFDA OAI Classification For Jaggaiahpet Unit; Impact Under 2% FY26 Sales",
@@ -70,20 +277,6 @@
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQLWtyUnpqTmpiQzdPdTgyY1R5VUQ4d1BNY2x6ZWdHbnBmNkd3UmlZdXVsOVhNdHY2QVU1Z3JZV1RWT2VMYXZycjdkUTNOVzlJQThBN0t3bzVSWDMtWi1adWhhZWRqajNWZUZIdnREcVNsVzZnLXZybmh2TEQyTkpkdE92V2d0VHN4amlsTllhblVIRnpnUkxwOXdnQ0JZdk5ZakNJNWlSdi0zTDY5YmFTekcwa0tjelVXZGFhWUNBaXpjbVp5bGc?oc=5",
    "when": "2026-12-21T06:29+05:30",
    "rule": "usfda|warning letter|form 483|import alert",
-   "trusted": false,
-   "stock": {
-    "nse": "COHANCE",
-    "name": "Cohance Lifesciences",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "COHANCE",
-   "title": "JASUB Property Holdings LLP Acquires 1.83% Stake in Cohance Lifesciences Limited",
-   "source": "scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOOGRNU0c5R3FRZXVLWHR1NUo2RWI5NlRMX0hYeV9zZFJUdWZCSGJRZm9OR2FMem1fM2JnZXJfYUNHSGlkTlRjY1UwUUlsa25SdWNaY0hjc3dwQ0oyOEE1NEVJa1g5VHVCY0FSMllCak9VWkI3bWxlSGdEVS1ZYXVsaTZ5MXpVd0llbW84cGF6bzhvZ0JLLTB1Z0MyMDdqSXRPTU1Sa3VlZUxBVnZCV1BiVGdvZWl5NTNPRnprUmpQWlRTRmRTa1hWelNOYmE0aTFnWFVBbTN3?oc=5",
-   "when": "2026-12-20T14:18+05:30",
-   "rule": "acqui|merger|demerger|stake sale|stake buy|block deal|bulk deal|open offer|ofs|qip|fund ?rais|preferential",
    "trusted": false,
    "stock": {
     "nse": "COHANCE",
@@ -547,8 +740,9 @@
  "backtest_days": null,
  "diagnostics": [
   "BSE scrip list unavailable (HTTPError)",
-  "BSE codes taken from bhavcopy 18 Dec",
+  "BSE codes taken from bhavcopy 21 Dec",
   "BSE announcements failed (HTTPError)",
-  "BSE announcements failed (JSONDecodeError)"
+  "BSE announcements failed (JSONDecodeError)",
+  "BSE announcements failed (ReadTimeout)"
  ]
 }
