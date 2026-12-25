@@ -1,21 +1,21 @@
 {
- "generated": "2026-12-24T13:08+05:30",
- "since": "2026-12-23T07:08+05:30",
+ "generated": "2026-12-25T13:21+05:30",
+ "since": "2026-12-24T07:21+05:30",
  "stock_count": 45,
  "health": {
-  "NSE": "ok · 17",
+  "NSE": "ok · 22",
   "BSE": "unavailable",
-  "News": "ok · 12"
+  "News": "ok · 6"
  },
  "high": [
   {
    "nse": "JUBLINGREA",
    "exchange": "NSE",
-   "when": "2026-12-23T18:57+05:30",
+   "when": "2026-12-24T15:31+05:30",
    "subject": "Issue of Securities",
-   "detail": "Jubilant Ingrevia Limited has informed the Exchange about Issuance of Commercial Papers of Rs. 100 Crores",
-   "link": "https://nsearchives.nseindia.in/corporate/JUBLINGREA_23122026185656_Intimation_of_Issue_of_CP.pdf",
-   "text": "Issue of Securities Jubilant Ingrevia Limited has informed the Exchange about Issuance of Commercial Papers of Rs. 100 Crores",
+   "detail": "Jubilant Ingrevia Limited has informed the Exchange about issue of Issuance of Commercial Papers of Rs. 100 Crores for 70 days",
+   "link": "https://nsearchives.nseindia.in/corporate/JUBLINGREA_24122026153109_Intimation_of_Issue_of_CP.pdf",
+   "text": "Issue of Securities Jubilant Ingrevia Limited has informed the Exchange about issue of Issuance of Commercial Papers of Rs. 100 Crores for 70 days",
    "tier": "high",
    "rule": "fund ?rais|raising of funds|issue of (equity|securities)",
    "exchange_set": [
@@ -24,7 +24,7 @@
    "links": [
     [
      "NSE",
-     "https://nsearchives.nseindia.in/corporate/JUBLINGREA_23122026185656_Intimation_of_Issue_of_CP.pdf"
+     "https://nsearchives.nseindia.in/corporate/JUBLINGREA_24122026153109_Intimation_of_Issue_of_CP.pdf"
     ]
    ],
    "stock": {
@@ -32,84 +32,59 @@
     "name": "Jubilant Ingrevia",
     "group": "holding"
    }
-  },
-  {
-   "nse": "SJLOGISTIC",
-   "exchange": "NSE",
-   "when": "2026-12-23T16:55+05:30",
-   "subject": "Allotment of Securities",
-   "detail": "S J Logistics (India) Limited has informed the Exchange regarding allotment of 200000 Warrant pursuant to Preferential Issue at its meeting held on December 23, 2026",
-   "link": "https://nsearchives.nseindia.in/corporate/SJLOGISTICS_23122026165127_Reg30.pdf",
-   "text": "Allotment of Securities S J Logistics (India) Limited has informed the Exchange regarding allotment of 200000 Warrant pursuant to Preferential Issue at its meeting held on December 23, 2026",
-   "tier": "high",
-   "rule": "qip|qualified institutions? placement|preferential (issue|allotment)|rights issue|warrants",
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/SJLOGISTICS_23122026165127_Reg30.pdf"
-    ]
-   ],
-   "stock": {
-    "nse": "SJLOGISTIC",
-    "name": "S J Logistics",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "EQUITASBNK",
-   "exchange": "NSE",
-   "when": "2026-12-23T12:55+05:30",
-   "subject": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
-   "detail": "Equitas Small Finance Bank Limited has informed the Exchange about Update on GST Proceedings pursuant to receipt of final Order",
-   "link": "https://nsearchives.nseindia.in/corporate/EQUITASBNK_23122026125337_Updateonpendinglitigation.pdf",
-   "text": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company Equitas Small Finance Bank Limited has informed the Exchange about Update on GST Proceedings pursuant to receipt of final Order",
-   "tier": "high",
-   "rule": "fraud|forensic|whistle ?blower|litigation|arbitration award|court order|disclosure under regulation 30.*(litigation|dispute)",
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/EQUITASBNK_23122026125337_Updateonpendinglitigation.pdf"
-    ]
-   ],
-   "stock": {
-    "nse": "EQUITASBNK",
-    "name": "Equitas Small Finance Bank",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "ADVENZYMES",
-   "exchange": "NSE",
-   "when": "2026-12-23T12:45+05:30",
-   "subject": "Acquisition",
-   "detail": "Advanced Enzyme Technologies Limited has informed the Exchange about Acquisition",
-   "link": "https://nsearchives.nseindia.in/corporate/AETL_23122026124528_Intimation.pdf",
-   "text": "Acquisition Advanced Enzyme Technologies Limited has informed the Exchange about Acquisition",
-   "tier": "high",
-   "rule": "acquisition|amalgamation|merger|demerger|scheme of arrangement|divest|slump sale|joint venture|stake sale",
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/AETL_23122026124528_Intimation.pdf"
-    ]
-   ],
-   "stock": {
-    "nse": "ADVENZYMES",
-    "name": "Advanced Enzyme Technologies",
-    "group": "holding"
-   }
   }
  ],
  "medium": [
+  {
+   "nse": "ALLETEC",
+   "exchange": "NSE",
+   "when": "2026-12-24T17:24+05:30",
+   "subject": "Outcome of Board Meeting",
+   "detail": "All E Technologies Limited has informed the Exchange regarding Outcome of Board Meeting held on December 24, 2026.",
+   "link": "https://nsearchives.nseindia.in/corporate/ALLETECH_24122026172138_Alletec_Outcome_of_BM.pdf",
+   "text": "Outcome of Board Meeting All E Technologies Limited has informed the Exchange regarding Outcome of Board Meeting held on December 24, 2026.",
+   "tier": "medium",
+   "rule": "board meeting|intimation of board",
+   "exchange_set": [
+    "NSE"
+   ],
+   "links": [
+    [
+     "NSE",
+     "https://nsearchives.nseindia.in/corporate/ALLETECH_24122026172138_Alletec_Outcome_of_BM.pdf"
+    ]
+   ],
+   "stock": {
+    "nse": "ALLETEC",
+    "name": "All E Technologies",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "ALLETEC",
+   "exchange": "NSE",
+   "when": "2026-12-24T17:17+05:30",
+   "subject": "Outcome of Board Meeting",
+   "detail": "All E Technologies Limited has informed the Exchange regarding Outcome of Board Meeting held on December 24, 2026.",
+   "link": "https://nsearchives.nseindia.in/corporate/ALLETECH_24122026171314_Alletec_Outcome_of_BM.pdf",
+   "text": "Outcome of Board Meeting All E Technologies Limited has informed the Exchange regarding Outcome of Board Meeting held on December 24, 2026.",
+   "tier": "medium",
+   "rule": "board meeting|intimation of board",
+   "exchange_set": [
+    "NSE"
+   ],
+   "links": [
+    [
+     "NSE",
+     "https://nsearchives.nseindia.in/corporate/ALLETECH_24122026171314_Alletec_Outcome_of_BM.pdf"
+    ]
+   ],
+   "stock": {
+    "nse": "ALLETEC",
+    "name": "All E Technologies",
+    "group": "holding"
+   }
+  },
   {
    "nse": "CDSL",
    "exchange": "NSE",
@@ -134,42 +109,17 @@
     "name": "Central Depository Services",
     "group": "holding"
    }
-  },
-  {
-   "nse": "CDSL",
-   "exchange": "NSE",
-   "when": "2026-12-23T13:26+05:30",
-   "subject": "Press Release",
-   "detail": "CDSL has informed the Exchange regarding a press release dated December 23, 2026, titled \"CDSL becomes Asia's first listed depository to register more than 20 Crore Demat Accounts.\"",
-   "link": "https://nsearchives.nseindia.in/corporate/CDSL_23122026132404_PressRelease20crDematAccountssd.pdf",
-   "text": "Press Release CDSL has informed the Exchange regarding a press release dated December 23, 2026, titled \"CDSL becomes Asia's first listed depository to register more than 20 Crore Demat Accounts.\"",
-   "tier": "medium",
-   "rule": "press release|media release",
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/CDSL_23122026132404_PressRelease20crDematAccountssd.pdf"
-    ]
-   ],
-   "stock": {
-    "nse": "CDSL",
-    "name": "Central Depository Services",
-    "group": "holding"
-   }
   }
  ],
  "other": [
   {
-   "nse": "JUBLINGREA",
+   "nse": "BANKINDIA",
    "exchange": "NSE",
-   "when": "2026-12-23T22:16+05:30",
+   "when": "2026-12-24T19:48+05:30",
    "subject": "General Updates",
-   "detail": "Jubilant Ingrevia Limited has informed the Exchange about Strategic Manufacturing Arrangement for Supply of High-Value Specialty Molecule for Personal Care Applications",
-   "link": "https://nsearchives.nseindia.in/corporate/JUBLINGREA_23122026221615_Stock_exchange_intimation-CMA.pdf",
-   "text": "General Updates Jubilant Ingrevia Limited has informed the Exchange about Strategic Manufacturing Arrangement for Supply of High-Value Specialty Molecule for Personal Care Applications",
+   "detail": "Bank Of India has informed the Exchange about General Updates",
+   "link": "https://nsearchives.nseindia.in/corporate/BANKINDIA2_24122026194751_SKM_36726122414200.pdf",
+   "text": "General Updates Bank Of India has informed the Exchange about General Updates",
    "tier": "other",
    "rule": null,
    "exchange_set": [
@@ -178,23 +128,48 @@
    "links": [
     [
      "NSE",
-     "https://nsearchives.nseindia.in/corporate/JUBLINGREA_23122026221615_Stock_exchange_intimation-CMA.pdf"
+     "https://nsearchives.nseindia.in/corporate/BANKINDIA2_24122026194751_SKM_36726122414200.pdf"
     ]
    ],
    "stock": {
-    "nse": "JUBLINGREA",
-    "name": "Jubilant Ingrevia",
+    "nse": "BANKINDIA",
+    "name": "Bank of India",
     "group": "holding"
    }
   },
   {
-   "nse": "JUBLINGREA",
+   "nse": "UGROCAP",
    "exchange": "NSE",
-   "when": "2026-12-23T22:15+05:30",
+   "when": "2026-12-24T19:20+05:30",
+   "subject": "Allotment of Securities",
+   "detail": "Ugro Capital Limited has informed the Exchange regarding allotment of 420 Commercial Papers on December 24, 2026",
+   "link": "https://nsearchives.nseindia.in/corporate/UGROCAP_24122026191951_Intimation24122026.pdf",
+   "text": "Allotment of Securities Ugro Capital Limited has informed the Exchange regarding allotment of 420 Commercial Papers on December 24, 2026",
+   "tier": "other",
+   "rule": null,
+   "exchange_set": [
+    "NSE"
+   ],
+   "links": [
+    [
+     "NSE",
+     "https://nsearchives.nseindia.in/corporate/UGROCAP_24122026191951_Intimation24122026.pdf"
+    ]
+   ],
+   "stock": {
+    "nse": "UGROCAP",
+    "name": "Ugro Capital",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "BIRLANU",
+   "exchange": "NSE",
+   "when": "2026-12-24T18:23+05:30",
    "subject": "Agreements",
-   "detail": "Jubilant Ingrevia Limited has informed the Exchange about Strategic Manufacturing Arrangement for Supply of High-Value Specialty Molecule for Personal Care Applications",
-   "link": "https://nsearchives.nseindia.in/corporate/JUBLINGREA_23122026221407_Stock_exchange_intimation-CMA.pdf",
-   "text": "Agreements Jubilant Ingrevia Limited has informed the Exchange about Strategic Manufacturing Arrangement for Supply of High-Value Specialty Molecule for Personal Care Applications",
+   "detail": "BirlaNu Limited has informed the Exchange about Agreements",
+   "link": "https://nsearchives.nseindia.in/corporate/HIL_24122026182216_Reg30LoanAgreementBirlaNuInternational24122026signed.pdf",
+   "text": "Agreements BirlaNu Limited has informed the Exchange about Agreements",
    "tier": "other",
    "rule": null,
    "exchange_set": [
@@ -203,23 +178,23 @@
    "links": [
     [
      "NSE",
-     "https://nsearchives.nseindia.in/corporate/JUBLINGREA_23122026221407_Stock_exchange_intimation-CMA.pdf"
+     "https://nsearchives.nseindia.in/corporate/HIL_24122026182216_Reg30LoanAgreementBirlaNuInternational24122026signed.pdf"
     ]
    ],
    "stock": {
-    "nse": "JUBLINGREA",
-    "name": "Jubilant Ingrevia",
+    "nse": "BIRLANU",
+    "name": "BirlaNu",
     "group": "holding"
    }
   },
   {
-   "nse": "JUBLINGREA",
+   "nse": "ALLETEC",
    "exchange": "NSE",
-   "when": "2026-12-23T16:04+05:30",
-   "subject": "General Updates",
-   "detail": "Jubilant Ingrevia Limited has informed the Exchange about Certificate under Chapter XVII of SEBI Master Circular for issue and listing of Non-convertible Securities, Securitised Debt Instruments, Security Receipts, Municipal Debt Securities and Commercial Paper dated October 15, 2025 ( SEBI Master Circular )",
-   "link": "https://nsearchives.nseindia.in/corporate/JUBLINGREA_23122026160409_Certificate_as_per_master_circular.pdf",
-   "text": "General Updates Jubilant Ingrevia Limited has informed the Exchange about Certificate under Chapter XVII of SEBI Master Circular for issue and listing of Non-convertible Securities, Securitised Debt Instruments, Security Receipts, Municipal Debt Securities and Commercial Paper dated October 15, 2025 ( SEBI Master Circular )",
+   "when": "2026-12-24T17:33+05:30",
+   "subject": "Appointment",
+   "detail": "All E Technologies Limited has informed the Exchange regarding Appointment of M/s. Dinesh Bajaj & Co. as Internal Auditor of the company w.e.f. December 24, 2026.",
+   "link": "https://nsearchives.nseindia.in/corporate/ALLETECH_24122026173225_Alletec_Outcome_of_BM.pdf",
+   "text": "Appointment All E Technologies Limited has informed the Exchange regarding Appointment of M/s. Dinesh Bajaj & Co. as Internal Auditor of the company w.e.f. December 24, 2026.",
    "tier": "other",
    "rule": null,
    "exchange_set": [
@@ -228,23 +203,23 @@
    "links": [
     [
      "NSE",
-     "https://nsearchives.nseindia.in/corporate/JUBLINGREA_23122026160409_Certificate_as_per_master_circular.pdf"
+     "https://nsearchives.nseindia.in/corporate/ALLETECH_24122026173225_Alletec_Outcome_of_BM.pdf"
     ]
    ],
    "stock": {
-    "nse": "JUBLINGREA",
-    "name": "Jubilant Ingrevia",
+    "nse": "ALLETEC",
+    "name": "All E Technologies",
     "group": "holding"
    }
   },
   {
-   "nse": "JUBLINGREA",
+   "nse": "ALLETEC",
    "exchange": "NSE",
-   "when": "2026-12-23T15:53+05:30",
-   "subject": "General Updates",
-   "detail": "Jubilant Ingrevia Limited has informed the Exchange about Redemption of Commercial Paper of Rs. 100 Crores (ISIN- INE0BY014433)",
-   "link": "https://nsearchives.nseindia.in/corporate/JUBLINGREA_23122026155308_RedemptionofCommercialPaper23122026.pdf",
-   "text": "General Updates Jubilant Ingrevia Limited has informed the Exchange about Redemption of Commercial Paper of Rs. 100 Crores (ISIN- INE0BY014433)",
+   "when": "2026-12-24T17:29+05:30",
+   "subject": "Appointment",
+   "detail": "All E Technologies Limited has informed the Exchange regarding Appointment of Mr Vineet Tyagi as Non- Executive Independent Director of the company w.e.f. December 24, 2026.",
+   "link": "https://nsearchives.nseindia.in/corporate/ALLETECH_24122026172842_Alletec_Outcome_of_BM.pdf",
+   "text": "Appointment All E Technologies Limited has informed the Exchange regarding Appointment of Mr Vineet Tyagi as Non- Executive Independent Director of the company w.e.f. December 24, 2026.",
    "tier": "other",
    "rule": null,
    "exchange_set": [
@@ -253,23 +228,23 @@
    "links": [
     [
      "NSE",
-     "https://nsearchives.nseindia.in/corporate/JUBLINGREA_23122026155308_RedemptionofCommercialPaper23122026.pdf"
+     "https://nsearchives.nseindia.in/corporate/ALLETECH_24122026172842_Alletec_Outcome_of_BM.pdf"
     ]
    ],
    "stock": {
-    "nse": "JUBLINGREA",
-    "name": "Jubilant Ingrevia",
+    "nse": "ALLETEC",
+    "name": "All E Technologies",
     "group": "holding"
    }
   },
   {
-   "nse": "COHANCE",
+   "nse": "RBA",
    "exchange": "NSE",
-   "when": "2026-12-23T15:20+05:30",
+   "when": "2026-12-24T16:04+05:30",
    "subject": "Shareholders meeting",
-   "detail": "Cohance Lifesciences Limited has informed the Exchange regarding Notice of Postal Ballot",
-   "link": "https://nsearchives.nseindia.in/corporate/SUVENPHARMROHIT_23122026151858_Postal_Ballot_Notice.pdf",
-   "text": "Shareholders meeting Cohance Lifesciences Limited has informed the Exchange regarding Notice of Postal Ballot",
+   "detail": "Restaurant Brands Asia Limited has informed the Exchange regarding Notice of Postal Ballot",
+   "link": "https://nsearchives.nseindia.in/corporate/RBA_24122026160436_Finalupload.pdf",
+   "text": "Shareholders meeting Restaurant Brands Asia Limited has informed the Exchange regarding Notice of Postal Ballot",
    "tier": "other",
    "rule": null,
    "exchange_set": [
@@ -278,18 +253,74 @@
    "links": [
     [
      "NSE",
-     "https://nsearchives.nseindia.in/corporate/SUVENPHARMROHIT_23122026151858_Postal_Ballot_Notice.pdf"
+     "https://nsearchives.nseindia.in/corporate/RBA_24122026160436_Finalupload.pdf"
     ]
    ],
    "stock": {
-    "nse": "COHANCE",
-    "name": "Cohance Lifesciences",
+    "nse": "RBA",
+    "name": "Restaurant Brands Asia",
     "group": "holding"
    }
   }
  ],
- "dropped": 6,
+ "dropped": 12,
  "news": [
+  {
+   "nse": "SATIN",
+   "title": "Satin Creditcare Eyes ₹24,000 Cr AUM and 18.5% ROE by FY28; Can Subsidiary Growth and Improving Asset Quality Drive a Re-Rating?",
+   "source": "Trade Brains",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOcmV2Y3gxUUZPalN4eFBhYm5TV21iR0JMa3pxc2gyOGcyZ19sNkF2b3pSRmMyRzRyZlJhUzJOUElLTkhSWUF5VDhBOE1LZVMwUExOeWhwNF9qSFlBVFJsNVpsZXpVUjhiZVN1VlFkd0Y0b2FBY0lLb1lqNDJtd0pRc09SYlJXVkt5QzF1YUFENEFLOU5CeUpFNjB6NXVvSklYb0RMam94aWQtbENVc1J5cWVwQlQwdFcxNkVwdkxpd1VKUkwzY3lEaWpta24yX0hDc3VLc01jZUUyaVhRSEtsU0VDVWZVNTVPSXpEQm5na3VoWnFKekZ2RXliaGZGZw?oc=5",
+   "when": "2026-12-25T13:00+05:30",
+   "rule": "downgrad|upgrad|rating|crisil|icra|care ratings|india ratings|moody|fitch",
+   "trusted": false,
+   "stock": {
+    "nse": "SATIN",
+    "name": "Satin Creditcare Network",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "BANKINDIA",
+   "title": "Bank of India cyber incident: What should you do if your account is hit by cyberattack? Know RBI's rules on refunds",
+   "source": "Livemint",
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPTElIb3JmbDBDaGZsLVdyY3dqYi1feWdTbWJfZFhRYkpoVnZGcG41R0p2b3c3SnBsU282ZllwMEZSanpmcWhFeWV0SUo5Yl9UZHl0TVlrWTJzOWc3S18zS1VfZTJ0eFFjVFFCaEk5TkZhTHgwUDlsQXI2cjhBVlVvZVVmUDZaczgwZ0dFUGdRdnIxSGxHVTFGdkRnWklRUU9YVFBEcENRVmhYQXB0QkRON01fYjh0RGI0MUdTdUZYMVVqZEhvNHpKNmkxcWY4cnJoRU1LWU5pYTdxNFJiS0JzU3ZNeU1VanBMVG9vTzN3Yk9IQ2RkMC1FMG00cFZCMWtickh4SXhJc1FxRVBv0gGSAkFVX3lxTFBPd2pZanczX2pqdUtFZ1QyUjNsSEc2TGNKNzBZUE1aRVRXYjJwY3pUMEEtTmdkaEVsUEtudHdqUDVtY0xBMDA3UDRESjc3dEpiT0tzQmJEMkhoYU1PSjQ5cmVhOEYzdTlzYTZBaTVlMy1keHplZ2k3eEpaNlV3N1NNcko1cU9aR1BUZXBhU1lJOWxoNm5JTU9SNGRESnB4Rk9zNks1d1BJbmwycEdGLU51dGI3SzQ0LW9Tc0I3NTBUWTFWcWUwMWJLa2ZwT3QteWZDTUQzWW5lbnVSaFpEWWxMeTNiN0VuT1d3WUZRaTdsUUcwUWhhei1GTzFIVVBHaHlzZGUtcldYdU5lTmVDSWY4MVE?oc=5",
+   "when": "2026-12-25T10:35+05:30",
+   "rule": "probe|\\braid|\\bsearch(es)?\\b|\\bED\\b|enforcement directorate|sebi|\\brbi\\b|penalt|\\bfined?\\b|\\bban(s|ned)?\\b|show.?cause|nclt|insolvency",
+   "trusted": true,
+   "stock": {
+    "nse": "BANKINDIA",
+    "name": "Bank of India",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "LAURUSLABS",
+   "title": "Laurus Labs stock upgraded to Buy by Jefferies at Rs 3,350 target",
+   "source": "AD HOC NEWS",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMUFfc1pfV2EtVWZza3dmTGNsTkhCNjl2dU91VmdsQVJ2aVBqOXRvUTVZWnNhVXpldS16RmJUYklReUtBTEI1SmNFVkstQVhWaV9xUFRwTGlZbS1aT1lWOUFERU5iZXJQZVVMeUpFRWhEekF4THF0bnNqQXgwQW5CbVBUZUhVTzltQWhBVzRPTDE3Y1NLaWJXblY3cFhGVTdzVzhGUEV2TmFhbDI2SDZnWVBEQk1uOHczR2lXZTdmSFRjQQ?oc=5",
+   "when": "2026-12-25T05:37+05:30",
+   "rule": "downgrad|upgrad|rating|crisil|icra|care ratings|india ratings|moody|fitch",
+   "trusted": false,
+   "stock": {
+    "nse": "LAURUSLABS",
+    "name": "Laurus Labs",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "ITC",
+   "title": "ITC shareholders approve final dividend, reappoint Hemant Bhargava",
+   "source": "scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRy1jS2tHNDMyYXkwUW1HNWVPbV9CQ3R6ZE9ja1ltTjMtQ2RpT3A0QUZLdUN0WGRoSkZ4T2hIZEQzYkVhTFlWaDdfWW9XeWd6MU5DMGEwd2FwV2R6SEg0TEgwVnV4TzB6SENyRzU3WUwxY2lRMzhQM1U1UmN1am1tVGx3VUhpOVhGYTBSTkdjdkd0ckNZaDVwZTVXbTVoVW4xRGpzWXVCZHA4Vl9kSjdBbTJ0aU0?oc=5",
+   "when": "2026-12-25T02:10+05:30",
+   "rule": "fraud|forensic|whistleblower|default|resign|steps down|quits|exit of|appoint",
+   "trusted": false,
+   "stock": {
+    "nse": "ITC",
+    "name": "ITC Limited",
+    "group": "holding"
+   }
+  },
   {
    "nse": "JMFINANCIL",
    "title": "JM Financial Limited Appoints Anupam Yadav As Executive Director",
@@ -315,146 +346,6 @@
    "stock": {
     "nse": "JUBLINGREA",
     "name": "Jubilant Ingrevia",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "ITC",
-   "title": "ITC shareholders approve final dividend, reappoint Hemant Bhargava",
-   "source": "scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRy1jS2tHNDMyYXkwUW1HNWVPbV9CQ3R6ZE9ja1ltTjMtQ2RpT3A0QUZLdUN0WGRoSkZ4T2hIZEQzYkVhTFlWaDdfWW9XeWd6MU5DMGEwd2FwV2R6SEg0TEgwVnV4TzB6SENyRzU3WUwxY2lRMzhQM1U1UmN1am1tVGx3VUhpOVhGYTBSTkdjdkd0ckNZaDVwZTVXbTVoVW4xRGpzWXVCZHA4Vl9kSjdBbTJ0aU0?oc=5",
-   "when": "2026-12-24T04:52+05:30",
-   "rule": "fraud|forensic|whistleblower|default|resign|steps down|quits|exit of|appoint",
-   "trusted": false,
-   "stock": {
-    "nse": "ITC",
-    "name": "ITC Limited",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "ITC",
-   "title": "ITC targets a bigger plate for Fresh Food with multichannel expansion",
-   "source": "Business Standard",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQT2prTXZOMlJCU3pfTDFPeV94T08zNmp5YW9RS2t5SWozRThVVndOUmZmUEFtZWJJVjFHMXd6UUNaZUU0SFczNlNVTE0zWS1KN3hhZ2h1cW11c1hYaEFLblZObHJ5TXpJMV82YkQ0d292R3hmeHBFNFo5bDZ3cEhybVVWc0hxWV9SbmN2U2tGZE9wME55V0pWc2JjaW9xT0tWd21ab3F1RFM5LTRLd05DS0dfTThEYVV0aER2Z2ZUYnFMT1VyNTAxb0gxRFJZWXFpY25UTNIB2gFBVV95cUxOdXVqdmJFa1hqem1uT0dLelFaSVVLNUtJRElnb1BVVEdHbE9NV0p0MnJ4SDJaSlU5MEpMaVF3T1dwSnJucGJZVEVENmNER3RGNUgzVm9HWldWRG52RDhBTW5rd1NvSDdBX2Zqelh4cHpIRmtQQjFvSUtiQmRUQzBLSWJhdndJYmZxUWVLb0FHWUVuNnhZbFZRX09kQlJ3bmU4cWg0emlQUUdMbEJ6NjBac1RjbklyM0tlX2pFamlhVVk5by1GQ3hnSHNkZmlXejJ5SW0yckxjT3pxZw?oc=5",
-   "when": "2026-12-23T23:37+05:30",
-   "rule": "guidance|outlook|plant|capacity|expansion|shutdown|fire|strike|recall",
-   "trusted": true,
-   "stock": {
-    "nse": "ITC",
-    "name": "ITC Limited",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "UFBL",
-   "title": "Barbeque Nation Appoints New Cluster Chef, Noida",
-   "source": "https://safariindia.com/",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1teDUybEU2T0VfZ0tMMWU2bDBuWk02aS1CTml5TmwwbVNEUHd1NmIwNW13UFBfMXBXRUk3SWwyOHZ4TUlkTm52REItWEM1aVRGRGJ5NkFuV3FSeHlTSmFSdEZNNVNVYlF0bHRCM192MTB3bF9MNWNBT1duUEc?oc=5",
-   "when": "2026-12-23T14:54+05:30",
-   "rule": "fraud|forensic|whistleblower|default|resign|steps down|quits|exit of|appoint",
-   "trusted": false,
-   "stock": {
-    "nse": "UFBL",
-    "name": "United Foodbrands",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "NORTHARC",
-   "title": "Zee Business. . CorporateRadar | Northern Arc Capital Analyst Meet में निवेशकों से क्या हुई चर्चा? कौन-से Business Verticals बनेंगे Growth के बड़े Triggers? MFI सेक्टर में कितनी चुनौती, El Niño का क्या असर? RBI Rate Hike का Borrowings और NIMs पर कितना असर? अगले 2-3 साल के लिए AUM और ROA के क्या हैं Targets? देखिए Northern Arc Capital के MD & CEO आशीष मेहरोत्रा से ज़ी बिज़नेस की खास बातचीत #NorthernArcCapital #NBFC #MFI #BusinessOutlook #ZeeBusiness",
-   "source": "Facebook",
-   "link": "https://news.google.com/rss/articles/CBMi6wNBVV95cUxQR0x2bTF0ekJjZkcxOGpfNDdKUm5uTmpyZWp5ZHRvRVVxTWJHMWJpU0xTcHFvb2RvUnM5NG5Mc0M0alV0c2M4Q0hzZUMwakNTTW9YQmVHdjgzQUY4ZHE0MnNEeW1yZGlfZkt4UjYzVTVNQXBjTDRIUm1zdnR1eHY2elItT2JoUzBkSG5OVF9sRnJTMHVKenQ5UERPeTRfa2lJREY3bFNpWkVmQVZyd2ljbkYzSzNHdFhMOTViMXltZVZLZjktVWkzMGU0Qzg4Tzg4V3l0MG1HbnBkMHVQLWRxeC1NeERKdVQ0WDlyaU4wT0NOVzFJWUt4QTNtN2tjT3JNOFpmRmZESXpiTFItM1VUQ0xScC1HVUltQzlVTklYVW5XRDZBazl5TDZvcmV1UDZ6UGl6dm5VMGZLendueWdIZWl2TktVc2RRdVRtLUNLWi16QWVfVzU5SElOX1oxejViZDBYa25CWEdjY2RMYlhCZHFwTkRZRWVxUldlZ3RBUl9SMU1LSDN5c2sxcGlhakdUaW9GcFJhak04VWg1NHk0WGFUMXRvV1BBc1ViZE5fcF9JV05kWlRzNWRid3ZtTUVsVWRvZTRfMFdaRWJKUjQxbDJNaVEtTG9JMXZQRnFQNmxkZkh5Q1kzaEw4cw?oc=5",
-   "when": "2026-12-23T12:55+05:30",
-   "rule": "probe|\\braid|\\bsearch(es)?\\b|\\bED\\b|enforcement directorate|sebi|\\brbi\\b|penalt|\\bfined?\\b|\\bban(s|ned)?\\b|show.?cause|nclt|insolvency",
-   "trusted": false,
-   "stock": {
-    "nse": "NORTHARC",
-    "name": "Northern Arc Capital",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "CDSL",
-   "title": "CDSL Share Price Edges Lower on Wednesday; SEBI Approves New Governance Rules for Stock Exchanges and Depositories",
-   "source": "Kotak Neo",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNS3RuNkRlUXRlbC1ZZmhMWlk0MGQtRzdqRVZ4QkQyVnY4RGNjOXNmV0xQb3pSbGFTM3VQNWttTGtXaG9XODhySEVyN1BoQ3daS09fOGlyRUVleUhOTjF0X0M3T3d6ZGVTc1JsSjJEVW52cXdld05mTjFTXzlFczk2V01nOC0yaXdFQVBPUTJTTWViZU9mQ1RjMjJmd2FHUWpMblBCSy0tNG12UExDTFYzSEszQ2tPcURmTVNoWEFtU1VKblI1QWpUUWZ5eHh2Yk5CaFJfM3lOVDZ6MU43Yk41NXNaamhkQQ?oc=5",
-   "when": "2026-12-23T10:56+05:30",
-   "rule": "probe|\\braid|\\bsearch(es)?\\b|\\bED\\b|enforcement directorate|sebi|\\brbi\\b|penalt|\\bfined?\\b|\\bban(s|ned)?\\b|show.?cause|nclt|insolvency",
-   "trusted": false,
-   "stock": {
-    "nse": "CDSL",
-    "name": "Central Depository Services",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "NORTHARC",
-   "title": "Northern Arc Capital Share Price Gains 2% as Brokerage Retains Buy: Valuation, Key Levels and Outlook",
-   "source": "Univest",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMmkxa0JCcDYyUDN6QTdwbzMzbm9IWURDVld5Z1NpZW1xZ0hvWUlPRXpKZUlJbFoxMUJkMkVKdk5GcU4wdGUxZzl1cEhrc21HOWhSdnY2ejd2cWJrZVJJOGVsUnZwZTJwZ01QWG13ampoQkFnVnNrMnN2dzN2aUFmRExISzJCaTUyYWVfa2JuTndPU3BQM29QX0VXQ1dYaVM3RFVLakRra0R0dFZFRzdNeFNSNDVaRE8tR2tZSFVKWEZpZW1zLWxCTU1jNDZOdw?oc=5",
-   "when": "2026-12-23T10:55+05:30",
-   "rule": "guidance|outlook|plant|capacity|expansion|shutdown|fire|strike|recall",
-   "trusted": false,
-   "stock": {
-    "nse": "NORTHARC",
-    "name": "Northern Arc Capital",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "NORTHARC",
-   "title": "Northern Arc Shares May Rally 37% On Strong Growth Outlook, Says Motilal Oswal; Buy, Sell Or Hold?",
-   "source": "NDTV Profit",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZWZHbzJ4Nks0NW9HV3ZSSzlGU1dIMXdVMDVLemhsVHdRRFVBVVV5MWxCZkNXZXd2b1lHd1Y5NmI3UkEwUXh5TDliZWktdXh6eU15VkJrZEZZSnlWQlJxRlg1d25MX1F4S3E1NGtiVzdnQ3lwUm5kREdOTlAyaFpuYWVnUERTQjBzbDlzTUlCZmhDMEgycThQZVhwQzFUTnU3OGNDdlhpaDBxNGN0TXZHWlgwZXMtZEJSbWMyQmxsOFNUdUYwVzhiQVVDNExBZFotd0JrNEVpNTB0MElTcXF0d2xXci04X1Mw?oc=5",
-   "when": "2026-12-23T10:33+05:30",
-   "rule": "guidance|outlook|plant|capacity|expansion|shutdown|fire|strike|recall",
-   "trusted": false,
-   "stock": {
-    "nse": "NORTHARC",
-    "name": "Northern Arc Capital",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "RBA",
-   "title": "Mrs. Tara Subramaniam quits as Ind. Director of Restaurant Brands Asia Ltd",
-   "source": "Whispers in the Corridors",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSDM5Qi1iQ2s5b3FjTDk3aERJem1kSVZlaUJOQWpvMW9TcFVfa0VFbFBzMEtMN0p4ZTNtSmxtc2ZKSk5aOWNRcjJQbW9IcjlRUHlkTjdkbkdYeTFzR1RaZjNNYnUxUGlJTFVDbmlBSEhzeTROLVVJaTZIWXpaXzR0ek5jV2E3RUdvMHlhLXo4M01nbWRvUWw1ZlpEUmkyWlpvR2VwX0ZtWEF1NF9UN19FMVVR?oc=5",
-   "when": "2026-12-23T09:22+05:30",
-   "rule": "fraud|forensic|whistleblower|default|resign|steps down|quits|exit of|appoint",
-   "trusted": false,
-   "stock": {
-    "nse": "RBA",
-    "name": "Restaurant Brands Asia",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "BSE",
-   "title": "NSE, BSE shares in focus as SEBI tightens executives’ tenures at MIIs; all you need to know",
-   "source": "Upstox",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNS0plMjBmVXNPWWtFWnlIRGdta3JTLV9iN1Q3dGZ1b21rbDdSRVFta2JiR3g2STBNUWtkcmFSS1JKSW1qVXl3VXlRRDN2bXpRZU4wNnhFOHZ6cVlrNjFpNzN6bmVJVWoyOTU5MXlleXZWRUxjY2RrcXlWeXNmUS1xdHRJR2IxcTV4Si16cS1BYlBBMVM2dDhaUy0zbk54aV85RGNfamVUVDN0WWZ6bXpVaVhrVlNuZnJFUGx0Z2hsTzJCWURMX1lqRUtNUXlrYzZKbF9LNDFFWXlNdnRyczhiM0d3?oc=5",
-   "when": "2026-12-23T08:59+05:30",
-   "rule": "probe|\\braid|\\bsearch(es)?\\b|\\bED\\b|enforcement directorate|sebi|\\brbi\\b|penalt|\\bfined?\\b|\\bban(s|ned)?\\b|show.?cause|nclt|insolvency",
-   "trusted": false,
-   "stock": {
-    "nse": "BSE",
-    "name": "BSE Limited",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "JMFINANCIL",
-   "title": "Archean Chemical Bags 'Buy' Upgrade From JM Financial As Core Business Recovery Gains Ground; TP Hiked By 28%",
-   "source": "NDTV Profit",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOREFJSE9iV0M3MkZ5aWg4R1JUYTFLOHI4VnJwZEpJSW94UE5MVHpCbzBEZGo2VXlsVFZsOXRLeVVKVFlKQm1jZHI0SC11QzVtTlBpa29xN3dsWXA4VWRkdlJvTnVTS1JZNjlMNjh1M2hDbUhsMXFPbmVZNzBtOVRVbE81b21oazV5dHZhbGZRLVo5b1hrRHd6MTh0WFRRS1N4VWw5R1NNeWUwLXRQRlZuRF9uMWVtMmI2SWVyNGZqck5Qa3Z6ZENfaGc1VlRoOXo4dWU0eVc3NUpvbEJiOEtKVDZneWE4eEZsNGc0ekhwa3nSAfgBQVVfeXFMUHdhYV94WWJCa3FSNUo4alJBTThmVjIybWNPbnI1Nmk1SVBkcThjY29pbEw5aVdwUm9ZU2NMbDdnVWZWTlc4TEE3M0kzWGNWRUtxWFNyZ1lFUF82RnRMWTJBN0luVUkydGJySERCbEcycUV3NlZaZFN2V0JPNlF0YldVdkwzZlVjSkVVRUM4Q0ctWUdpdlFkNmdONEUwVGctdlNqNzRHQzFaUm5mMlR0ZTVXVjE5dWUxNkJRWWp4THVnVDBIZUpreDFkQXNKS09QeXA1RDdFTVVHTk1xQ1d1MlhwMC1VNklIWWhxeW9XNmlPNUR5d3piYng?oc=5",
-   "when": "2026-12-23T08:45+05:30",
-   "rule": "downgrad|upgrad|rating|crisil|icra|care ratings|india ratings|moody|fitch",
-   "trusted": false,
-   "stock": {
-    "nse": "JMFINANCIL",
-    "name": "JM Financial",
     "group": "holding"
    }
   }
@@ -914,9 +805,9 @@
  "backtest_days": null,
  "diagnostics": [
   "BSE scrip list unavailable (HTTPError)",
-  "BSE codes taken from bhavcopy 23 Dec",
+  "BSE codes taken from bhavcopy 24 Dec",
   "BSE announcements failed (HTTPError)",
-  "BSE announcements failed (ReadTimeout)",
-  "BSE announcements failed (JSONDecodeError)"
+  "BSE announcements failed (JSONDecodeError)",
+  "BSE announcements failed (ReadTimeout)"
  ]
 }
