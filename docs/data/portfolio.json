@@ -1,136 +1,65 @@
 {
- "generated": "2026-12-25T13:21+05:30",
- "since": "2026-12-24T07:21+05:30",
+ "generated": "2026-12-26T13:02+05:30",
+ "since": "2026-12-25T07:02+05:30",
  "stock_count": 45,
  "health": {
-  "NSE": "ok · 22",
+  "NSE": "ok · 3",
   "BSE": "unavailable",
-  "News": "ok · 6"
+  "News": "ok · 7"
  },
  "high": [
   {
-   "nse": "JUBLINGREA",
+   "nse": "SUNTECK",
    "exchange": "NSE",
-   "when": "2026-12-24T15:31+05:30",
-   "subject": "Issue of Securities",
-   "detail": "Jubilant Ingrevia Limited has informed the Exchange about issue of Issuance of Commercial Papers of Rs. 100 Crores for 70 days",
-   "link": "https://nsearchives.nseindia.in/corporate/JUBLINGREA_24122026153109_Intimation_of_Issue_of_CP.pdf",
-   "text": "Issue of Securities Jubilant Ingrevia Limited has informed the Exchange about issue of Issuance of Commercial Papers of Rs. 100 Crores for 70 days",
+   "when": "2026-12-25T17:46+05:30",
+   "subject": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+   "detail": "Sunteck Realty Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+   "link": "https://nsearchives.nseindia.in/corporate/SUNTECK_25122026174548_SRL.pdf",
+   "text": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company Sunteck Realty Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
    "tier": "high",
-   "rule": "fund ?rais|raising of funds|issue of (equity|securities)",
+   "rule": "fraud|forensic|whistle ?blower|litigation|arbitration award|court order|disclosure under regulation 30.*(litigation|dispute)",
    "exchange_set": [
     "NSE"
    ],
    "links": [
     [
      "NSE",
-     "https://nsearchives.nseindia.in/corporate/JUBLINGREA_24122026153109_Intimation_of_Issue_of_CP.pdf"
+     "https://nsearchives.nseindia.in/corporate/SUNTECK_25122026174548_SRL.pdf"
     ]
    ],
    "stock": {
-    "nse": "JUBLINGREA",
-    "name": "Jubilant Ingrevia",
+    "nse": "SUNTECK",
+    "name": "Sunteck Realty",
     "group": "holding"
    }
   }
  ],
- "medium": [
+ "medium": [],
+ "other": [],
+ "dropped": 2,
+ "news": [
   {
-   "nse": "ALLETEC",
-   "exchange": "NSE",
-   "when": "2026-12-24T17:24+05:30",
-   "subject": "Outcome of Board Meeting",
-   "detail": "All E Technologies Limited has informed the Exchange regarding Outcome of Board Meeting held on December 24, 2026.",
-   "link": "https://nsearchives.nseindia.in/corporate/ALLETECH_24122026172138_Alletec_Outcome_of_BM.pdf",
-   "text": "Outcome of Board Meeting All E Technologies Limited has informed the Exchange regarding Outcome of Board Meeting held on December 24, 2026.",
-   "tier": "medium",
-   "rule": "board meeting|intimation of board",
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/ALLETECH_24122026172138_Alletec_Outcome_of_BM.pdf"
-    ]
-   ],
+   "nse": "SUNTECK",
+   "title": "Sunteck Realty Tax Demand, Interest, And Penalty Levied Against Sunteck Realty Nullified",
+   "source": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNNTdGSThDSDBjdkpIS3RFY0JaYjZrZVNRQWdMUlNzWHlDQUU0UXZzR0xfTGt4QWktV00zc2R2TlhqZVRwZXJrM0tiVWlBWkFuMmZzUDdOYlNrT2U2U2xWU09tcWFYWHBxY2pBODZRdEJMZi1iVThsVzRtTjgtRER2Q0dtZE1fTHliZmNySTJ4bTZqWkRWeXptek5BVE5sd2p3RklwU3FHd2RrN19Gd2RPZUFtYlp5eV85QUh2M2VpU19iUEJpVkNoYnM0bHJLRjlUYkFtaGFjT3hQNmMxTkYxRExkNmJIZnJaek56ag?oc=5",
+   "when": "2026-12-25T20:50+05:30",
+   "rule": "probe|\\braid|\\bsearch(es)?\\b|\\bED\\b|enforcement directorate|sebi|\\brbi\\b|penalt|\\bfined?\\b|\\bban(s|ned)?\\b|show.?cause|nclt|insolvency",
+   "trusted": false,
    "stock": {
-    "nse": "ALLETEC",
-    "name": "All E Technologies",
+    "nse": "SUNTECK",
+    "name": "Sunteck Realty",
     "group": "holding"
    }
   },
-  {
-   "nse": "ALLETEC",
-   "exchange": "NSE",
-   "when": "2026-12-24T17:17+05:30",
-   "subject": "Outcome of Board Meeting",
-   "detail": "All E Technologies Limited has informed the Exchange regarding Outcome of Board Meeting held on December 24, 2026.",
-   "link": "https://nsearchives.nseindia.in/corporate/ALLETECH_24122026171314_Alletec_Outcome_of_BM.pdf",
-   "text": "Outcome of Board Meeting All E Technologies Limited has informed the Exchange regarding Outcome of Board Meeting held on December 24, 2026.",
-   "tier": "medium",
-   "rule": "board meeting|intimation of board",
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/ALLETECH_24122026171314_Alletec_Outcome_of_BM.pdf"
-    ]
-   ],
-   "stock": {
-    "nse": "ALLETEC",
-    "name": "All E Technologies",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "CDSL",
-   "exchange": "NSE",
-   "when": "2026-12-24T11:59+05:30",
-   "subject": "Press Release",
-   "detail": "CDSL has informed the Exchange regarding a press release dated December 24, 2026, titled \"CDSL Launches Extended eCAS, adding Bank Deposit Data to Investors' Consolidated Statement.\".",
-   "link": "https://nsearchives.nseindia.in/corporate/CDSL_24122026115753_NSEIntimationfinalsd.pdf",
-   "text": "Press Release CDSL has informed the Exchange regarding a press release dated December 24, 2026, titled \"CDSL Launches Extended eCAS, adding Bank Deposit Data to Investors' Consolidated Statement.\".",
-   "tier": "medium",
-   "rule": "press release|media release",
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/CDSL_24122026115753_NSEIntimationfinalsd.pdf"
-    ]
-   ],
-   "stock": {
-    "nse": "CDSL",
-    "name": "Central Depository Services",
-    "group": "holding"
-   }
-  }
- ],
- "other": [
   {
    "nse": "BANKINDIA",
-   "exchange": "NSE",
-   "when": "2026-12-24T19:48+05:30",
-   "subject": "General Updates",
-   "detail": "Bank Of India has informed the Exchange about General Updates",
-   "link": "https://nsearchives.nseindia.in/corporate/BANKINDIA2_24122026194751_SKM_36726122414200.pdf",
-   "text": "General Updates Bank Of India has informed the Exchange about General Updates",
-   "tier": "other",
-   "rule": null,
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/BANKINDIA2_24122026194751_SKM_36726122414200.pdf"
-    ]
-   ],
+   "title": "Bank of India Shuts Digital Banking After Cyberattack Fears; CSB Bank Reports Fraud!",
+   "source": "Dynamite News",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOXF5aU5RNjF5MS1LUk5RMEpLQWNwbE1EQ2ZadXZFVlpDUkcxcjJRajJCVnU5bEh2MENjM3BaMzhFaWtIT2dwbUE3QTB4TlFCWUdjdGl4Vi16elRIcVBoVTY2NUNxTnRveW11VklzR3poUUNsZldiYXo4eTVKTXRGOXg4OVRWc2ZCelV2OUx0TzZuX0tQNmZTcVdVMzE4aWdkd2o0MXkwVdIBrAFBVV95cUxNRGRIVU1YYVZkYS1hU1IwVFN0ZnRFTklYTzB1UndJTGFaT1FPbDFZVl9haU1JVHQ5NHhRTDI3bXQ3UkJvcGZmdndGS2RhRTZQTzdOcTk0TXZLMS0xLTJ4RnhFNjEzSFMwV1JBQTJaTDgzeTVJTm5jNEZZZWEtWXE0Mm1uMjZIa1FPbl9hRWQ4UFdqLWVjR0NRbzVsSjdudW05V0FHVXU2T3lmLVRE?oc=5",
+   "when": "2026-12-25T14:43+05:30",
+   "rule": "fraud|forensic|whistleblower|default|resign|steps down|quits|exit of|appoint",
+   "trusted": false,
    "stock": {
     "nse": "BANKINDIA",
     "name": "Bank of India",
@@ -138,133 +67,19 @@
    }
   },
   {
-   "nse": "UGROCAP",
-   "exchange": "NSE",
-   "when": "2026-12-24T19:20+05:30",
-   "subject": "Allotment of Securities",
-   "detail": "Ugro Capital Limited has informed the Exchange regarding allotment of 420 Commercial Papers on December 24, 2026",
-   "link": "https://nsearchives.nseindia.in/corporate/UGROCAP_24122026191951_Intimation24122026.pdf",
-   "text": "Allotment of Securities Ugro Capital Limited has informed the Exchange regarding allotment of 420 Commercial Papers on December 24, 2026",
-   "tier": "other",
-   "rule": null,
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/UGROCAP_24122026191951_Intimation24122026.pdf"
-    ]
-   ],
+   "nse": "JMFINANCIL",
+   "title": "JM Financial upgrades this Rs 2,600-cr chip and bromine play, sees 24% upside",
+   "source": "The Financial Express",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR205bUtvTGNJZFEyWjV0bXZtTTk3akp1ci00a090bnhfNU9iSWw0dXpPR2o1Ympuekd6Y2lmX3YtT3E0MHRYWnhENGJtVFhXYnAxUWJlbUJsb2JmWS02YmRiQUlOMjg1SE1QMlp5VmZPeDIwNGk2TFZBRjJTajlFaDA4c1ozNzVxQ1k5c1VPOUxzc0lBRXJHOE9rWDBoYnNDZlFycHBnWlV4ajFMMi1jNTU0NGlSbW02YWtad2FxTzPSAccBQVVfeXFMTjBMX01TV1poMjlqM0RFUUtPMjYzZHliWGlLMzI1MWFVQTRkZFJNSTBJS3otUXZwY09PT2dPTHpuSUl0Q1pPdHhSN0Z4dVhZLWh5OTlleTQ1NHNMRjk3X09UUVlBMjFpWVFTNjlzaTdpdEk2V19od2NldkpLRW9haTlNTmZrZGdYb1pZcHdlVFY3RXFBTDBLMmx6VllVRE9kbVlQbHVRbTBLc28wLVExTE43ZXhYX2xMam5sT21vb25YSmxvM0pKQQ?oc=5",
+   "when": "2026-12-25T14:21+05:30",
+   "rule": "downgrad|upgrad|rating|crisil|icra|care ratings|india ratings|moody|fitch",
+   "trusted": true,
    "stock": {
-    "nse": "UGROCAP",
-    "name": "Ugro Capital",
+    "nse": "JMFINANCIL",
+    "name": "JM Financial",
     "group": "holding"
    }
   },
-  {
-   "nse": "BIRLANU",
-   "exchange": "NSE",
-   "when": "2026-12-24T18:23+05:30",
-   "subject": "Agreements",
-   "detail": "BirlaNu Limited has informed the Exchange about Agreements",
-   "link": "https://nsearchives.nseindia.in/corporate/HIL_24122026182216_Reg30LoanAgreementBirlaNuInternational24122026signed.pdf",
-   "text": "Agreements BirlaNu Limited has informed the Exchange about Agreements",
-   "tier": "other",
-   "rule": null,
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/HIL_24122026182216_Reg30LoanAgreementBirlaNuInternational24122026signed.pdf"
-    ]
-   ],
-   "stock": {
-    "nse": "BIRLANU",
-    "name": "BirlaNu",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "ALLETEC",
-   "exchange": "NSE",
-   "when": "2026-12-24T17:33+05:30",
-   "subject": "Appointment",
-   "detail": "All E Technologies Limited has informed the Exchange regarding Appointment of M/s. Dinesh Bajaj & Co. as Internal Auditor of the company w.e.f. December 24, 2026.",
-   "link": "https://nsearchives.nseindia.in/corporate/ALLETECH_24122026173225_Alletec_Outcome_of_BM.pdf",
-   "text": "Appointment All E Technologies Limited has informed the Exchange regarding Appointment of M/s. Dinesh Bajaj & Co. as Internal Auditor of the company w.e.f. December 24, 2026.",
-   "tier": "other",
-   "rule": null,
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/ALLETECH_24122026173225_Alletec_Outcome_of_BM.pdf"
-    ]
-   ],
-   "stock": {
-    "nse": "ALLETEC",
-    "name": "All E Technologies",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "ALLETEC",
-   "exchange": "NSE",
-   "when": "2026-12-24T17:29+05:30",
-   "subject": "Appointment",
-   "detail": "All E Technologies Limited has informed the Exchange regarding Appointment of Mr Vineet Tyagi as Non- Executive Independent Director of the company w.e.f. December 24, 2026.",
-   "link": "https://nsearchives.nseindia.in/corporate/ALLETECH_24122026172842_Alletec_Outcome_of_BM.pdf",
-   "text": "Appointment All E Technologies Limited has informed the Exchange regarding Appointment of Mr Vineet Tyagi as Non- Executive Independent Director of the company w.e.f. December 24, 2026.",
-   "tier": "other",
-   "rule": null,
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/ALLETECH_24122026172842_Alletec_Outcome_of_BM.pdf"
-    ]
-   ],
-   "stock": {
-    "nse": "ALLETEC",
-    "name": "All E Technologies",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "RBA",
-   "exchange": "NSE",
-   "when": "2026-12-24T16:04+05:30",
-   "subject": "Shareholders meeting",
-   "detail": "Restaurant Brands Asia Limited has informed the Exchange regarding Notice of Postal Ballot",
-   "link": "https://nsearchives.nseindia.in/corporate/RBA_24122026160436_Finalupload.pdf",
-   "text": "Shareholders meeting Restaurant Brands Asia Limited has informed the Exchange regarding Notice of Postal Ballot",
-   "tier": "other",
-   "rule": null,
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/RBA_24122026160436_Finalupload.pdf"
-    ]
-   ],
-   "stock": {
-    "nse": "RBA",
-    "name": "Restaurant Brands Asia",
-    "group": "holding"
-   }
-  }
- ],
- "dropped": 12,
- "news": [
   {
    "nse": "SATIN",
    "title": "Satin Creditcare Eyes ₹24,000 Cr AUM and 18.5% ROE by FY28; Can Subsidiary Growth and Improving Asset Quality Drive a Re-Rating?",
@@ -308,44 +123,16 @@
    }
   },
   {
-   "nse": "ITC",
-   "title": "ITC shareholders approve final dividend, reappoint Hemant Bhargava",
+   "nse": "RBA",
+   "title": "Open offer for Restaurant Brands Asia at ₹70.39 per share",
    "source": "scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRy1jS2tHNDMyYXkwUW1HNWVPbV9CQ3R6ZE9ja1ltTjMtQ2RpT3A0QUZLdUN0WGRoSkZ4T2hIZEQzYkVhTFlWaDdfWW9XeWd6MU5DMGEwd2FwV2R6SEg0TEgwVnV4TzB6SENyRzU3WUwxY2lRMzhQM1U1UmN1am1tVGx3VUhpOVhGYTBSTkdjdkd0ckNZaDVwZTVXbTVoVW4xRGpzWXVCZHA4Vl9kSjdBbTJ0aU0?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT3pwSER0OTQ0cS1IR0VGUTJCTVRyemhXMHBMaEJMMENXNUZiN3lKT0NqcHhuWTNoZ09Cd05tb3JObzR2Q2JLODRUQmREdjZkRmZINi1qZ1ZvaWpCWGpLYjl0MjE3aE40eVhVUllkUFRrMTdBaEt6TzJZbEl2Ty1fVWZ2ek9TSzdsY1lGdG1NMC1jMF9xa1VIT2hZUW16aFJ0OGhHS3pHdTNoWmc?oc=5",
    "when": "2026-12-25T02:10+05:30",
-   "rule": "fraud|forensic|whistleblower|default|resign|steps down|quits|exit of|appoint",
+   "rule": "acqui|merger|demerger|stake sale|stake buy|block deal|bulk deal|open offer|ofs|qip|fund ?rais|preferential",
    "trusted": false,
    "stock": {
-    "nse": "ITC",
-    "name": "ITC Limited",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "JMFINANCIL",
-   "title": "JM Financial Limited Appoints Anupam Yadav As Executive Director",
-   "source": "Realty Plus Magazine",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQT2liUDJZZHIyOW9nRkRKMXVJM2owUm1jdm50d21GaDRPTlVLbnR1cVJkd1NDNzVBSVNSaVdWejRNSjR0cmN5amF5dnM2dXd2a1BKVjBVRFZ4VWdpdnlSd3FIQmFscXVEbHNMMFViSGxqNTRmbE8yc3BqTlAzVFlSOF83UG9OSWcxbjRwLTI4c2E4VmwtTzVFOS15SVBFeHhQc2trTzlNckdmaF8yVG9jalNnYUhIN0U?oc=5",
-   "when": "2026-12-24T11:23+05:30",
-   "rule": "fraud|forensic|whistleblower|default|resign|steps down|quits|exit of|appoint",
-   "trusted": false,
-   "stock": {
-    "nse": "JMFINANCIL",
-    "name": "JM Financial",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "JUBLINGREA",
-   "title": "Jubilant Ingrevia up 13% on personal care deal; expert sees re-rating scope",
-   "source": "Business Standard",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcXFvSnh3UHFTNUhYam9DeWt4cWx0SmtIZW5lM2Q0UmI5RHhyRDR0bW9RRml6UF8za0xkaHhhZ0xFc2xEaTJLY2NPX3d3X1lJNGJsZ0JUZ2NBNDB6QWM3X3ZyNVE1dHplc0VCdmtzd1RKd1ItRXN4TXpUUnUxeEhLUllCTHRrTlRBTHlCdVozV0pMWUVmVTQ0U0RqR1ZxUEhxZFI0c2tKS0FFa19QQktTQXVDOFl3Q0p3N1k1bzZTREZOOC1mbFd4c1dwX2N0UXFzbmc1RmtBa9IB3AFBVV95cUxQN2Zla25KMDlKNkMzYlRCam1RM1oyLWM3YnhvcnpJLW1PSFIwVUxJTlRDRmNXY0xoMkhyQzJsX0EydHFZbk0xa1g5M2oyeEd6S3RMOHpqZWx2XzN2LVRGQjVvN01YelZST2V5cVdHTmFtdzk3ZDFiS1RTZGlsekluZlJlZHFKckd4c01GRXl1MGtZNEVGY1QzLURuUDJqMGhoblFockZ6aTlwaUVPLWVqY0tCNWlMWXFHYldoc1E0SldDVFpvTUxLUHZjMDZHZFc2T3JMeFVuV28tVnY3?oc=5",
-   "when": "2026-12-24T09:45+05:30",
-   "rule": "downgrad|upgrad|rating|crisil|icra|care ratings|india ratings|moody|fitch",
-   "trusted": true,
-   "stock": {
-    "nse": "JUBLINGREA",
-    "name": "Jubilant Ingrevia",
+    "nse": "RBA",
+    "name": "Restaurant Brands Asia",
     "group": "holding"
    }
   }
@@ -806,8 +593,7 @@
  "diagnostics": [
   "BSE scrip list unavailable (HTTPError)",
   "BSE codes taken from bhavcopy 24 Dec",
-  "BSE announcements failed (HTTPError)",
   "BSE announcements failed (JSONDecodeError)",
-  "BSE announcements failed (ReadTimeout)"
+  "BSE announcements failed (HTTPError)"
  ]
 }
