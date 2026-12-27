@@ -1,138 +1,28 @@
 {
- "generated": "2026-12-26T13:02+05:30",
- "since": "2026-12-25T07:02+05:30",
+ "generated": "2026-12-27T13:01+05:30",
+ "since": "2026-12-26T07:01+05:30",
  "stock_count": 45,
  "health": {
-  "NSE": "ok · 3",
+  "NSE": "ok · 1",
   "BSE": "unavailable",
-  "News": "ok · 7"
+  "News": "ok · 1"
  },
- "high": [
-  {
-   "nse": "SUNTECK",
-   "exchange": "NSE",
-   "when": "2026-12-25T17:46+05:30",
-   "subject": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
-   "detail": "Sunteck Realty Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
-   "link": "https://nsearchives.nseindia.in/corporate/SUNTECK_25122026174548_SRL.pdf",
-   "text": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company Sunteck Realty Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
-   "tier": "high",
-   "rule": "fraud|forensic|whistle ?blower|litigation|arbitration award|court order|disclosure under regulation 30.*(litigation|dispute)",
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/SUNTECK_25122026174548_SRL.pdf"
-    ]
-   ],
-   "stock": {
-    "nse": "SUNTECK",
-    "name": "Sunteck Realty",
-    "group": "holding"
-   }
-  }
- ],
+ "high": [],
  "medium": [],
  "other": [],
- "dropped": 2,
+ "dropped": 1,
  "news": [
   {
-   "nse": "SUNTECK",
-   "title": "Sunteck Realty Tax Demand, Interest, And Penalty Levied Against Sunteck Realty Nullified",
-   "source": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNNTdGSThDSDBjdkpIS3RFY0JaYjZrZVNRQWdMUlNzWHlDQUU0UXZzR0xfTGt4QWktV00zc2R2TlhqZVRwZXJrM0tiVWlBWkFuMmZzUDdOYlNrT2U2U2xWU09tcWFYWHBxY2pBODZRdEJMZi1iVThsVzRtTjgtRER2Q0dtZE1fTHliZmNySTJ4bTZqWkRWeXptek5BVE5sd2p3RklwU3FHd2RrN19Gd2RPZUFtYlp5eV85QUh2M2VpU19iUEJpVkNoYnM0bHJLRjlUYkFtaGFjT3hQNmMxTkYxRExkNmJIZnJaek56ag?oc=5",
-   "when": "2026-12-25T20:50+05:30",
-   "rule": "probe|\\braid|\\bsearch(es)?\\b|\\bED\\b|enforcement directorate|sebi|\\brbi\\b|penalt|\\bfined?\\b|\\bban(s|ned)?\\b|show.?cause|nclt|insolvency",
-   "trusted": false,
-   "stock": {
-    "nse": "SUNTECK",
-    "name": "Sunteck Realty",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "BANKINDIA",
-   "title": "Bank of India Shuts Digital Banking After Cyberattack Fears; CSB Bank Reports Fraud!",
-   "source": "Dynamite News",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOXF5aU5RNjF5MS1LUk5RMEpLQWNwbE1EQ2ZadXZFVlpDUkcxcjJRajJCVnU5bEh2MENjM3BaMzhFaWtIT2dwbUE3QTB4TlFCWUdjdGl4Vi16elRIcVBoVTY2NUNxTnRveW11VklzR3poUUNsZldiYXo4eTVKTXRGOXg4OVRWc2ZCelV2OUx0TzZuX0tQNmZTcVdVMzE4aWdkd2o0MXkwVdIBrAFBVV95cUxNRGRIVU1YYVZkYS1hU1IwVFN0ZnRFTklYTzB1UndJTGFaT1FPbDFZVl9haU1JVHQ5NHhRTDI3bXQ3UkJvcGZmdndGS2RhRTZQTzdOcTk0TXZLMS0xLTJ4RnhFNjEzSFMwV1JBQTJaTDgzeTVJTm5jNEZZZWEtWXE0Mm1uMjZIa1FPbl9hRWQ4UFdqLWVjR0NRbzVsSjdudW05V0FHVXU2T3lmLVRE?oc=5",
-   "when": "2026-12-25T14:43+05:30",
-   "rule": "fraud|forensic|whistleblower|default|resign|steps down|quits|exit of|appoint",
-   "trusted": false,
-   "stock": {
-    "nse": "BANKINDIA",
-    "name": "Bank of India",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "JMFINANCIL",
-   "title": "JM Financial upgrades this Rs 2,600-cr chip and bromine play, sees 24% upside",
-   "source": "The Financial Express",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR205bUtvTGNJZFEyWjV0bXZtTTk3akp1ci00a090bnhfNU9iSWw0dXpPR2o1Ympuekd6Y2lmX3YtT3E0MHRYWnhENGJtVFhXYnAxUWJlbUJsb2JmWS02YmRiQUlOMjg1SE1QMlp5VmZPeDIwNGk2TFZBRjJTajlFaDA4c1ozNzVxQ1k5c1VPOUxzc0lBRXJHOE9rWDBoYnNDZlFycHBnWlV4ajFMMi1jNTU0NGlSbW02YWtad2FxTzPSAccBQVVfeXFMTjBMX01TV1poMjlqM0RFUUtPMjYzZHliWGlLMzI1MWFVQTRkZFJNSTBJS3otUXZwY09PT2dPTHpuSUl0Q1pPdHhSN0Z4dVhZLWh5OTlleTQ1NHNMRjk3X09UUVlBMjFpWVFTNjlzaTdpdEk2V19od2NldkpLRW9haTlNTmZrZGdYb1pZcHdlVFY3RXFBTDBLMmx6VllVRE9kbVlQbHVRbTBLc28wLVExTE43ZXhYX2xMam5sT21vb25YSmxvM0pKQQ?oc=5",
-   "when": "2026-12-25T14:21+05:30",
-   "rule": "downgrad|upgrad|rating|crisil|icra|care ratings|india ratings|moody|fitch",
+   "nse": "EQUITASBNK",
+   "title": "Tech Query: Tata Steel, Bharat Petroleum Corporation Limited (BPCL), Jaiprakash Power Ventures Limited (JPVL), Equitas Small Finance Bank (SFB) - What is the outlook? Where are these stocks headed?",
+   "source": "BusinessLine",
+   "link": "https://news.google.com/rss/articles/CBMigwNBVV95cUxPRXJfRS0zbWlpRHl3WHlXTWxtLTliNTYxOGhzalc2UmgwelNGZVV3V3FqS2VsaTl5WTNoMlhMTE1rS0VsUkh0SUJHWnNDTlU4OERZRTVSdlBVMDZtWm9ya0cwVDQtcWlINVlYZVlUWWZQcDJGdVRveGFhWEZJZHVJaFBUQ1ZnMGtzdkY4R2hCcXVTSzVvV1dwRGZBZ0M5R2VQUTlxbDFTc0lubGtublZxZFVCcDNQeVZBdzhuSDJ2VkRLb245TkFxblNVQW1YOVNSSUJZV3JHX1RPVlNJd0tJSktHWnZYQkpHUlBic3NTbXcwMXBGcEI2TlRjdWtwYWFzMXRyY1ppdWllejQyeXpMckdDaVRrMGF0NWFoZnNRd2wxVzdoTE5yaFUyLWVuOGI2dllIb213TGNQOHhwdnR2eXBwOFBOZzY0NWVMYjVCQXlwSjgwdC1BajFwMmlMQ1JlWlp2Zm1IVnBzWGVFV1hJQzNLZGVCaVFuVEtYYkNtWDFOUFHSAYoDQVVfeXFMT3JJNmthMDVYMVAxekRTZGE3dmMzbmpqZktJdGdVRk5KZnZmbGdielhhMkZWUTIwV25KcHE2ZnZZeFRqSnZUbTNkeHVWUE9Odm5MZUlXT055OXZTejlpc0NOVHB6ZEdqc1NITjZEbklpNWNUelVQaDN4OXh3RERxUzJSd3dJTFBHQzlXTzBqVDdfWHVWenFPck93VmJaZmNoV3k4bnl4VWlHT3p5X2xBSzZSM2lSNUR0OEVKUXhqTWUxNlg1VjNlR1JyMGZSV3hJdlVJSDB4R3NteHYxcTlBbWpaRVRMUzM4ZllMd01lZUppbmJHWU10VHNueTR5Qm1JbS01WV9qOFNMTU94akkyZGRSZVF6MG1JS0hjVnJFOUZKeFNSRzRQalRxMmFNUUVVMXpxdzdON2lUV3RVaXZoYkR3enEzdTFZY3ZxUHNkLXlmNENDRWZ3ZW94aUhndEVJQ0Y2Sm42VG5MOXY4OEdTXzI1aWZ6X3gxLUppUlRwb1dTREpiMWJCNGJsdw?oc=5",
+   "when": "2026-12-26T21:58+05:30",
+   "rule": "guidance|outlook|plant|capacity|expansion|shutdown|fire|strike|recall",
    "trusted": true,
    "stock": {
-    "nse": "JMFINANCIL",
-    "name": "JM Financial",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "SATIN",
-   "title": "Satin Creditcare Eyes ₹24,000 Cr AUM and 18.5% ROE by FY28; Can Subsidiary Growth and Improving Asset Quality Drive a Re-Rating?",
-   "source": "Trade Brains",
-   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOcmV2Y3gxUUZPalN4eFBhYm5TV21iR0JMa3pxc2gyOGcyZ19sNkF2b3pSRmMyRzRyZlJhUzJOUElLTkhSWUF5VDhBOE1LZVMwUExOeWhwNF9qSFlBVFJsNVpsZXpVUjhiZVN1VlFkd0Y0b2FBY0lLb1lqNDJtd0pRc09SYlJXVkt5QzF1YUFENEFLOU5CeUpFNjB6NXVvSklYb0RMam94aWQtbENVc1J5cWVwQlQwdFcxNkVwdkxpd1VKUkwzY3lEaWpta24yX0hDc3VLc01jZUUyaVhRSEtsU0VDVWZVNTVPSXpEQm5na3VoWnFKekZ2RXliaGZGZw?oc=5",
-   "when": "2026-12-25T13:00+05:30",
-   "rule": "downgrad|upgrad|rating|crisil|icra|care ratings|india ratings|moody|fitch",
-   "trusted": false,
-   "stock": {
-    "nse": "SATIN",
-    "name": "Satin Creditcare Network",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "BANKINDIA",
-   "title": "Bank of India cyber incident: What should you do if your account is hit by cyberattack? Know RBI's rules on refunds",
-   "source": "Livemint",
-   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPTElIb3JmbDBDaGZsLVdyY3dqYi1feWdTbWJfZFhRYkpoVnZGcG41R0p2b3c3SnBsU282ZllwMEZSanpmcWhFeWV0SUo5Yl9UZHl0TVlrWTJzOWc3S18zS1VfZTJ0eFFjVFFCaEk5TkZhTHgwUDlsQXI2cjhBVlVvZVVmUDZaczgwZ0dFUGdRdnIxSGxHVTFGdkRnWklRUU9YVFBEcENRVmhYQXB0QkRON01fYjh0RGI0MUdTdUZYMVVqZEhvNHpKNmkxcWY4cnJoRU1LWU5pYTdxNFJiS0JzU3ZNeU1VanBMVG9vTzN3Yk9IQ2RkMC1FMG00cFZCMWtickh4SXhJc1FxRVBv0gGSAkFVX3lxTFBPd2pZanczX2pqdUtFZ1QyUjNsSEc2TGNKNzBZUE1aRVRXYjJwY3pUMEEtTmdkaEVsUEtudHdqUDVtY0xBMDA3UDRESjc3dEpiT0tzQmJEMkhoYU1PSjQ5cmVhOEYzdTlzYTZBaTVlMy1keHplZ2k3eEpaNlV3N1NNcko1cU9aR1BUZXBhU1lJOWxoNm5JTU9SNGRESnB4Rk9zNks1d1BJbmwycEdGLU51dGI3SzQ0LW9Tc0I3NTBUWTFWcWUwMWJLa2ZwT3QteWZDTUQzWW5lbnVSaFpEWWxMeTNiN0VuT1d3WUZRaTdsUUcwUWhhei1GTzFIVVBHaHlzZGUtcldYdU5lTmVDSWY4MVE?oc=5",
-   "when": "2026-12-25T10:35+05:30",
-   "rule": "probe|\\braid|\\bsearch(es)?\\b|\\bED\\b|enforcement directorate|sebi|\\brbi\\b|penalt|\\bfined?\\b|\\bban(s|ned)?\\b|show.?cause|nclt|insolvency",
-   "trusted": true,
-   "stock": {
-    "nse": "BANKINDIA",
-    "name": "Bank of India",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "LAURUSLABS",
-   "title": "Laurus Labs stock upgraded to Buy by Jefferies at Rs 3,350 target",
-   "source": "AD HOC NEWS",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMUFfc1pfV2EtVWZza3dmTGNsTkhCNjl2dU91VmdsQVJ2aVBqOXRvUTVZWnNhVXpldS16RmJUYklReUtBTEI1SmNFVkstQVhWaV9xUFRwTGlZbS1aT1lWOUFERU5iZXJQZVVMeUpFRWhEekF4THF0bnNqQXgwQW5CbVBUZUhVTzltQWhBVzRPTDE3Y1NLaWJXblY3cFhGVTdzVzhGUEV2TmFhbDI2SDZnWVBEQk1uOHczR2lXZTdmSFRjQQ?oc=5",
-   "when": "2026-12-25T05:37+05:30",
-   "rule": "downgrad|upgrad|rating|crisil|icra|care ratings|india ratings|moody|fitch",
-   "trusted": false,
-   "stock": {
-    "nse": "LAURUSLABS",
-    "name": "Laurus Labs",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "RBA",
-   "title": "Open offer for Restaurant Brands Asia at ₹70.39 per share",
-   "source": "scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT3pwSER0OTQ0cS1IR0VGUTJCTVRyemhXMHBMaEJMMENXNUZiN3lKT0NqcHhuWTNoZ09Cd05tb3JObzR2Q2JLODRUQmREdjZkRmZINi1qZ1ZvaWpCWGpLYjl0MjE3aE40eVhVUllkUFRrMTdBaEt6TzJZbEl2Ty1fVWZ2ek9TSzdsY1lGdG1NMC1jMF9xa1VIT2hZUW16aFJ0OGhHS3pHdTNoWmc?oc=5",
-   "when": "2026-12-25T02:10+05:30",
-   "rule": "acqui|merger|demerger|stake sale|stake buy|block deal|bulk deal|open offer|ofs|qip|fund ?rais|preferential",
-   "trusted": false,
-   "stock": {
-    "nse": "RBA",
-    "name": "Restaurant Brands Asia",
+    "nse": "EQUITASBNK",
+    "name": "Equitas Small Finance Bank",
     "group": "holding"
    }
   }
@@ -594,6 +484,7 @@
   "BSE scrip list unavailable (HTTPError)",
   "BSE codes taken from bhavcopy 24 Dec",
   "BSE announcements failed (JSONDecodeError)",
-  "BSE announcements failed (HTTPError)"
+  "BSE announcements failed (HTTPError)",
+  "Google News: 1 of 54 searches failed, 20 empty (HTTPError 522)"
  ]
 }
