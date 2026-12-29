@@ -1,13 +1,63 @@
 {
- "generated": "2026-12-28T14:00+05:30",
- "since": "2026-12-27T08:00+05:30",
+ "generated": "2026-12-29T14:07+05:30",
+ "since": "2026-12-28T08:07+05:30",
  "stock_count": 45,
  "health": {
-  "NSE": "ok · 7",
+  "NSE": "ok · 30",
   "BSE": "unavailable",
-  "News": "ok · 2"
+  "News": "ok · 6"
  },
  "high": [
+  {
+   "nse": "VOGL",
+   "exchange": "NSE",
+   "when": "2026-12-28T19:34+05:30",
+   "subject": "Resignation of Director/KMP/SMP",
+   "detail": "Vedanta Oil and Gas Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+   "link": "https://nsearchives.nseindia.in/corporate/VOGL_ROID_106403_KMP_Doc.zip",
+   "text": "Resignation of Director/KMP/SMP Vedanta Oil and Gas Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+   "tier": "high",
+   "rule": "resignation|cessation|appointment of .{0,60}(\\bmd\\b|\\bceo\\b|\\bcfo\\b|managing director|chief executive|chief financial|whole[- ]time)",
+   "exchange_set": [
+    "NSE"
+   ],
+   "links": [
+    [
+     "NSE",
+     "https://nsearchives.nseindia.in/corporate/VOGL_ROID_106403_KMP_Doc.zip"
+    ]
+   ],
+   "stock": {
+    "nse": "VOGL",
+    "name": "Vedanta Oil and Gas",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "VOGL",
+   "exchange": "NSE",
+   "when": "2026-12-28T19:08+05:30",
+   "subject": "Resignation",
+   "detail": "Vedanta Oil and Gas Limited has informed the Exchange regarding Resignation of Mr Arpit Mundra as Chief Financial Officer of the company w.e.f. December 28, 2026.",
+   "link": "https://nsearchives.nseindia.in/corporate/VOGL1_28122026190641_FinalSE.pdf",
+   "text": "Resignation Vedanta Oil and Gas Limited has informed the Exchange regarding Resignation of Mr Arpit Mundra as Chief Financial Officer of the company w.e.f. December 28, 2026.",
+   "tier": "high",
+   "rule": "resignation|cessation|appointment of .{0,60}(\\bmd\\b|\\bceo\\b|\\bcfo\\b|managing director|chief executive|chief financial|whole[- ]time)",
+   "exchange_set": [
+    "NSE"
+   ],
+   "links": [
+    [
+     "NSE",
+     "https://nsearchives.nseindia.in/corporate/VOGL1_28122026190641_FinalSE.pdf"
+    ]
+   ],
+   "stock": {
+    "nse": "VOGL",
+    "name": "Vedanta Oil and Gas",
+    "group": "holding"
+   }
+  },
   {
    "nse": "EQUITASBNK",
    "exchange": "NSE",
@@ -36,6 +86,56 @@
  ],
  "medium": [
   {
+   "nse": "UGROCAP",
+   "exchange": "NSE",
+   "when": "2026-12-29T12:28+05:30",
+   "subject": "Press Release",
+   "detail": "Ugro Capital Limited has informed the Exchange regarding a press release dated December 29, 2026, titled \"UGRO Capital and The Policy Exchange launch CLIP to help families revive lapsed life insurance policies\".",
+   "link": "https://nsearchives.nseindia.in/corporate/UGROCAP_29122026122701_PressRelease.pdf",
+   "text": "Press Release Ugro Capital Limited has informed the Exchange regarding a press release dated December 29, 2026, titled \"UGRO Capital and The Policy Exchange launch CLIP to help families revive lapsed life insurance policies\".",
+   "tier": "medium",
+   "rule": "press release|media release",
+   "exchange_set": [
+    "NSE"
+   ],
+   "links": [
+    [
+     "NSE",
+     "https://nsearchives.nseindia.in/corporate/UGROCAP_29122026122701_PressRelease.pdf"
+    ]
+   ],
+   "stock": {
+    "nse": "UGROCAP",
+    "name": "Ugro Capital",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "TEJASNET",
+   "exchange": "NSE",
+   "when": "2026-12-28T15:09+05:30",
+   "subject": "Press Release",
+   "detail": "Tejas Networks Limited has informed the Exchange regarding a press release dated December 28, 2026, titled \"Tejas Networks and Pratap Technocrats (PTPL) partner to deliver three BharatNet Phase III router packages.\".",
+   "link": "https://nsearchives.nseindia.in/corporate/TEJAS2000_28122026150842_Tejas_Networks_and_Pratap_Technocrats__PTPL_.pdf",
+   "text": "Press Release Tejas Networks Limited has informed the Exchange regarding a press release dated December 28, 2026, titled \"Tejas Networks and Pratap Technocrats (PTPL) partner to deliver three BharatNet Phase III router packages.\".",
+   "tier": "medium",
+   "rule": "press release|media release",
+   "exchange_set": [
+    "NSE"
+   ],
+   "links": [
+    [
+     "NSE",
+     "https://nsearchives.nseindia.in/corporate/TEJAS2000_28122026150842_Tejas_Networks_and_Pratap_Technocrats__PTPL_.pdf"
+    ]
+   ],
+   "stock": {
+    "nse": "TEJASNET",
+    "name": "Tejas Networks",
+    "group": "holding"
+   }
+  },
+  {
    "nse": "SATIN",
    "exchange": "NSE",
    "when": "2026-12-28T11:26+05:30",
@@ -63,6 +163,56 @@
  ],
  "other": [
   {
+   "nse": "UGROCAP",
+   "exchange": "NSE",
+   "when": "2026-12-28T19:37+05:30",
+   "subject": "Allotment of Securities",
+   "detail": "Ugro Capital Limited has informed the Exchange regarding allotment of 10809 equity shares pursuant to Conversion of CCD at its meeting held on December 28, 2026",
+   "link": "https://nsearchives.nseindia.in/corporate/UGROCAP_28122026193641_DisclosureunderReg30_AllotmentofSecurities281226.pdf",
+   "text": "Allotment of Securities Ugro Capital Limited has informed the Exchange regarding allotment of 10809 equity shares pursuant to Conversion of CCD at its meeting held on December 28, 2026",
+   "tier": "other",
+   "rule": null,
+   "exchange_set": [
+    "NSE"
+   ],
+   "links": [
+    [
+     "NSE",
+     "https://nsearchives.nseindia.in/corporate/UGROCAP_28122026193641_DisclosureunderReg30_AllotmentofSecurities281226.pdf"
+    ]
+   ],
+   "stock": {
+    "nse": "UGROCAP",
+    "name": "Ugro Capital",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "ALLETEC",
+   "exchange": "NSE",
+   "when": "2026-12-28T17:57+05:30",
+   "subject": "Shareholders meeting",
+   "detail": "All E Technologies Limited has informed the Exchange regarding Notice of Postal Ballot",
+   "link": "https://nsearchives.nseindia.in/corporate/ALLETECH_28122026175704_Alletec_Postal_Ballot_Notice.pdf",
+   "text": "Shareholders meeting All E Technologies Limited has informed the Exchange regarding Notice of Postal Ballot",
+   "tier": "other",
+   "rule": null,
+   "exchange_set": [
+    "NSE"
+   ],
+   "links": [
+    [
+     "NSE",
+     "https://nsearchives.nseindia.in/corporate/ALLETECH_28122026175704_Alletec_Postal_Ballot_Notice.pdf"
+    ]
+   ],
+   "stock": {
+    "nse": "ALLETEC",
+    "name": "All E Technologies",
+    "group": "holding"
+   }
+  },
+  {
    "nse": "NORTHARC",
    "exchange": "NSE",
    "when": "2026-12-28T12:48+05:30",
@@ -88,33 +238,89 @@
    }
   }
  ],
- "dropped": 4,
+ "dropped": 21,
  "news": [
   {
-   "nse": "COHANCE",
-   "title": "Cohance Lifesciences: From Expansion Troubles to a Turnaround",
-   "source": "Smartkarma",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ1Qzbkg4QW1wZ19WUFdkbjRsaUp0NkZidzk1Rnc3SzVpb0lDdUs0dWdjVmgyMTh6M1VNaF9VUzM2eDl6eWNzckNZN0NKWVlYdTZDTVg4T2R2b3plZnRqbmhQdEcyTEN1WTAtak9wNkRmd3QwS0lBUHVOajZTYm9RS1M2cVZRREh3Z2N5TXFtVWM4UXd2TW16cndMUzE?oc=5",
-   "when": "2026-12-27T13:44+05:30",
-   "rule": "guidance|outlook|plant|capacity|expansion|shutdown|fire|strike|recall",
+   "nse": "VOGL",
+   "title": "Vedanta Oil and Gas shares recover after hitting record low as CFO Arpit Mundra resigns",
+   "source": "Upstox",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQUUo0RnJYdWlSNTh5dWlkT1UtVGdxUUFYaENBcFdlZmdYVnJBdGx3OTdJTGo0R211VlVaSVV3c2R1dHlrNzJMN1RERFZIbzNaZTg1YTJDUGdPQzg1RGZwZExZeURZYU5xQUhnQUlBY0FJWW5NNzRJcXliZllJLTdBVmt5VU9Ycmg1SUM4dTFMa3h4ZnpaSWNqaXpjZ3pHeEs2M0x3Q1Q1MkdtcERGa1lvdmZsSVh5RGJjMHhuOFROS2JzcS1mcXZJVkhnSG9rMlJkb29CT2RKLXR0VW9k?oc=5",
+   "when": "2026-12-29T11:26+05:30",
+   "rule": "fraud|forensic|whistleblower|default|resign|steps down|quits|exit of|appoint",
    "trusted": false,
    "stock": {
-    "nse": "COHANCE",
-    "name": "Cohance Lifesciences",
+    "nse": "VOGL",
+    "name": "Vedanta Oil and Gas",
     "group": "holding"
    }
   },
   {
-   "nse": "UJJIVANSFB",
-   "title": "Ujjivan Small Finance Bank raises FY27 ROA guidance to 1.8%-2.0% on lower credit costs",
+   "nse": "VOGL",
+   "title": "Chief Financial Officer of Vedanta Oil and Gas steps down - Who is Arpit Mundra, and why did he resign?",
+   "source": "Livemint",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOb29PVUU4QTkzRGxvMzVQSFlGellhNEh1NEdHQ2dnWjJHamVsd21DY2hjdFpJaENMWjI2UzJURVBHdmp3anBjS2UyeDNCbGxrN0RJQmI4QmszTnBvamZYdmV6TUdKeVgtRWlBZTdKMHcxS1FTdU5JVS04SVdkMW9UbzJybUl5aFh5Q3N6cDB4N2J0cmlhMXNXRmtjZ282cEM5WjFSNWF2bU1EUldpRWRrdjBlSFlHQW84enpkaUZ3Y0IwYXU2RGtUUUJEMnJYcWw2cmJoMlZQaTZKNEp0VERiU0ZMUDNfS0wtSGdBb3BrbEJTZ2_SAfgBQVVfeXFMTVhxYUJoUmZ1WDN5QUJ2TzYzU2ZRdU9BZG5jTE93Z0FGSEljRGRNZU9sTXRTdTZaMk9UaGNUc3JWOEhnY2t4WDB6cGNsUWJtd1p6UzM0Qk9BeXVuZC1HZUY3T0pVRk1aVWw5TGl5cVRNek9nTllRVE44VUo5am9ZYkgwMG8tZGFleDF2NmJ6b1ZWM2NZMlR4S0lyMzhqOGJkWHpYdUdKejlvcTRJMDFXaGlHSVBWcVhhcTZmYWozbU5lRThoZWxUekFrQWo0cnQtS3BFRDhkLXNYUWhqR0hTaEQtc05aLWN4VG53MmI0QTN4VXF5Qnl5RmI?oc=5",
+   "when": "2026-12-29T10:03+05:30",
+   "rule": "fraud|forensic|whistleblower|default|resign|steps down|quits|exit of|appoint",
+   "trusted": true,
+   "stock": {
+    "nse": "VOGL",
+    "name": "Vedanta Oil and Gas",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "POWERGRID",
+   "title": "India's SPML Infra gains after $57 million order from Power Grid Corporation",
+   "source": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOVjVrbzFqRm9KcS1VMThXRHVyWk5KSFpSdkE3VG9JUmpnNTUzc004NmRtQXRfaXYwdllqNDB0UEZKQnEwT01mSjVXVlRLMFlXVDZrRkNxSS1rX2RZd2FtSDgtRUdtM3RGa2NCaExnYU5qeEFvM2Q3WHF4R2hWUm93VXVIX1FiZk85YS0zV19mdEU2UUx1WmdINUVVN0VrZWU4N1NscERZQ2RKWVd2aExhV1B1dGdvaFdpbTB6ZUhqZUpiVURuTXY4VXZFVEdNYWt5UEc3bGUzUFYwNkNyRVE?oc=5",
+   "when": "2026-12-29T09:51+05:30",
+   "rule": "order (win|worth|from)|bags|wins .*order|contract worth|letter of award",
+   "trusted": false,
+   "stock": {
+    "nse": "POWERGRID",
+    "name": "Power Grid Corporation of India",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "SUNTECK",
+   "title": "Sunteck Realty Ltd Upgraded to Hold as Technicals Improve Amid Mixed Financials",
+   "source": "MarketsMojo",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeXZEV0oxRFdKdUh1Z3c1SkRZSTIwMmkwTXFzMTlUMXJzbkc0dDh2S2lYN1VTMTVOSlpnSEgxb2daNzRSUGRXVDl6TUpwRkJyaldJRmJFQWkxSm13Y1c1UjVQUnZJVk9SbmRiUjBIQzBEUWdXVGNubWl2Zi1uLWpIYlRyZDhyV3pkZ0lCeUQzaEF5bWczNGRXTUk0aVhxU0FzU2tLNGtUdUt0YVkwTS1meXdvUzF1ZUZEcERCX1hLb3N3NXVvR0RkWHZOMC1rbXVheHg0Tm5ENmU?oc=5",
+   "when": "2026-12-29T08:34+05:30",
+   "rule": "downgrad|upgrad|rating|crisil|icra|care ratings|india ratings|moody|fitch",
+   "trusted": false,
+   "stock": {
+    "nse": "SUNTECK",
+    "name": "Sunteck Realty",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "ITC",
+   "title": "ITC shareholders approve final dividend, reappoint Hemant Bhargava",
    "source": "scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPai1ER21Ec3dXblRiM3JSQ2xUa2E0Y2ZXU0tKNjJDbmZFdlF4R0NVY0J2b0tXeVRNU0xPN004MVJLZGxyTjFMYzZITEJ3ZWxTemJmcWFKMk0wU0xXcC00cmYyU3h6Mk8xWk9ZMURyX1VDRXEzZTRpUjF2MFdlZnpyMFhvZElDa18yTGM5YVhrYmxCVkkzUFZKLXNRcF90QkNfU0k4QW1GbGZ2YjE2SzFSSGdGZGxFUkFwVGt5czR3?oc=5",
-   "when": "2026-12-27T13:39+05:30",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRy1jS2tHNDMyYXkwUW1HNWVPbV9CQ3R6ZE9ja1ltTjMtQ2RpT3A0QUZLdUN0WGRoSkZ4T2hIZEQzYkVhTFlWaDdfWW9XeWd6MU5DMGEwd2FwV2R6SEg0TEgwVnV4TzB6SENyRzU3WUwxY2lRMzhQM1U1UmN1am1tVGx3VUhpOVhGYTBSTkdjdkd0ckNZaDVwZTVXbTVoVW4xRGpzWXVCZHA4Vl9kSjdBbTJ0aU0?oc=5",
+   "when": "2026-12-29T04:08+05:30",
+   "rule": "fraud|forensic|whistleblower|default|resign|steps down|quits|exit of|appoint",
+   "trusted": false,
+   "stock": {
+    "nse": "ITC",
+    "name": "ITC Limited",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "BANKINDIA",
+   "title": "Bank of India Cyber Attack Triggers Temporary Digital Banking Shutdown; Retail and Corporate Online Services Suspended",
+   "source": "Kotak Neo",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQRExzR1F3SERoTklBLUk1VGptM2dyT1ZXdlowMUNqQTJ6OWVsZjZyMGhObUhyU3J2VmktbjV2YW1NcTE5bFVIU3J6cTF3M2FIanlvSFhEUWRtZmN3Q2xzbzhVcEdBa0ZfNFdqM2txejM5dkN5VURoaU8teVlzdHpzeGxqMHdPSzB4SHpPYkgzR3dqbHQ3b0xiSG14Vm5uLVRweWFDRDVKNzN3VWs3YUI3cXdyUmx2NzV4M3lXZ25GdTV4U2tQemN4VEpMeDZGUHYybW4yekNhckRjZ1Nsd2dmZm4tNk5hOVFuR0p5RV9DNF9qWFJZdFE?oc=5",
+   "when": "2026-12-28T11:43+05:30",
    "rule": "guidance|outlook|plant|capacity|expansion|shutdown|fire|strike|recall",
    "trusted": false,
    "stock": {
-    "nse": "UJJIVANSFB",
-    "name": "Ujjivan Small Finance Bank",
+    "nse": "BANKINDIA",
+    "name": "Bank of India",
     "group": "holding"
    }
   }
@@ -574,8 +780,9 @@
  "backtest_days": null,
  "diagnostics": [
   "BSE scrip list unavailable (HTTPError)",
-  "BSE codes taken from bhavcopy 24 Dec",
+  "BSE codes taken from bhavcopy 28 Dec",
   "BSE announcements failed (HTTPError)",
-  "BSE announcements failed (JSONDecodeError)"
+  "BSE announcements failed (ReadTimeout)",
+  "Google News: 4 of 54 searches failed, 9 empty (HTTPError 408, HTTPError 522, ReadTimeout)"
  ]
 }
