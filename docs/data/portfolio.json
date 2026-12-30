@@ -1,85 +1,35 @@
 {
- "generated": "2026-12-29T14:07+05:30",
- "since": "2026-12-28T08:07+05:30",
+ "generated": "2026-12-30T13:41+05:30",
+ "since": "2026-12-29T07:41+05:30",
  "stock_count": 45,
  "health": {
-  "NSE": "ok · 30",
+  "NSE": "ok · 14",
   "BSE": "unavailable",
-  "News": "ok · 6"
+  "News": "unavailable"
  },
  "high": [
   {
-   "nse": "VOGL",
+   "nse": "PARAGMILK",
    "exchange": "NSE",
-   "when": "2026-12-28T19:34+05:30",
-   "subject": "Resignation of Director/KMP/SMP",
-   "detail": "Vedanta Oil and Gas Limited has informed the Exchange about Resignation of Director/KMP/SMP",
-   "link": "https://nsearchives.nseindia.in/corporate/VOGL_ROID_106403_KMP_Doc.zip",
-   "text": "Resignation of Director/KMP/SMP Vedanta Oil and Gas Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+   "when": "2026-12-29T20:59+05:30",
+   "subject": "Credit Rating",
+   "detail": "Parag Milk Foods Limited has informed the Exchange about Credit Rating",
+   "link": "https://nsearchives.nseindia.in/corporate/PARAGMILK_29122026205459_Intimation_2.pdf",
+   "text": "Credit Rating Parag Milk Foods Limited has informed the Exchange about Credit Rating",
    "tier": "high",
-   "rule": "resignation|cessation|appointment of .{0,60}(\\bmd\\b|\\bceo\\b|\\bcfo\\b|managing director|chief executive|chief financial|whole[- ]time)",
+   "rule": "credit rating|rating (action|revis|downgrad|upgrad|reaffirm)",
    "exchange_set": [
     "NSE"
    ],
    "links": [
     [
      "NSE",
-     "https://nsearchives.nseindia.in/corporate/VOGL_ROID_106403_KMP_Doc.zip"
+     "https://nsearchives.nseindia.in/corporate/PARAGMILK_29122026205459_Intimation_2.pdf"
     ]
    ],
    "stock": {
-    "nse": "VOGL",
-    "name": "Vedanta Oil and Gas",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "VOGL",
-   "exchange": "NSE",
-   "when": "2026-12-28T19:08+05:30",
-   "subject": "Resignation",
-   "detail": "Vedanta Oil and Gas Limited has informed the Exchange regarding Resignation of Mr Arpit Mundra as Chief Financial Officer of the company w.e.f. December 28, 2026.",
-   "link": "https://nsearchives.nseindia.in/corporate/VOGL1_28122026190641_FinalSE.pdf",
-   "text": "Resignation Vedanta Oil and Gas Limited has informed the Exchange regarding Resignation of Mr Arpit Mundra as Chief Financial Officer of the company w.e.f. December 28, 2026.",
-   "tier": "high",
-   "rule": "resignation|cessation|appointment of .{0,60}(\\bmd\\b|\\bceo\\b|\\bcfo\\b|managing director|chief executive|chief financial|whole[- ]time)",
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/VOGL1_28122026190641_FinalSE.pdf"
-    ]
-   ],
-   "stock": {
-    "nse": "VOGL",
-    "name": "Vedanta Oil and Gas",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "EQUITASBNK",
-   "exchange": "NSE",
-   "when": "2026-12-28T10:39+05:30",
-   "subject": "Press Release",
-   "detail": "Equitas Small Finance Bank Limited has informed the Exchanges regarding a press release dated December 28, 2026, titled \"Equitas Small Finance Bank Limited Secures $50 Million lending from International Finance Corporation under RBI s OFCB framework\".",
-   "link": "https://nsearchives.nseindia.in/corporate/EQUITASBNK_28122026103859_Pressreleasefinal.pdf",
-   "text": "Press Release Equitas Small Finance Bank Limited has informed the Exchanges regarding a press release dated December 28, 2026, titled \"Equitas Small Finance Bank Limited Secures $50 Million lending from International Finance Corporation under RBI s OFCB framework\".",
-   "tier": "high",
-   "rule": "rbi|reserve bank|sebi order|show cause|penalty|adjudicat|cerc|cert-?in",
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/EQUITASBNK_28122026103859_Pressreleasefinal.pdf"
-    ]
-   ],
-   "stock": {
-    "nse": "EQUITASBNK",
-    "name": "Equitas Small Finance Bank",
+    "nse": "PARAGMILK",
+    "name": "Parag Milk Foods",
     "group": "holding"
    }
   }
@@ -109,67 +59,17 @@
     "name": "Ugro Capital",
     "group": "holding"
    }
-  },
-  {
-   "nse": "TEJASNET",
-   "exchange": "NSE",
-   "when": "2026-12-28T15:09+05:30",
-   "subject": "Press Release",
-   "detail": "Tejas Networks Limited has informed the Exchange regarding a press release dated December 28, 2026, titled \"Tejas Networks and Pratap Technocrats (PTPL) partner to deliver three BharatNet Phase III router packages.\".",
-   "link": "https://nsearchives.nseindia.in/corporate/TEJAS2000_28122026150842_Tejas_Networks_and_Pratap_Technocrats__PTPL_.pdf",
-   "text": "Press Release Tejas Networks Limited has informed the Exchange regarding a press release dated December 28, 2026, titled \"Tejas Networks and Pratap Technocrats (PTPL) partner to deliver three BharatNet Phase III router packages.\".",
-   "tier": "medium",
-   "rule": "press release|media release",
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/TEJAS2000_28122026150842_Tejas_Networks_and_Pratap_Technocrats__PTPL_.pdf"
-    ]
-   ],
-   "stock": {
-    "nse": "TEJASNET",
-    "name": "Tejas Networks",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "SATIN",
-   "exchange": "NSE",
-   "when": "2026-12-28T11:26+05:30",
-   "subject": "Press Release",
-   "detail": "Satin Creditcare Network Limited has informed the Exchange regarding a press release dated December 28, 2026, titled \"Announcement under Regulation 30 of SEBI (LODR) Regulations, 2015 - Press Release\".",
-   "link": "https://nsearchives.nseindia.in/corporate/SATIN_28122026112525_SCNL_Press_Release.pdf",
-   "text": "Press Release Satin Creditcare Network Limited has informed the Exchange regarding a press release dated December 28, 2026, titled \"Announcement under Regulation 30 of SEBI (LODR) Regulations, 2015 - Press Release\".",
-   "tier": "medium",
-   "rule": "press release|media release",
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/SATIN_28122026112525_SCNL_Press_Release.pdf"
-    ]
-   ],
-   "stock": {
-    "nse": "SATIN",
-    "name": "Satin Creditcare Network",
-    "group": "holding"
-   }
   }
  ],
  "other": [
   {
-   "nse": "UGROCAP",
+   "nse": "JUBLINGREA",
    "exchange": "NSE",
-   "when": "2026-12-28T19:37+05:30",
-   "subject": "Allotment of Securities",
-   "detail": "Ugro Capital Limited has informed the Exchange regarding allotment of 10809 equity shares pursuant to Conversion of CCD at its meeting held on December 28, 2026",
-   "link": "https://nsearchives.nseindia.in/corporate/UGROCAP_28122026193641_DisclosureunderReg30_AllotmentofSecurities281226.pdf",
-   "text": "Allotment of Securities Ugro Capital Limited has informed the Exchange regarding allotment of 10809 equity shares pursuant to Conversion of CCD at its meeting held on December 28, 2026",
+   "when": "2026-12-29T21:22+05:30",
+   "subject": "Updates",
+   "detail": "Jubilant Ingrevia Limited has informed the Exchange regarding 'Certificate under Chapter XVII of SEBI Master Circular for issue and listing of Non-convertible Securities, Securitised Debt Instruments, Security Receipts, Municipal Debt Securities and Commercial Paper dated October 15, 2025'.",
+   "link": "https://nsearchives.nseindia.in/corporate/JUBLINGREA_29122026212154_Certificate_as_per_master_circular.pdf",
+   "text": "Updates Jubilant Ingrevia Limited has informed the Exchange regarding 'Certificate under Chapter XVII of SEBI Master Circular for issue and listing of Non-convertible Securities, Securitised Debt Instruments, Security Receipts, Municipal Debt Securities and Commercial Paper dated October 15, 2025'.",
    "tier": "other",
    "rule": null,
    "exchange_set": [
@@ -178,23 +78,23 @@
    "links": [
     [
      "NSE",
-     "https://nsearchives.nseindia.in/corporate/UGROCAP_28122026193641_DisclosureunderReg30_AllotmentofSecurities281226.pdf"
+     "https://nsearchives.nseindia.in/corporate/JUBLINGREA_29122026212154_Certificate_as_per_master_circular.pdf"
     ]
    ],
    "stock": {
-    "nse": "UGROCAP",
-    "name": "Ugro Capital",
+    "nse": "JUBLINGREA",
+    "name": "Jubilant Ingrevia",
     "group": "holding"
    }
   },
   {
-   "nse": "ALLETEC",
+   "nse": "JUBLINGREA",
    "exchange": "NSE",
-   "when": "2026-12-28T17:57+05:30",
-   "subject": "Shareholders meeting",
-   "detail": "All E Technologies Limited has informed the Exchange regarding Notice of Postal Ballot",
-   "link": "https://nsearchives.nseindia.in/corporate/ALLETECH_28122026175704_Alletec_Postal_Ballot_Notice.pdf",
-   "text": "Shareholders meeting All E Technologies Limited has informed the Exchange regarding Notice of Postal Ballot",
+   "when": "2026-12-29T21:10+05:30",
+   "subject": "General Updates",
+   "detail": "Jubilant Ingrevia Limited has informed the Exchange about Redemption of Commercial Paper of Rs. 100 Crores (ISIN- INE0BY014441)",
+   "link": "https://nsearchives.nseindia.in/corporate/JUBLINGREA_29122026211039_RedemptionofCommercialPaper29122026.pdf",
+   "text": "General Updates Jubilant Ingrevia Limited has informed the Exchange about Redemption of Commercial Paper of Rs. 100 Crores (ISIN- INE0BY014441)",
    "tier": "other",
    "rule": null,
    "exchange_set": [
@@ -203,23 +103,23 @@
    "links": [
     [
      "NSE",
-     "https://nsearchives.nseindia.in/corporate/ALLETECH_28122026175704_Alletec_Postal_Ballot_Notice.pdf"
+     "https://nsearchives.nseindia.in/corporate/JUBLINGREA_29122026211039_RedemptionofCommercialPaper29122026.pdf"
     ]
    ],
    "stock": {
-    "nse": "ALLETEC",
-    "name": "All E Technologies",
+    "nse": "JUBLINGREA",
+    "name": "Jubilant Ingrevia",
     "group": "holding"
    }
   },
   {
-   "nse": "NORTHARC",
+   "nse": "CDSL",
    "exchange": "NSE",
-   "when": "2026-12-28T12:48+05:30",
-   "subject": "Shareholders meeting",
-   "detail": "Northern Arc Capital Limited has informed the Exchange regarding Notice of Postal Ballot",
-   "link": "https://nsearchives.nseindia.in/corporate/NACL2020_28122026124746_NACL_Coveringletter_Postalballot_Notice_sd.pdf",
-   "text": "Shareholders meeting Northern Arc Capital Limited has informed the Exchange regarding Notice of Postal Ballot",
+   "when": "2026-12-29T18:22+05:30",
+   "subject": "Action(s) taken or orders passed",
+   "detail": "CDSL has informed the Exchange about Action(s) taken or orders passed by the Goods and Services Tax ( GST ) department, Maharashtra.",
+   "link": "https://nsearchives.nseindia.in/corporate/CDSL_29122026180725_IntimationofPenalty29122026_SD.pdf",
+   "text": "Action(s) taken or orders passed CDSL has informed the Exchange about Action(s) taken or orders passed by the Goods and Services Tax ( GST ) department, Maharashtra.",
    "tier": "other",
    "rule": null,
    "exchange_set": [
@@ -228,103 +128,18 @@
    "links": [
     [
      "NSE",
-     "https://nsearchives.nseindia.in/corporate/NACL2020_28122026124746_NACL_Coveringletter_Postalballot_Notice_sd.pdf"
+     "https://nsearchives.nseindia.in/corporate/CDSL_29122026180725_IntimationofPenalty29122026_SD.pdf"
     ]
    ],
    "stock": {
-    "nse": "NORTHARC",
-    "name": "Northern Arc Capital",
+    "nse": "CDSL",
+    "name": "Central Depository Services",
     "group": "holding"
    }
   }
  ],
- "dropped": 21,
- "news": [
-  {
-   "nse": "VOGL",
-   "title": "Vedanta Oil and Gas shares recover after hitting record low as CFO Arpit Mundra resigns",
-   "source": "Upstox",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQUUo0RnJYdWlSNTh5dWlkT1UtVGdxUUFYaENBcFdlZmdYVnJBdGx3OTdJTGo0R211VlVaSVV3c2R1dHlrNzJMN1RERFZIbzNaZTg1YTJDUGdPQzg1RGZwZExZeURZYU5xQUhnQUlBY0FJWW5NNzRJcXliZllJLTdBVmt5VU9Ycmg1SUM4dTFMa3h4ZnpaSWNqaXpjZ3pHeEs2M0x3Q1Q1MkdtcERGa1lvdmZsSVh5RGJjMHhuOFROS2JzcS1mcXZJVkhnSG9rMlJkb29CT2RKLXR0VW9k?oc=5",
-   "when": "2026-12-29T11:26+05:30",
-   "rule": "fraud|forensic|whistleblower|default|resign|steps down|quits|exit of|appoint",
-   "trusted": false,
-   "stock": {
-    "nse": "VOGL",
-    "name": "Vedanta Oil and Gas",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "VOGL",
-   "title": "Chief Financial Officer of Vedanta Oil and Gas steps down - Who is Arpit Mundra, and why did he resign?",
-   "source": "Livemint",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOb29PVUU4QTkzRGxvMzVQSFlGellhNEh1NEdHQ2dnWjJHamVsd21DY2hjdFpJaENMWjI2UzJURVBHdmp3anBjS2UyeDNCbGxrN0RJQmI4QmszTnBvamZYdmV6TUdKeVgtRWlBZTdKMHcxS1FTdU5JVS04SVdkMW9UbzJybUl5aFh5Q3N6cDB4N2J0cmlhMXNXRmtjZ282cEM5WjFSNWF2bU1EUldpRWRrdjBlSFlHQW84enpkaUZ3Y0IwYXU2RGtUUUJEMnJYcWw2cmJoMlZQaTZKNEp0VERiU0ZMUDNfS0wtSGdBb3BrbEJTZ2_SAfgBQVVfeXFMTVhxYUJoUmZ1WDN5QUJ2TzYzU2ZRdU9BZG5jTE93Z0FGSEljRGRNZU9sTXRTdTZaMk9UaGNUc3JWOEhnY2t4WDB6cGNsUWJtd1p6UzM0Qk9BeXVuZC1HZUY3T0pVRk1aVWw5TGl5cVRNek9nTllRVE44VUo5am9ZYkgwMG8tZGFleDF2NmJ6b1ZWM2NZMlR4S0lyMzhqOGJkWHpYdUdKejlvcTRJMDFXaGlHSVBWcVhhcTZmYWozbU5lRThoZWxUekFrQWo0cnQtS3BFRDhkLXNYUWhqR0hTaEQtc05aLWN4VG53MmI0QTN4VXF5Qnl5RmI?oc=5",
-   "when": "2026-12-29T10:03+05:30",
-   "rule": "fraud|forensic|whistleblower|default|resign|steps down|quits|exit of|appoint",
-   "trusted": true,
-   "stock": {
-    "nse": "VOGL",
-    "name": "Vedanta Oil and Gas",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "POWERGRID",
-   "title": "India's SPML Infra gains after $57 million order from Power Grid Corporation",
-   "source": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOVjVrbzFqRm9KcS1VMThXRHVyWk5KSFpSdkE3VG9JUmpnNTUzc004NmRtQXRfaXYwdllqNDB0UEZKQnEwT01mSjVXVlRLMFlXVDZrRkNxSS1rX2RZd2FtSDgtRUdtM3RGa2NCaExnYU5qeEFvM2Q3WHF4R2hWUm93VXVIX1FiZk85YS0zV19mdEU2UUx1WmdINUVVN0VrZWU4N1NscERZQ2RKWVd2aExhV1B1dGdvaFdpbTB6ZUhqZUpiVURuTXY4VXZFVEdNYWt5UEc3bGUzUFYwNkNyRVE?oc=5",
-   "when": "2026-12-29T09:51+05:30",
-   "rule": "order (win|worth|from)|bags|wins .*order|contract worth|letter of award",
-   "trusted": false,
-   "stock": {
-    "nse": "POWERGRID",
-    "name": "Power Grid Corporation of India",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "SUNTECK",
-   "title": "Sunteck Realty Ltd Upgraded to Hold as Technicals Improve Amid Mixed Financials",
-   "source": "MarketsMojo",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeXZEV0oxRFdKdUh1Z3c1SkRZSTIwMmkwTXFzMTlUMXJzbkc0dDh2S2lYN1VTMTVOSlpnSEgxb2daNzRSUGRXVDl6TUpwRkJyaldJRmJFQWkxSm13Y1c1UjVQUnZJVk9SbmRiUjBIQzBEUWdXVGNubWl2Zi1uLWpIYlRyZDhyV3pkZ0lCeUQzaEF5bWczNGRXTUk0aVhxU0FzU2tLNGtUdUt0YVkwTS1meXdvUzF1ZUZEcERCX1hLb3N3NXVvR0RkWHZOMC1rbXVheHg0Tm5ENmU?oc=5",
-   "when": "2026-12-29T08:34+05:30",
-   "rule": "downgrad|upgrad|rating|crisil|icra|care ratings|india ratings|moody|fitch",
-   "trusted": false,
-   "stock": {
-    "nse": "SUNTECK",
-    "name": "Sunteck Realty",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "ITC",
-   "title": "ITC shareholders approve final dividend, reappoint Hemant Bhargava",
-   "source": "scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRy1jS2tHNDMyYXkwUW1HNWVPbV9CQ3R6ZE9ja1ltTjMtQ2RpT3A0QUZLdUN0WGRoSkZ4T2hIZEQzYkVhTFlWaDdfWW9XeWd6MU5DMGEwd2FwV2R6SEg0TEgwVnV4TzB6SENyRzU3WUwxY2lRMzhQM1U1UmN1am1tVGx3VUhpOVhGYTBSTkdjdkd0ckNZaDVwZTVXbTVoVW4xRGpzWXVCZHA4Vl9kSjdBbTJ0aU0?oc=5",
-   "when": "2026-12-29T04:08+05:30",
-   "rule": "fraud|forensic|whistleblower|default|resign|steps down|quits|exit of|appoint",
-   "trusted": false,
-   "stock": {
-    "nse": "ITC",
-    "name": "ITC Limited",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "BANKINDIA",
-   "title": "Bank of India Cyber Attack Triggers Temporary Digital Banking Shutdown; Retail and Corporate Online Services Suspended",
-   "source": "Kotak Neo",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQRExzR1F3SERoTklBLUk1VGptM2dyT1ZXdlowMUNqQTJ6OWVsZjZyMGhObUhyU3J2VmktbjV2YW1NcTE5bFVIU3J6cTF3M2FIanlvSFhEUWRtZmN3Q2xzbzhVcEdBa0ZfNFdqM2txejM5dkN5VURoaU8teVlzdHpzeGxqMHdPSzB4SHpPYkgzR3dqbHQ3b0xiSG14Vm5uLVRweWFDRDVKNzN3VWs3YUI3cXdyUmx2NzV4M3lXZ25GdTV4U2tQemN4VEpMeDZGUHYybW4yekNhckRjZ1Nsd2dmZm4tNk5hOVFuR0p5RV9DNF9qWFJZdFE?oc=5",
-   "when": "2026-12-28T11:43+05:30",
-   "rule": "guidance|outlook|plant|capacity|expansion|shutdown|fire|strike|recall",
-   "trusted": false,
-   "stock": {
-    "nse": "BANKINDIA",
-    "name": "Bank of India",
-    "group": "holding"
-   }
-  }
- ],
+ "dropped": 9,
+ "news": [],
  "codes": [
   {
    "nse": "ADVENZYMES",
@@ -780,9 +595,10 @@
  "backtest_days": null,
  "diagnostics": [
   "BSE scrip list unavailable (HTTPError)",
-  "BSE codes taken from bhavcopy 28 Dec",
+  "BSE codes taken from bhavcopy 29 Dec",
   "BSE announcements failed (HTTPError)",
+  "BSE announcements failed (JSONDecodeError)",
   "BSE announcements failed (ReadTimeout)",
-  "Google News: 4 of 54 searches failed, 9 empty (HTTPError 408, HTTPError 522, ReadTimeout)"
+  "Google News: 50 of 54 searches failed, 1 empty (HTTPError 408, HTTPError 500, HTTPError 520, HTTPError 522, ReadTimeout)"
  ]
 }
