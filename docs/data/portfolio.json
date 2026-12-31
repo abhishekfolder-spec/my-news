@@ -1,21 +1,21 @@
 {
- "generated": "2026-12-30T13:41+05:30",
- "since": "2026-12-29T07:41+05:30",
+ "generated": "2026-12-31T13:43+05:30",
+ "since": "2026-12-30T07:43+05:30",
  "stock_count": 45,
  "health": {
   "NSE": "ok · 14",
   "BSE": "unavailable",
-  "News": "unavailable"
+  "News": "ok · 11"
  },
  "high": [
   {
-   "nse": "PARAGMILK",
+   "nse": "SOLARA",
    "exchange": "NSE",
-   "when": "2026-12-29T20:59+05:30",
+   "when": "2026-12-30T18:39+05:30",
    "subject": "Credit Rating",
-   "detail": "Parag Milk Foods Limited has informed the Exchange about Credit Rating",
-   "link": "https://nsearchives.nseindia.in/corporate/PARAGMILK_29122026205459_Intimation_2.pdf",
-   "text": "Credit Rating Parag Milk Foods Limited has informed the Exchange about Credit Rating",
+   "detail": "Solara Active Pharma Sciences Limited has informed the Exchange about Credit Rating",
+   "link": "https://nsearchives.nseindia.in/corporate/SOLARA_30122026183325_SE_Signed.pdf",
+   "text": "Credit Rating Solara Active Pharma Sciences Limited has informed the Exchange about Credit Rating",
    "tier": "high",
    "rule": "credit rating|rating (action|revis|downgrad|upgrad|reaffirm)",
    "exchange_set": [
@@ -24,122 +24,226 @@
    "links": [
     [
      "NSE",
-     "https://nsearchives.nseindia.in/corporate/PARAGMILK_29122026205459_Intimation_2.pdf"
+     "https://nsearchives.nseindia.in/corporate/SOLARA_30122026183325_SE_Signed.pdf"
     ]
    ],
    "stock": {
-    "nse": "PARAGMILK",
-    "name": "Parag Milk Foods",
+    "nse": "SOLARA",
+    "name": "Solara Active Pharma Sciences",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "TEJASNET",
+   "exchange": "NSE",
+   "when": "2026-12-30T18:34+05:30",
+   "subject": "Bagging/Receiving of orders/contracts",
+   "detail": "Tejas Networks Limited has signed an agreement dated 30th December 2026 with an international customer for the supply of 4G base station telecom equipment, software and associated services.",
+   "link": "https://nsearchives.nseindia.in/corporate/TEJAS2000_30122026183400_Covering_Letter.pdf",
+   "text": "Bagging/Receiving of orders/contracts Tejas Networks Limited has signed an agreement dated 30th December 2026 with an international customer for the supply of 4G base station telecom equipment, software and associated services.",
+   "tier": "high",
+   "rule": "award(ed|ing)? of (order|contract)|bagging|receipt of (order|contract)|letter of award|order win|\\bLoA\\b|purchase order",
+   "exchange_set": [
+    "NSE"
+   ],
+   "links": [
+    [
+     "NSE",
+     "https://nsearchives.nseindia.in/corporate/TEJAS2000_30122026183400_Covering_Letter.pdf"
+    ]
+   ],
+   "stock": {
+    "nse": "TEJASNET",
+    "name": "Tejas Networks",
     "group": "holding"
    }
   }
  ],
  "medium": [
   {
-   "nse": "UGROCAP",
+   "nse": "SJLOGISTIC",
    "exchange": "NSE",
-   "when": "2026-12-29T12:28+05:30",
-   "subject": "Press Release",
-   "detail": "Ugro Capital Limited has informed the Exchange regarding a press release dated December 29, 2026, titled \"UGRO Capital and The Policy Exchange launch CLIP to help families revive lapsed life insurance policies\".",
-   "link": "https://nsearchives.nseindia.in/corporate/UGROCAP_29122026122701_PressRelease.pdf",
-   "text": "Press Release Ugro Capital Limited has informed the Exchange regarding a press release dated December 29, 2026, titled \"UGRO Capital and The Policy Exchange launch CLIP to help families revive lapsed life insurance policies\".",
+   "when": "2026-12-30T17:54+05:30",
+   "subject": "Outcome of Board Meeting",
+   "detail": "S J Logistics (India) Limited has informed the Exchange regarding Outcome of Board Meeting held on December 30, 2026.",
+   "link": "https://nsearchives.nseindia.in/corporate/SJLOGISTICS_30122026175248_OutcomeofBM301226SJL.pdf",
+   "text": "Outcome of Board Meeting S J Logistics (India) Limited has informed the Exchange regarding Outcome of Board Meeting held on December 30, 2026.",
    "tier": "medium",
-   "rule": "press release|media release",
+   "rule": "board meeting|intimation of board",
    "exchange_set": [
     "NSE"
    ],
    "links": [
     [
      "NSE",
-     "https://nsearchives.nseindia.in/corporate/UGROCAP_29122026122701_PressRelease.pdf"
+     "https://nsearchives.nseindia.in/corporate/SJLOGISTICS_30122026175248_OutcomeofBM301226SJL.pdf"
     ]
    ],
+   "stock": {
+    "nse": "SJLOGISTIC",
+    "name": "S J Logistics",
+    "group": "holding"
+   }
+  }
+ ],
+ "other": [],
+ "dropped": 11,
+ "news": [
+  {
+   "nse": "TEJASNET",
+   "title": "Tejas Networks Wins $77M Contract to Supply 4G Gear for Global Expansion",
+   "source": "FlipItMoney",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOc0stZWN6N0d0cjBsbkxUNHBaQ2pST05ManJWM2t3Z0d6SU9FQW5lSEVXM2VKbDExOXhMZTd0VzcxRDczNE5VME45Z0o4OVdlbGhtdmYtemVVc0d2aXlDYzhmbjBvZHJvS25LT3BIelRCU3R3M2dacGtMSHZaTnRveGNrbTdfd1lKdktJanQ3MU9lMTg5emhoTHdxaXA1X0E?oc=5",
+   "when": "2026-12-31T13:29+05:30",
+   "rule": "guidance|outlook|plant|capacity|expansion|shutdown|fire|strike|recall",
+   "trusted": false,
+   "stock": {
+    "nse": "TEJASNET",
+    "name": "Tejas Networks",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "BANKINDIA",
+   "title": "As RBI issues 'urgent call' to banks after Bank of India, Axis Bank, Bandhan Bank, Saraswat Bank, Bank of",
+   "source": "The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMiswNBVV95cUxPUFZvVkdOTEN1NFJldnIzc1lPbE1xOFlJYUZKOTBxcldOWEVybmF1bndqNjhpaWNKckluOXY4WW10SExaOTlEN1M2UlF4Qi1UcjBjblpqUW1zSGljdFNZZHYzWGZMR29NaGplSzU0UFhxaGd1WDl2aTNvdTBWeUdKOHhqT2tqSlN1SmZ6YVZ3VURacThhMVliMVE0TXcxd2VJRklvRVJHZWdVbjVaRWoxdkFST1dQaXFLbUhiNms1THgtdkpBYTU0Y3FpRFBIdE1tRGlwMmJmdHVRaWRuaHA0VlRpMUc3blRVVGwyTy1UNGpxVWFmSGY4VTdvc0tWY2s3MXM0d0x5Yy1scko1TEduLVZrZGdqazk5M19JcFVvVVlIYjF4Q0s1WEFJVXZrakFKRjRGZDdjRTEzOUZkOF9kdlNxcjJlT2QwQTRBalBQeDZpSnlLTkRrMGJzRnlmRGRfMHpyeEdLV0ZvUk9qMTlERGJwQ1FGb213UUVad21zb1RmTEJZakx5WGJEX3JMbDl5a2hmU2xkLWJqOTlMRTVMZ01QbnZwNk5XN3c4Mmswb2k3WG_SAbgDQVVfeXFMTVBld21mUUhaMVdOZTJ4YncwT1lEc0xGUEFRME1NTG9fSldvdjRxazlsamFQaDYxOG5DUGZUNnFqWXhNcWN6elZpdHA4SktYcW1wbmlYS1lKMlI5cTl6LXFjaWVMRDVacENIOFdQMjctNUNyRUE0bThaQWxuZ2R1MFQ0Z083Ry1rWVNZUnJ5MUJZY3ZOZGphb0EtckxBczdMYjNrTVV1a0lxc1kxVVFYMDdwajF0QUtGUDJXbC1JVmNJV1Z4M1RmVmZTeTQ4MHAzaUg5QTd0eTBkSlJFNnhTWXNmZGNOMGs5UW9fOWZ6MXNvV0I5Qm1WWE5NNmV4Sy1uUVMyVGpNM3JBVGhDSWNZek45ZlZ1ekpjUm83Y3dKNjlxYTFLb0dGMDN0bV9OTGFUWHJqa3h0MUFueU9scWFVbTY3cWlxcXhuQkVGb1cxazBaTWJUbll3cEc1N3Z4ZVJOWVBSRHF0d09CM1ZRc0NVQWJhWDFteUo0dmlZMmsxeFc1cVFvOHRMYzBueWhIbTVWOXBaOGZvMTRVdTZwTFZ2VEZfVUJhaG5hZldlTzNuZTlWd183LWpmX2Y?oc=5",
+   "when": "2026-12-31T12:04+05:30",
+   "rule": "probe|\\braid|\\bsearch(es)?\\b|\\bED\\b|enforcement directorate|sebi|\\brbi\\b|penalt|\\bfined?\\b|\\bban(s|ned)?\\b|show.?cause|nclt|insolvency",
+   "trusted": false,
+   "stock": {
+    "nse": "BANKINDIA",
+    "name": "Bank of India",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "BSE",
+   "title": "Rs 4,100 Calls on BSE Ltd See Heavy Activity — What the Strike Price Tells You",
+   "source": "MarketsMojo",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbThfTFRpcUl6VS1GQ3NDeFozU1pmUVUxcHRJRDJOWHRaazkzTHpIOVRxS3ZSaG8zcWl1WEk2NktiWjczOEhYdGtLOFNhaDJWUGpQendNS1ZmOFZMSTdTQmlMdVB0eWtLUENRVFhRU1BjNWxDWllNbnNHeVhrNS1ja0hDZ3FaOWJoY2wxb19ISFVWYlk2LS1fVXV3ZWZRR2RqMFVCS2Z2QW5MMjBQdC1pdm41TW02N1FyclRnc3BfQnJ1cGVZaUxMQl93?oc=5",
+   "when": "2026-12-31T12:00+05:30",
+   "rule": "guidance|outlook|plant|capacity|expansion|shutdown|fire|strike|recall",
+   "trusted": false,
+   "stock": {
+    "nse": "BSE",
+    "name": "BSE Limited",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "BANKINDIA",
+   "title": "Bank Of India Cyber Fraud: 67 Customers Hit, Digital Transactions Halted",
+   "source": "Business Today",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVURWTnJja1JaaUpMMVJLVHk4RnF1RDB3NlpNMTJVYUh1RFROSGJSdDg0SUd1ZW4yU25tQ1hDWkYyWTBOQnMwb1A2UGk5a1kxMDhBZWFRakVDdmhER2lMd2ZlMWQzNEw0aUZiS3gxWXdfTmFfWE9oTzk0T0tsY1RMTVZaTnFzZGdsM2lkdmZTYmROdENpS3VFOVo4dGVyQXIwZkxma3lNU1Q0blB5Q05hUEFyajV1cGYtQ190bEVwZjh1Yy02RnJRZzdFLS1ORlF0cmR4djc4d1dPUdIB3wFBVV95cUxPSEpMenU0WjNlLUZxb0laaXhzWmtjbDNEWlA2bnBPZjFkUnFEMEJNcHRHRXZ3QjN1cWZKRzRmSzBnd0pEeEV0TDU4dHE3b0lJVnFXNHU0RVQwZG5CVVhrTHRMSkpIeF8tMVJXNnpNWnhsYm1QdkV0TFI4WWs5dUVKSnZ3WXY5YXpfXzd3SDJKSHBMYUlmejRMMTFST2ZUZGRybEh6c2s2NTBEZkFMcDdOWDd5RjR3X0xSVkZhLUJab2NRekZNdWJfdC0yeUg1ZGRPb012NmxuRVRnWkdsNFM4?oc=5",
+   "when": "2026-12-31T11:07+05:30",
+   "rule": "fraud|forensic|whistleblower|default|resign|steps down|quits|exit of|appoint",
+   "trusted": false,
+   "stock": {
+    "nse": "BANKINDIA",
+    "name": "Bank of India",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "TEJASNET",
+   "title": "Tejas Networks Ltd receives order worth $77 Mn",
+   "source": "EquityBulls",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZWltbExjOFpnRHdBNElqaXY4Sk8xdEY3WWYtU0RLZVM1OFI0d09yc2FQV0Q5VENQbmJrSmpja1NvMDlnTUMxLXdDUXZ4cTAtS3dRZ1ZpZmhtVUJsRWpCT2V3NGF2SWU1TW9nc21QNEwtak9GUVNOTnV5VnlKNHl5cHFUNzNld0RuX2dfZ2VB?oc=5",
+   "when": "2026-12-30T21:59+05:30",
+   "rule": "order (win|worth|from)|bags|wins .*order|contract worth|letter of award",
+   "trusted": false,
+   "stock": {
+    "nse": "TEJASNET",
+    "name": "Tejas Networks",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "SOLARA",
+   "title": "Solara Active Pharma CRISIL Rating Reaffirmed BBB+",
+   "source": "Kalkine India",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeEZqZWV0bV9VNXBNVDRuMFdRTTlkcUNPQ0pnM3BMa09zNWIxTENyQXVLbnhEdzVtMFdYZHBZVkwydHlLcWFDdUFUUlB2VTdiQVBhckFSbG1GY2FYVEV5SFlPTEY4RlpUeVNoRThHSlFOQm10NVFjcFZ4dTE4Z0laT1VCbWNjVWtkcUZoNHhVTnhCcWFlSVpOMHB4U2NOelVGazRLUG5CTmZ1anRyaHQ2cXRWbk1JcHY3bkFBaEx5cw?oc=5",
+   "when": "2026-12-30T18:39+05:30",
+   "rule": "downgrad|upgrad|rating|crisil|icra|care ratings|india ratings|moody|fitch",
+   "trusted": false,
+   "stock": {
+    "nse": "SOLARA",
+    "name": "Solara Active Pharma Sciences",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "BANKINDIA",
+   "title": "Bank Of India Cyber Fraud: Rs 5.22 Crore Stolen From 67 Accounts Despite OTP Checks, Says Report",
+   "source": "NDTV Profit",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQakhBZl9fdVFOYWhvYXpXazhPN2Flb01IY3RKb25tTGktekJqMkJLdmZWVDZWSERkYXMwT1hTRmRwcERPS28zRy0xdHFkLUJUVGJ2SHF5VVBLTDNHdHZYaGQ4YXozdUtNa0ZHZUQzc0o2QkpONlZzVnczajlwT0tCYVhfX0hDRWotQnFMTmZpLVhyVE5QWmJ0ZFc0VkJDNmlMY2txbGVySkFWRlpDa2RtU2ZwdzhJZUMzS1EwSFg3SmYtelpkSGdUTDh5bHhrZk5Cd1U4YUFB0gHeAUFVX3lxTE9ueHlJV21WdHVjaHFfSENxYnRFdmtXYjYwb2dmVnB4N1lmcXJmMUdnUzN3c2tMUnhGV1pVOG5qa0tYTDhSdUJCb3RoNWN1bll6OWc5UlBSUk9VSFd6VWdzN2tKemtuZklCVUowVlJWZk1DTVdVdU4wcWxxTnRKUkxoSEVPazQtRS1BT2JEM2dwT3JHSTEyMUJ2ZTNMZUNfNmM1VDJxdS1pS3pyd1U1ZFl4UkpzYzAxcFd2bzI1VFpjZnJoMDR2bThralVRcFgxaXhaYWJ5UmY1VURRU0lMUQ?oc=5",
+   "when": "2026-12-30T18:25+05:30",
+   "rule": "fraud|forensic|whistleblower|default|resign|steps down|quits|exit of|appoint",
+   "trusted": false,
+   "stock": {
+    "nse": "BANKINDIA",
+    "name": "Bank of India",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "UFBL",
+   "title": "Barbeque Nation Appoints New Cluster Chef, Noida",
+   "source": "https://safariindia.com/",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1teDUybEU2T0VfZ0tMMWU2bDBuWk02aS1CTml5TmwwbVNEUHd1NmIwNW13UFBfMXBXRUk3SWwyOHZ4TUlkTm52REItWEM1aVRGRGJ5NkFuV3FSeHlTSmFSdEZNNVNVYlF0bHRCM192MTB3bF9MNWNBT1duUEc?oc=5",
+   "when": "2026-12-30T13:07+05:30",
+   "rule": "fraud|forensic|whistleblower|default|resign|steps down|quits|exit of|appoint",
+   "trusted": false,
+   "stock": {
+    "nse": "UFBL",
+    "name": "United Foodbrands",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "VIYASH",
+   "title": "Viyash Scientific Ltd Faces Bearish Momentum Amid Technical Downgrade",
+   "source": "MarketsMojo",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNU21lZVN3MGxXaHZuUWdrZDQwQnpwLUIyaVdadVh2WUNUbmdUaHVCVkxrNzd5UVhrZlJ1cW5LbFRpRnRFZzVQbk0xMXgxTS15NTRmcVFsUlNjTXhvbzgxZWJWckJrRUMzSmpsODR4bVFZdWpvTnVNR2FPMzhYY0JYSmRBRkVSaHBSU01ZOWlJTzBfNGRQd2o5S0V0RmdkMmtFUFFWbmtxUlRqUVh5Nk5mYk9fV2ZfRmVCYjVmVWZ5elBrOWVhRkE?oc=5",
+   "when": "2026-12-30T08:01+05:30",
+   "rule": "downgrad|upgrad|rating|crisil|icra|care ratings|india ratings|moody|fitch",
+   "trusted": false,
+   "stock": {
+    "nse": "VIYASH",
+    "name": "Viyash Scientific",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "UGROCAP",
+   "title": "Ugro Capital files NCLT application for amalgamation with Profectus Capital",
+   "source": "scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQa3R1aENJVGlTWkxqUm9pX2tqZUFDb3Z2VHZqM0dqanA0SWdtcDZLSmZBbHdSTVlZWTJING5nR2plajhJMi1WUnp0V1p2aG9WdTV2SWx4SWZwSXNHbDJhV096b1g1NGg4RnFaYzZ4Z0duMlpfNm9mMTBUdHhFbWZzYnhDRi1JVE9DdmpkamJPOUFKQjRGSHVZR29pNGpncjM2b01FeHZMN3ZyQUw4WTlWSU5CeWpjdFRpUkNvMXZUZ0Q?oc=5",
+   "when": "2026-12-30T05:38+05:30",
+   "rule": "probe|\\braid|\\bsearch(es)?\\b|\\bED\\b|enforcement directorate|sebi|\\brbi\\b|penalt|\\bfined?\\b|\\bban(s|ned)?\\b|show.?cause|nclt|insolvency",
+   "trusted": false,
    "stock": {
     "nse": "UGROCAP",
     "name": "Ugro Capital",
     "group": "holding"
    }
-  }
- ],
- "other": [
-  {
-   "nse": "JUBLINGREA",
-   "exchange": "NSE",
-   "when": "2026-12-29T21:22+05:30",
-   "subject": "Updates",
-   "detail": "Jubilant Ingrevia Limited has informed the Exchange regarding 'Certificate under Chapter XVII of SEBI Master Circular for issue and listing of Non-convertible Securities, Securitised Debt Instruments, Security Receipts, Municipal Debt Securities and Commercial Paper dated October 15, 2025'.",
-   "link": "https://nsearchives.nseindia.in/corporate/JUBLINGREA_29122026212154_Certificate_as_per_master_circular.pdf",
-   "text": "Updates Jubilant Ingrevia Limited has informed the Exchange regarding 'Certificate under Chapter XVII of SEBI Master Circular for issue and listing of Non-convertible Securities, Securitised Debt Instruments, Security Receipts, Municipal Debt Securities and Commercial Paper dated October 15, 2025'.",
-   "tier": "other",
-   "rule": null,
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/JUBLINGREA_29122026212154_Certificate_as_per_master_circular.pdf"
-    ]
-   ],
-   "stock": {
-    "nse": "JUBLINGREA",
-    "name": "Jubilant Ingrevia",
-    "group": "holding"
-   }
   },
   {
-   "nse": "JUBLINGREA",
-   "exchange": "NSE",
-   "when": "2026-12-29T21:10+05:30",
-   "subject": "General Updates",
-   "detail": "Jubilant Ingrevia Limited has informed the Exchange about Redemption of Commercial Paper of Rs. 100 Crores (ISIN- INE0BY014441)",
-   "link": "https://nsearchives.nseindia.in/corporate/JUBLINGREA_29122026211039_RedemptionofCommercialPaper29122026.pdf",
-   "text": "General Updates Jubilant Ingrevia Limited has informed the Exchange about Redemption of Commercial Paper of Rs. 100 Crores (ISIN- INE0BY014441)",
-   "tier": "other",
-   "rule": null,
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/JUBLINGREA_29122026211039_RedemptionofCommercialPaper29122026.pdf"
-    ]
-   ],
+   "nse": "ARMANFIN",
+   "title": "Arman Financial Services AGM passes all resolutions; director re-appointed",
+   "source": "scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeDRPTTl3N1NjVzJkdzdqWDA2Q3pIak9JRDN2OWZMVmxkOENNbGNMUlBpWE5UNGFoQm1SYk5ud0I1M2E3LXpydlctcFFuenVldjRkUFQxRWxMSmNXaTJ3aWNuaU1SMU5NeGl1UXMwRHNtRDE2NXNPOG8ySG1mUFhORTRVN0x3Qk03U1hUR1NLRGZ4VlBHZTN3ZkpQclRaWlBUYVUwNkdoRjVCclVWYjBxaFhsb296cnNydy04dGZmZw?oc=5",
+   "when": "2026-12-30T05:13+05:30",
+   "rule": "fraud|forensic|whistleblower|default|resign|steps down|quits|exit of|appoint",
+   "trusted": false,
    "stock": {
-    "nse": "JUBLINGREA",
-    "name": "Jubilant Ingrevia",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "CDSL",
-   "exchange": "NSE",
-   "when": "2026-12-29T18:22+05:30",
-   "subject": "Action(s) taken or orders passed",
-   "detail": "CDSL has informed the Exchange about Action(s) taken or orders passed by the Goods and Services Tax ( GST ) department, Maharashtra.",
-   "link": "https://nsearchives.nseindia.in/corporate/CDSL_29122026180725_IntimationofPenalty29122026_SD.pdf",
-   "text": "Action(s) taken or orders passed CDSL has informed the Exchange about Action(s) taken or orders passed by the Goods and Services Tax ( GST ) department, Maharashtra.",
-   "tier": "other",
-   "rule": null,
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/CDSL_29122026180725_IntimationofPenalty29122026_SD.pdf"
-    ]
-   ],
-   "stock": {
-    "nse": "CDSL",
-    "name": "Central Depository Services",
+    "nse": "ARMANFIN",
+    "name": "Arman Financial Services",
     "group": "holding"
    }
   }
  ],
- "dropped": 9,
- "news": [],
  "codes": [
   {
    "nse": "ADVENZYMES",
@@ -595,10 +699,9 @@
  "backtest_days": null,
  "diagnostics": [
   "BSE scrip list unavailable (HTTPError)",
-  "BSE codes taken from bhavcopy 29 Dec",
+  "BSE codes taken from bhavcopy 30 Dec",
   "BSE announcements failed (HTTPError)",
-  "BSE announcements failed (JSONDecodeError)",
   "BSE announcements failed (ReadTimeout)",
-  "Google News: 50 of 54 searches failed, 1 empty (HTTPError 408, HTTPError 500, HTTPError 520, HTTPError 522, ReadTimeout)"
+  "BSE announcements failed (JSONDecodeError)"
  ]
 }
