@@ -1,94 +1,253 @@
 {
- "generated": "2026-12-31T13:43+05:30",
- "since": "2026-12-30T07:43+05:30",
+ "generated": "2027-01-01T14:10+05:30",
+ "since": "2026-12-31T08:10+05:30",
  "stock_count": 45,
  "health": {
-  "NSE": "ok · 14",
+  "NSE": "ok · 10",
   "BSE": "unavailable",
-  "News": "ok · 11"
+  "News": "ok · 9"
  },
- "high": [
+ "high": [],
+ "medium": [
   {
-   "nse": "SOLARA",
+   "nse": "BANKINDIA",
    "exchange": "NSE",
-   "when": "2026-12-30T18:39+05:30",
-   "subject": "Credit Rating",
-   "detail": "Solara Active Pharma Sciences Limited has informed the Exchange about Credit Rating",
-   "link": "https://nsearchives.nseindia.in/corporate/SOLARA_30122026183325_SE_Signed.pdf",
-   "text": "Credit Rating Solara Active Pharma Sciences Limited has informed the Exchange about Credit Rating",
-   "tier": "high",
-   "rule": "credit rating|rating (action|revis|downgrad|upgrad|reaffirm)",
+   "when": "2027-01-01T13:37+05:30",
+   "subject": "Change in Management",
+   "detail": "Bank of India has informed the Exchange about change in Senior Management",
+   "link": "https://nsearchives.nseindia.in/corporate/BANKINDIA6_01012027133657_SKM_36727010107190.pdf",
+   "text": "Change in Management Bank of India has informed the Exchange about change in Senior Management",
+   "tier": "medium",
+   "rule": "change in (senior )?management|change in director|nominee director|change in status|subsidiary|\\bfine[sd]?\\b|medium term note|bond issue",
    "exchange_set": [
     "NSE"
    ],
    "links": [
     [
      "NSE",
-     "https://nsearchives.nseindia.in/corporate/SOLARA_30122026183325_SE_Signed.pdf"
+     "https://nsearchives.nseindia.in/corporate/BANKINDIA6_01012027133657_SKM_36727010107190.pdf"
     ]
    ],
    "stock": {
-    "nse": "SOLARA",
-    "name": "Solara Active Pharma Sciences",
+    "nse": "BANKINDIA",
+    "name": "Bank of India",
     "group": "holding"
    }
   },
   {
-   "nse": "TEJASNET",
+   "nse": "RECLTD",
    "exchange": "NSE",
-   "when": "2026-12-30T18:34+05:30",
-   "subject": "Bagging/Receiving of orders/contracts",
-   "detail": "Tejas Networks Limited has signed an agreement dated 30th December 2026 with an international customer for the supply of 4G base station telecom equipment, software and associated services.",
-   "link": "https://nsearchives.nseindia.in/corporate/TEJAS2000_30122026183400_Covering_Letter.pdf",
-   "text": "Bagging/Receiving of orders/contracts Tejas Networks Limited has signed an agreement dated 30th December 2026 with an international customer for the supply of 4G base station telecom equipment, software and associated services.",
-   "tier": "high",
-   "rule": "award(ed|ing)? of (order|contract)|bagging|receipt of (order|contract)|letter of award|order win|\\bLoA\\b|purchase order",
+   "when": "2027-01-01T13:15+05:30",
+   "subject": "Change in Management",
+   "detail": "Intimation regarding change in Senior Management.",
+   "link": "https://nsearchives.nseindia.in/corporate/RECLTD_01012027131302_Signed_Change_in_SM_01012027.pdf",
+   "text": "Change in Management Intimation regarding change in Senior Management.",
+   "tier": "medium",
+   "rule": "change in (senior )?management|change in director|nominee director|change in status|subsidiary|\\bfine[sd]?\\b|medium term note|bond issue",
    "exchange_set": [
     "NSE"
    ],
    "links": [
     [
      "NSE",
-     "https://nsearchives.nseindia.in/corporate/TEJAS2000_30122026183400_Covering_Letter.pdf"
+     "https://nsearchives.nseindia.in/corporate/RECLTD_01012027131302_Signed_Change_in_SM_01012027.pdf"
     ]
    ],
+   "stock": {
+    "nse": "RECLTD",
+    "name": "REC Limited",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "EQUITASBNK",
+   "exchange": "NSE",
+   "when": "2026-12-31T17:59+05:30",
+   "subject": "Change in Management",
+   "detail": "Equitas Small Finance Bank Limited has informed the Exchanges about changes in Senior Management Personnel of the Bank",
+   "link": "https://nsearchives.nseindia.in/corporate/EQUITASBNK_31122026175833_Change_in_SMP.pdf",
+   "text": "Change in Management Equitas Small Finance Bank Limited has informed the Exchanges about changes in Senior Management Personnel of the Bank",
+   "tier": "medium",
+   "rule": "change in (senior )?management|change in director|nominee director|change in status|subsidiary|\\bfine[sd]?\\b|medium term note|bond issue",
+   "exchange_set": [
+    "NSE"
+   ],
+   "links": [
+    [
+     "NSE",
+     "https://nsearchives.nseindia.in/corporate/EQUITASBNK_31122026175833_Change_in_SMP.pdf"
+    ]
+   ],
+   "stock": {
+    "nse": "EQUITASBNK",
+    "name": "Equitas Small Finance Bank",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "BANKINDIA",
+   "exchange": "NSE",
+   "when": "2026-12-31T17:34+05:30",
+   "subject": "Change in Management",
+   "detail": "Bank Of India has informed the Exchange about change in Management",
+   "link": "https://nsearchives.nseindia.in/corporate/BANKINDIA2_31122026173401_SBRai.pdf",
+   "text": "Change in Management Bank Of India has informed the Exchange about change in Management",
+   "tier": "medium",
+   "rule": "change in (senior )?management|change in director|nominee director|change in status|subsidiary|\\bfine[sd]?\\b|medium term note|bond issue",
+   "exchange_set": [
+    "NSE"
+   ],
+   "links": [
+    [
+     "NSE",
+     "https://nsearchives.nseindia.in/corporate/BANKINDIA2_31122026173401_SBRai.pdf"
+    ]
+   ],
+   "stock": {
+    "nse": "BANKINDIA",
+    "name": "Bank of India",
+    "group": "holding"
+   }
+  }
+ ],
+ "other": [
+  {
+   "nse": "UJJIVANSFB",
+   "exchange": "NSE",
+   "when": "2026-12-31T21:08+05:30",
+   "subject": "General Updates",
+   "detail": "Ujjivan Small Finance Bank Limited has informed the Exchange about direct assignment transaction",
+   "link": "https://nsearchives.nseindia.in/corporate/BANKUJJIVAN_31122026210246_132_Intimation_DA_Transaction_31122026.pdf",
+   "text": "General Updates Ujjivan Small Finance Bank Limited has informed the Exchange about direct assignment transaction",
+   "tier": "other",
+   "rule": null,
+   "exchange_set": [
+    "NSE"
+   ],
+   "links": [
+    [
+     "NSE",
+     "https://nsearchives.nseindia.in/corporate/BANKUJJIVAN_31122026210246_132_Intimation_DA_Transaction_31122026.pdf"
+    ]
+   ],
+   "stock": {
+    "nse": "UJJIVANSFB",
+    "name": "Ujjivan Small Finance Bank",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "ROUTE",
+   "exchange": "NSE",
+   "when": "2026-12-31T18:21+05:30",
+   "subject": "General Updates",
+   "detail": "ROUTE MOBILE LIMITED has informed the Exchange about General Updates",
+   "link": "https://nsearchives.nseindia.in/corporate/ROUTE_31122026182025_Disclosure_Under_Regulation_30_RBI_Signed.pdf",
+   "text": "General Updates ROUTE MOBILE LIMITED has informed the Exchange about General Updates",
+   "tier": "other",
+   "rule": null,
+   "exchange_set": [
+    "NSE"
+   ],
+   "links": [
+    [
+     "NSE",
+     "https://nsearchives.nseindia.in/corporate/ROUTE_31122026182025_Disclosure_Under_Regulation_30_RBI_Signed.pdf"
+    ]
+   ],
+   "stock": {
+    "nse": "ROUTE",
+    "name": "Route Mobile",
+    "group": "holding"
+   }
+  }
+ ],
+ "dropped": 4,
+ "news": [
+  {
+   "nse": "TEJASNET",
+   "title": "Down 37% in 6 months, up 1,147% in 5 years: Tejas Networks bags $77 million deal; can the stock bounce back?",
+   "source": "Livemint",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNLW81RDBWREdvWkpObXZKT2djZGlBNTVHNVRjMFdRc1BRZnVYQ2RiYlZneGRsMHRlZlVTb2dOTF9uUm9YMk5MbVYycE1iMlFKMmJTTmxlQTA4QVRsS2g3cWM5dHZELThSamk3ZWFLVi0zWVZyOFhqY2s5RG9ZdTdSblFxV3pEVlFBSVprWWZsdVNMaEpJYWtnZm9BSHBzWGE1Ymc4Ri1uS3lwbXdoQXNmSmpEWmgwWHZGZU9kRS1QbWNOV0wyeEg0RGhJRWY0alMzdTZDTWpFWWptcXZna3pFNUF4MTBwY1N4ck1hOHBSRUx5enJPdkJIc1duMjZ1b1ZOOU9fUtIBigJBVV95cUxPd241THM4UjJLNW1aV0I2TGRSZWJXV3ZLRkdmOERHalhod25sR1FHaVZncFp1eVVNZVJjb2VON0pPaWJKRm5KbTdnc3FSMHpoZXd1N1NJRGh3S2puMUkxWW5FWTRaa0pnN2FLN2dOb01YMFE5dVBid0ExNTNybXJwUnAwaXRKdWlSLXNIQzVZNTJmNk96UWo3dklodEx6bG14R2FXdTBnMG9vX2tTNHJsT0lCeVZRTngzekRYaU5sbE1uWk5RVE1ZMThCLXJkbVRDQWFGbk5JcU1leDJwVmhPYi1NbkVpc0RsRjZHa3NRNHZwYTdmZUV0MGhjZHJseVllRzBnRFVSMzNadw?oc=5",
+   "when": "2027-01-01T14:00+05:30",
+   "rule": "order (win|worth|from)|bags|wins .*order|contract worth|letter of award",
+   "trusted": true,
    "stock": {
     "nse": "TEJASNET",
     "name": "Tejas Networks",
     "group": "holding"
    }
-  }
- ],
- "medium": [
+  },
   {
-   "nse": "SJLOGISTIC",
-   "exchange": "NSE",
-   "when": "2026-12-30T17:54+05:30",
-   "subject": "Outcome of Board Meeting",
-   "detail": "S J Logistics (India) Limited has informed the Exchange regarding Outcome of Board Meeting held on December 30, 2026.",
-   "link": "https://nsearchives.nseindia.in/corporate/SJLOGISTICS_30122026175248_OutcomeofBM301226SJL.pdf",
-   "text": "Outcome of Board Meeting S J Logistics (India) Limited has informed the Exchange regarding Outcome of Board Meeting held on December 30, 2026.",
-   "tier": "medium",
-   "rule": "board meeting|intimation of board",
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/SJLOGISTICS_30122026175248_OutcomeofBM301226SJL.pdf"
-    ]
-   ],
+   "nse": "RECLTD",
+   "title": "REC Limited ED S. Jayanthi to cease role on superannuation in Jan 2027",
+   "source": "scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYXpQTnU4RGt5S1NuaDZ2MTE0RXBlc0UxN09qbFJZcmRBX0h0UWxoQ28taE50TjJXWEhKZnpNNkFkWHBBZGc0bG1VZUl6QUhFQnZKSk5qZHNvZkxOeUFQbWVZMjQ0RHBkM0MtSDM3YnpsYXB3VGlmaDZTZzRkVDk2d0tCdTFJTDZGMlhwUVFFVHVPZUxlYkx5NktJaUZjMWtMcGh3al9GTS1IQk9IVEdTX3lPZ2diUnEw?oc=5",
+   "when": "2027-01-01T13:59+05:30",
+   "rule": "probe|\\braid|\\bsearch(es)?\\b|\\bED\\b|enforcement directorate|sebi|\\brbi\\b|penalt|\\bfined?\\b|\\bban(s|ned)?\\b|show.?cause|nclt|insolvency",
+   "trusted": false,
    "stock": {
-    "nse": "SJLOGISTIC",
-    "name": "S J Logistics",
+    "nse": "RECLTD",
+    "name": "REC Limited",
     "group": "holding"
    }
-  }
- ],
- "other": [],
- "dropped": 11,
- "news": [
+  },
+  {
+   "nse": "POWERGRID",
+   "title": "Bajel Projects zooms on bagging order worth over Rs 350 crore from Power Grid Corporation",
+   "source": "Udaipur Kiran",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOGVkUjRBLWVwaVhNeTg0eVVqdXp6eHlvakhYZktsT0twVkthN0I0NWdoV2d1ejY5cnphb0Vrc0s1X0IxbjZ3MGdxLXhVOGRHVlhJS2xJYW82THlnWWtYSW9tX0NPWVd5dXBoRFhlVXIyWXVGejVPVUdYY2lCMHJ2NEhOdHltb0JHaFl5RXZ4bGM1V25QWjEwcHdPU2JoSC16bHpKU3dnVnZmZ2lmMDA3eG9sUmdaQQ?oc=5",
+   "when": "2027-01-01T13:24+05:30",
+   "rule": "order (win|worth|from)|bags|wins .*order|contract worth|letter of award",
+   "trusted": false,
+   "stock": {
+    "nse": "POWERGRID",
+    "name": "Power Grid Corporation of India",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "RBZJEWEL",
+   "title": "RBZ Jewellers Ltd Upgraded to Hold as Technicals Improve Amid Steady Financials",
+   "source": "MarketsMojo",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSnJpZ1pnSVljOUFNdW5DWjlSMnVxcTFwWlJWdXBJaWVwTWlJNF9LRjVjWTRRV1BXaGZtUEdFVnNNTW5Pa1dBcXNmVi1yb0tsY2c4RmN5c2ZvcUNGaTY4aXFucExYS3JCTFduZnRpQ2VxekZjbXdwX0F0ckhkY0pra2o3THZrQ0hzT09DdUNMSWtSYW95MV94S0RCMDA1X09ab3hOUkRNcUJWY1BLaDBadC1PUm5RdDAxU0YwaFZ5czZ1SmRQYTB1d1djaW9sQnFRLVFRaFBZYlM?oc=5",
+   "when": "2027-01-01T08:16+05:30",
+   "rule": "downgrad|upgrad|rating|crisil|icra|care ratings|india ratings|moody|fitch",
+   "trusted": false,
+   "stock": {
+    "nse": "RBZJEWEL",
+    "name": "RBZ Jewellers",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "BANKINDIA",
+   "title": "Bank of India Cyber Fraud: Why the Check Saw ₹1",
+   "source": "Gridinsoft",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1jUFc4Q3BUOC1RRVhrZVFpMW9pNlRRblhxaElra253cnhueVA2d2I3M2xDek9SOFBhdnlCZlNxY2pDdzFKb1VJZUdSQVhPQjBBb1IxTGtka0lNLUtHMVQxY1VnTTVSYnFlNkUwOHhidVB5UQ?oc=5",
+   "when": "2026-12-31T18:38+05:30",
+   "rule": "fraud|forensic|whistleblower|default|resign|steps down|quits|exit of|appoint",
+   "trusted": false,
+   "stock": {
+    "nse": "BANKINDIA",
+    "name": "Bank of India",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "EQUITASBNK",
+   "title": "Equitas Small Finance Bank appoints Dheeraj Kumar Gaur as CRO from Jan 1, 2027",
+   "source": "scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMFd6ejhURlhFUV8zRUtlZW9YamM1R2xhSnQ4R2ZoZXVIUDZ5Y3dXRGpUSEJ2Y1RzNVBZMlZ4Zkx1bGtiWC1NWTBzYWxnZGEzbjVWbXV5OTRuZnFfcF9kd2pJb2phMmVEX3pwazZ1RW5semYwWm5OWUdZMXNDckViMDdyQ1BBZ3ZscHV3b0VFR2xvWmlDbmowVFJHUTZKZjZhNDVWX1ZpZWNEUHhlREdtOUw0MklMcHJpaDdVU041cHpZM3RR?oc=5",
+   "when": "2026-12-31T18:12+05:30",
+   "rule": "fraud|forensic|whistleblower|default|resign|steps down|quits|exit of|appoint",
+   "trusted": false,
+   "stock": {
+    "nse": "EQUITASBNK",
+    "name": "Equitas Small Finance Bank",
+    "group": "holding"
+   }
+  },
   {
    "nse": "TEJASNET",
    "title": "Tejas Networks Wins $77M Contract to Supply 4G Gear for Global Expansion",
@@ -104,6 +263,20 @@
    }
   },
   {
+   "nse": "UFBL",
+   "title": "Barbeque Nation Appoints New Cluster Chef, Noida",
+   "source": "https://safariindia.com/",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1teDUybEU2T0VfZ0tMMWU2bDBuWk02aS1CTml5TmwwbVNEUHd1NmIwNW13UFBfMXBXRUk3SWwyOHZ4TUlkTm52REItWEM1aVRGRGJ5NkFuV3FSeHlTSmFSdEZNNVNVYlF0bHRCM192MTB3bF9MNWNBT1duUEc?oc=5",
+   "when": "2026-12-31T13:25+05:30",
+   "rule": "fraud|forensic|whistleblower|default|resign|steps down|quits|exit of|appoint",
+   "trusted": false,
+   "stock": {
+    "nse": "UFBL",
+    "name": "United Foodbrands",
+    "group": "holding"
+   }
+  },
+  {
    "nse": "BANKINDIA",
    "title": "As RBI issues 'urgent call' to banks after Bank of India, Axis Bank, Bandhan Bank, Saraswat Bank, Bank of",
    "source": "The Times of India",
@@ -114,132 +287,6 @@
    "stock": {
     "nse": "BANKINDIA",
     "name": "Bank of India",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "BSE",
-   "title": "Rs 4,100 Calls on BSE Ltd See Heavy Activity — What the Strike Price Tells You",
-   "source": "MarketsMojo",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbThfTFRpcUl6VS1GQ3NDeFozU1pmUVUxcHRJRDJOWHRaazkzTHpIOVRxS3ZSaG8zcWl1WEk2NktiWjczOEhYdGtLOFNhaDJWUGpQendNS1ZmOFZMSTdTQmlMdVB0eWtLUENRVFhRU1BjNWxDWllNbnNHeVhrNS1ja0hDZ3FaOWJoY2wxb19ISFVWYlk2LS1fVXV3ZWZRR2RqMFVCS2Z2QW5MMjBQdC1pdm41TW02N1FyclRnc3BfQnJ1cGVZaUxMQl93?oc=5",
-   "when": "2026-12-31T12:00+05:30",
-   "rule": "guidance|outlook|plant|capacity|expansion|shutdown|fire|strike|recall",
-   "trusted": false,
-   "stock": {
-    "nse": "BSE",
-    "name": "BSE Limited",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "BANKINDIA",
-   "title": "Bank Of India Cyber Fraud: 67 Customers Hit, Digital Transactions Halted",
-   "source": "Business Today",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVURWTnJja1JaaUpMMVJLVHk4RnF1RDB3NlpNMTJVYUh1RFROSGJSdDg0SUd1ZW4yU25tQ1hDWkYyWTBOQnMwb1A2UGk5a1kxMDhBZWFRakVDdmhER2lMd2ZlMWQzNEw0aUZiS3gxWXdfTmFfWE9oTzk0T0tsY1RMTVZaTnFzZGdsM2lkdmZTYmROdENpS3VFOVo4dGVyQXIwZkxma3lNU1Q0blB5Q05hUEFyajV1cGYtQ190bEVwZjh1Yy02RnJRZzdFLS1ORlF0cmR4djc4d1dPUdIB3wFBVV95cUxPSEpMenU0WjNlLUZxb0laaXhzWmtjbDNEWlA2bnBPZjFkUnFEMEJNcHRHRXZ3QjN1cWZKRzRmSzBnd0pEeEV0TDU4dHE3b0lJVnFXNHU0RVQwZG5CVVhrTHRMSkpIeF8tMVJXNnpNWnhsYm1QdkV0TFI4WWs5dUVKSnZ3WXY5YXpfXzd3SDJKSHBMYUlmejRMMTFST2ZUZGRybEh6c2s2NTBEZkFMcDdOWDd5RjR3X0xSVkZhLUJab2NRekZNdWJfdC0yeUg1ZGRPb012NmxuRVRnWkdsNFM4?oc=5",
-   "when": "2026-12-31T11:07+05:30",
-   "rule": "fraud|forensic|whistleblower|default|resign|steps down|quits|exit of|appoint",
-   "trusted": false,
-   "stock": {
-    "nse": "BANKINDIA",
-    "name": "Bank of India",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "TEJASNET",
-   "title": "Tejas Networks Ltd receives order worth $77 Mn",
-   "source": "EquityBulls",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZWltbExjOFpnRHdBNElqaXY4Sk8xdEY3WWYtU0RLZVM1OFI0d09yc2FQV0Q5VENQbmJrSmpja1NvMDlnTUMxLXdDUXZ4cTAtS3dRZ1ZpZmhtVUJsRWpCT2V3NGF2SWU1TW9nc21QNEwtak9GUVNOTnV5VnlKNHl5cHFUNzNld0RuX2dfZ2VB?oc=5",
-   "when": "2026-12-30T21:59+05:30",
-   "rule": "order (win|worth|from)|bags|wins .*order|contract worth|letter of award",
-   "trusted": false,
-   "stock": {
-    "nse": "TEJASNET",
-    "name": "Tejas Networks",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "SOLARA",
-   "title": "Solara Active Pharma CRISIL Rating Reaffirmed BBB+",
-   "source": "Kalkine India",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeEZqZWV0bV9VNXBNVDRuMFdRTTlkcUNPQ0pnM3BMa09zNWIxTENyQXVLbnhEdzVtMFdYZHBZVkwydHlLcWFDdUFUUlB2VTdiQVBhckFSbG1GY2FYVEV5SFlPTEY4RlpUeVNoRThHSlFOQm10NVFjcFZ4dTE4Z0laT1VCbWNjVWtkcUZoNHhVTnhCcWFlSVpOMHB4U2NOelVGazRLUG5CTmZ1anRyaHQ2cXRWbk1JcHY3bkFBaEx5cw?oc=5",
-   "when": "2026-12-30T18:39+05:30",
-   "rule": "downgrad|upgrad|rating|crisil|icra|care ratings|india ratings|moody|fitch",
-   "trusted": false,
-   "stock": {
-    "nse": "SOLARA",
-    "name": "Solara Active Pharma Sciences",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "BANKINDIA",
-   "title": "Bank Of India Cyber Fraud: Rs 5.22 Crore Stolen From 67 Accounts Despite OTP Checks, Says Report",
-   "source": "NDTV Profit",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQakhBZl9fdVFOYWhvYXpXazhPN2Flb01IY3RKb25tTGktekJqMkJLdmZWVDZWSERkYXMwT1hTRmRwcERPS28zRy0xdHFkLUJUVGJ2SHF5VVBLTDNHdHZYaGQ4YXozdUtNa0ZHZUQzc0o2QkpONlZzVnczajlwT0tCYVhfX0hDRWotQnFMTmZpLVhyVE5QWmJ0ZFc0VkJDNmlMY2txbGVySkFWRlpDa2RtU2ZwdzhJZUMzS1EwSFg3SmYtelpkSGdUTDh5bHhrZk5Cd1U4YUFB0gHeAUFVX3lxTE9ueHlJV21WdHVjaHFfSENxYnRFdmtXYjYwb2dmVnB4N1lmcXJmMUdnUzN3c2tMUnhGV1pVOG5qa0tYTDhSdUJCb3RoNWN1bll6OWc5UlBSUk9VSFd6VWdzN2tKemtuZklCVUowVlJWZk1DTVdVdU4wcWxxTnRKUkxoSEVPazQtRS1BT2JEM2dwT3JHSTEyMUJ2ZTNMZUNfNmM1VDJxdS1pS3pyd1U1ZFl4UkpzYzAxcFd2bzI1VFpjZnJoMDR2bThralVRcFgxaXhaYWJ5UmY1VURRU0lMUQ?oc=5",
-   "when": "2026-12-30T18:25+05:30",
-   "rule": "fraud|forensic|whistleblower|default|resign|steps down|quits|exit of|appoint",
-   "trusted": false,
-   "stock": {
-    "nse": "BANKINDIA",
-    "name": "Bank of India",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "UFBL",
-   "title": "Barbeque Nation Appoints New Cluster Chef, Noida",
-   "source": "https://safariindia.com/",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1teDUybEU2T0VfZ0tMMWU2bDBuWk02aS1CTml5TmwwbVNEUHd1NmIwNW13UFBfMXBXRUk3SWwyOHZ4TUlkTm52REItWEM1aVRGRGJ5NkFuV3FSeHlTSmFSdEZNNVNVYlF0bHRCM192MTB3bF9MNWNBT1duUEc?oc=5",
-   "when": "2026-12-30T13:07+05:30",
-   "rule": "fraud|forensic|whistleblower|default|resign|steps down|quits|exit of|appoint",
-   "trusted": false,
-   "stock": {
-    "nse": "UFBL",
-    "name": "United Foodbrands",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "VIYASH",
-   "title": "Viyash Scientific Ltd Faces Bearish Momentum Amid Technical Downgrade",
-   "source": "MarketsMojo",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNU21lZVN3MGxXaHZuUWdrZDQwQnpwLUIyaVdadVh2WUNUbmdUaHVCVkxrNzd5UVhrZlJ1cW5LbFRpRnRFZzVQbk0xMXgxTS15NTRmcVFsUlNjTXhvbzgxZWJWckJrRUMzSmpsODR4bVFZdWpvTnVNR2FPMzhYY0JYSmRBRkVSaHBSU01ZOWlJTzBfNGRQd2o5S0V0RmdkMmtFUFFWbmtxUlRqUVh5Nk5mYk9fV2ZfRmVCYjVmVWZ5elBrOWVhRkE?oc=5",
-   "when": "2026-12-30T08:01+05:30",
-   "rule": "downgrad|upgrad|rating|crisil|icra|care ratings|india ratings|moody|fitch",
-   "trusted": false,
-   "stock": {
-    "nse": "VIYASH",
-    "name": "Viyash Scientific",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "UGROCAP",
-   "title": "Ugro Capital files NCLT application for amalgamation with Profectus Capital",
-   "source": "scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQa3R1aENJVGlTWkxqUm9pX2tqZUFDb3Z2VHZqM0dqanA0SWdtcDZLSmZBbHdSTVlZWTJING5nR2plajhJMi1WUnp0V1p2aG9WdTV2SWx4SWZwSXNHbDJhV096b1g1NGg4RnFaYzZ4Z0duMlpfNm9mMTBUdHhFbWZzYnhDRi1JVE9DdmpkamJPOUFKQjRGSHVZR29pNGpncjM2b01FeHZMN3ZyQUw4WTlWSU5CeWpjdFRpUkNvMXZUZ0Q?oc=5",
-   "when": "2026-12-30T05:38+05:30",
-   "rule": "probe|\\braid|\\bsearch(es)?\\b|\\bED\\b|enforcement directorate|sebi|\\brbi\\b|penalt|\\bfined?\\b|\\bban(s|ned)?\\b|show.?cause|nclt|insolvency",
-   "trusted": false,
-   "stock": {
-    "nse": "UGROCAP",
-    "name": "Ugro Capital",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "ARMANFIN",
-   "title": "Arman Financial Services AGM passes all resolutions; director re-appointed",
-   "source": "scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeDRPTTl3N1NjVzJkdzdqWDA2Q3pIak9JRDN2OWZMVmxkOENNbGNMUlBpWE5UNGFoQm1SYk5ud0I1M2E3LXpydlctcFFuenVldjRkUFQxRWxMSmNXaTJ3aWNuaU1SMU5NeGl1UXMwRHNtRDE2NXNPOG8ySG1mUFhORTRVN0x3Qk03U1hUR1NLRGZ4VlBHZTN3ZkpQclRaWlBUYVUwNkdoRjVCclVWYjBxaFhsb296cnNydy04dGZmZw?oc=5",
-   "when": "2026-12-30T05:13+05:30",
-   "rule": "fraud|forensic|whistleblower|default|resign|steps down|quits|exit of|appoint",
-   "trusted": false,
-   "stock": {
-    "nse": "ARMANFIN",
-    "name": "Arman Financial Services",
     "group": "holding"
    }
   }
@@ -699,9 +746,9 @@
  "backtest_days": null,
  "diagnostics": [
   "BSE scrip list unavailable (HTTPError)",
-  "BSE codes taken from bhavcopy 30 Dec",
+  "BSE codes taken from bhavcopy 31 Dec",
   "BSE announcements failed (HTTPError)",
-  "BSE announcements failed (ReadTimeout)",
-  "BSE announcements failed (JSONDecodeError)"
+  "BSE announcements failed (JSONDecodeError)",
+  "Google News: 1 of 54 searches failed, 10 empty (HTTPError 500)"
  ]
 }
