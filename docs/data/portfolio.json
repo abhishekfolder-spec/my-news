@@ -1,13 +1,39 @@
 {
- "generated": "2027-01-01T14:10+05:30",
- "since": "2026-12-31T08:10+05:30",
+ "generated": "2027-01-02T13:30+05:30",
+ "since": "2027-01-01T07:30+05:30",
  "stock_count": 45,
  "health": {
-  "NSE": "ok · 10",
+  "NSE": "ok · 5",
   "BSE": "unavailable",
-  "News": "ok · 9"
+  "News": "ok · 8"
  },
- "high": [],
+ "high": [
+  {
+   "nse": "BANKINDIA",
+   "exchange": "NSE",
+   "when": "2027-01-01T18:08+05:30",
+   "subject": "General Updates",
+   "detail": "Bank of India has informed the Exchange about Provisional Business Figures for Q3FY27",
+   "link": "https://nsearchives.nseindia.in/corporate/BANKINDIA6_01012027180830_ProvisionalQ3FY27.pdf",
+   "text": "General Updates Bank of India has informed the Exchange about Provisional Business Figures for Q3FY27",
+   "tier": "high",
+   "rule": "guidance|business update|operational update|provisional (business|disbursement|figures)",
+   "exchange_set": [
+    "NSE"
+   ],
+   "links": [
+    [
+     "NSE",
+     "https://nsearchives.nseindia.in/corporate/BANKINDIA6_01012027180830_ProvisionalQ3FY27.pdf"
+    ]
+   ],
+   "stock": {
+    "nse": "BANKINDIA",
+    "name": "Bank of India",
+    "group": "holding"
+   }
+  }
+ ],
  "medium": [
   {
    "nse": "BANKINDIA",
@@ -58,67 +84,17 @@
     "name": "REC Limited",
     "group": "holding"
    }
-  },
-  {
-   "nse": "EQUITASBNK",
-   "exchange": "NSE",
-   "when": "2026-12-31T17:59+05:30",
-   "subject": "Change in Management",
-   "detail": "Equitas Small Finance Bank Limited has informed the Exchanges about changes in Senior Management Personnel of the Bank",
-   "link": "https://nsearchives.nseindia.in/corporate/EQUITASBNK_31122026175833_Change_in_SMP.pdf",
-   "text": "Change in Management Equitas Small Finance Bank Limited has informed the Exchanges about changes in Senior Management Personnel of the Bank",
-   "tier": "medium",
-   "rule": "change in (senior )?management|change in director|nominee director|change in status|subsidiary|\\bfine[sd]?\\b|medium term note|bond issue",
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/EQUITASBNK_31122026175833_Change_in_SMP.pdf"
-    ]
-   ],
-   "stock": {
-    "nse": "EQUITASBNK",
-    "name": "Equitas Small Finance Bank",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "BANKINDIA",
-   "exchange": "NSE",
-   "when": "2026-12-31T17:34+05:30",
-   "subject": "Change in Management",
-   "detail": "Bank Of India has informed the Exchange about change in Management",
-   "link": "https://nsearchives.nseindia.in/corporate/BANKINDIA2_31122026173401_SBRai.pdf",
-   "text": "Change in Management Bank Of India has informed the Exchange about change in Management",
-   "tier": "medium",
-   "rule": "change in (senior )?management|change in director|nominee director|change in status|subsidiary|\\bfine[sd]?\\b|medium term note|bond issue",
-   "exchange_set": [
-    "NSE"
-   ],
-   "links": [
-    [
-     "NSE",
-     "https://nsearchives.nseindia.in/corporate/BANKINDIA2_31122026173401_SBRai.pdf"
-    ]
-   ],
-   "stock": {
-    "nse": "BANKINDIA",
-    "name": "Bank of India",
-    "group": "holding"
-   }
   }
  ],
  "other": [
   {
-   "nse": "UJJIVANSFB",
+   "nse": "VAIBHAVGBL",
    "exchange": "NSE",
-   "when": "2026-12-31T21:08+05:30",
-   "subject": "General Updates",
-   "detail": "Ujjivan Small Finance Bank Limited has informed the Exchange about direct assignment transaction",
-   "link": "https://nsearchives.nseindia.in/corporate/BANKUJJIVAN_31122026210246_132_Intimation_DA_Transaction_31122026.pdf",
-   "text": "General Updates Ujjivan Small Finance Bank Limited has informed the Exchange about direct assignment transaction",
+   "when": "2027-01-02T13:18+05:30",
+   "subject": "Spurt in Volume",
+   "detail": "Significant increase in volume has been observed in Vaibhav Global Limited. The Exchange, in order to ensure that investors have latest relevant information about the company and to inform the market place so that the interest of the investors is safeguarded, had written to the company. Vaibhav Global Limited has submitted their response.",
+   "link": "https://nsearchives.nseindia.in/corporate/VAIBHAVGBL_02012027131655_Spurt_in_Volume_NSE.pdf",
+   "text": "Spurt in Volume Significant increase in volume has been observed in Vaibhav Global Limited. The Exchange, in order to ensure that investors have latest relevant information about the company and to inform the market place so that the interest of the investors is safeguarded, had written to the company. Vaibhav Global Limited has submitted their response.",
    "tier": "other",
    "rule": null,
    "exchange_set": [
@@ -127,23 +103,23 @@
    "links": [
     [
      "NSE",
-     "https://nsearchives.nseindia.in/corporate/BANKUJJIVAN_31122026210246_132_Intimation_DA_Transaction_31122026.pdf"
+     "https://nsearchives.nseindia.in/corporate/VAIBHAVGBL_02012027131655_Spurt_in_Volume_NSE.pdf"
     ]
    ],
    "stock": {
-    "nse": "UJJIVANSFB",
-    "name": "Ujjivan Small Finance Bank",
+    "nse": "VAIBHAVGBL",
+    "name": "Vaibhav Global",
     "group": "holding"
    }
   },
   {
-   "nse": "ROUTE",
+   "nse": "VAIBHAVGBL",
    "exchange": "NSE",
-   "when": "2026-12-31T18:21+05:30",
-   "subject": "General Updates",
-   "detail": "ROUTE MOBILE LIMITED has informed the Exchange about General Updates",
-   "link": "https://nsearchives.nseindia.in/corporate/ROUTE_31122026182025_Disclosure_Under_Regulation_30_RBI_Signed.pdf",
-   "text": "General Updates ROUTE MOBILE LIMITED has informed the Exchange about General Updates",
+   "when": "2027-01-01T18:48+05:30",
+   "subject": "Spurt in Volume",
+   "detail": "Significant increase in volume has been observed in Vaibhav Global Limited. The Exchange, in order to ensure that investors have latest relevant information about the company and to inform the market place so that the interest of the investors is safeguarded, has written to the company. The response from the company is awaited.",
+   "link": "-",
+   "text": "Spurt in Volume Significant increase in volume has been observed in Vaibhav Global Limited. The Exchange, in order to ensure that investors have latest relevant information about the company and to inform the market place so that the interest of the investors is safeguarded, has written to the company. The response from the company is awaited.",
    "tier": "other",
    "rule": null,
    "exchange_set": [
@@ -152,18 +128,60 @@
    "links": [
     [
      "NSE",
-     "https://nsearchives.nseindia.in/corporate/ROUTE_31122026182025_Disclosure_Under_Regulation_30_RBI_Signed.pdf"
+     "-"
     ]
    ],
    "stock": {
-    "nse": "ROUTE",
-    "name": "Route Mobile",
+    "nse": "VAIBHAVGBL",
+    "name": "Vaibhav Global",
     "group": "holding"
    }
   }
  ],
- "dropped": 4,
+ "dropped": 0,
  "news": [
+  {
+   "nse": "ITC",
+   "title": "ITC shareholders approve final dividend, reappoint Hemant Bhargava",
+   "source": "scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRy1jS2tHNDMyYXkwUW1HNWVPbV9CQ3R6ZE9ja1ltTjMtQ2RpT3A0QUZLdUN0WGRoSkZ4T2hIZEQzYkVhTFlWaDdfWW9XeWd6MU5DMGEwd2FwV2R6SEg0TEgwVnV4TzB6SENyRzU3WUwxY2lRMzhQM1U1UmN1am1tVGx3VUhpOVhGYTBSTkdjdkd0ckNZaDVwZTVXbTVoVW4xRGpzWXVCZHA4Vl9kSjdBbTJ0aU0?oc=5",
+   "when": "2027-01-02T03:26+05:30",
+   "rule": "fraud|forensic|whistleblower|default|resign|steps down|quits|exit of|appoint",
+   "trusted": false,
+   "stock": {
+    "nse": "ITC",
+    "name": "ITC Limited",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "TEJASNET",
+   "title": "Tejas Networks wins Rs 645.8 crore order from International Customer",
+   "source": "scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQUpUQXkzUm05dy1ORzhEcXplREgyc09WVGY5MHJ2UTQ4WHJoVU9wWVhfUXRXY0diUEpmbmd6OEc1d3Z0cU1RYnhRSlpnX05UUTNXdnZyT1c3d3h6MkhVelp3Z3BqamEyd1ZKTDlVNVh4bkZGenFJRzZ3Rmw2ZDE0T3lpQXVVaUlnNUdSejctbkVTWi15c2dXY1pqNzFMazZBdDRxNTZSUFl6clFTS1FTTzM4R2MxXzRpMHZidw?oc=5",
+   "when": "2027-01-01T22:48+05:30",
+   "rule": "order (win|worth|from)|bags|wins .*order|contract worth|letter of award",
+   "trusted": false,
+   "stock": {
+    "nse": "TEJASNET",
+    "name": "Tejas Networks",
+    "group": "holding"
+   }
+  },
+  {
+   "nse": "TIMETECHNO",
+   "title": "Time Technoplast wins Rs 38.14 crore work order from Public-Sector Oil Marketing Company",
+   "source": "scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVFczVUVoWGgteUwwM2VBY1lfRTJleDRvcnR4a2IxU1JnWjFaOW5NTVF1VVFTQ0gzQkJfb3dqVzFJUS14Sk5WYnBuU3RVbjhoc09FNmFxVUFCQ0NUSGVuN1JJdFEwcTlWMllheUs2RW9PTGMyb3lwWW9EMDRDLXczRlF3X3NHSzNwbnBCUUJSRHJKd25ISUkxeUJWSEJjUUo0aHdVS1NqYU1SOXFwNEJ1NTVjcXJtSFYxZDR3LWJXcw?oc=5",
+   "when": "2027-01-01T16:49+05:30",
+   "rule": "order (win|worth|from)|bags|wins .*order|contract worth|letter of award",
+   "trusted": false,
+   "stock": {
+    "nse": "TIMETECHNO",
+    "name": "Time Technoplast",
+    "group": "holding"
+   }
+  },
   {
    "nse": "TEJASNET",
    "title": "Down 37% in 6 months, up 1,147% in 5 years: Tejas Networks bags $77 million deal; can the stock bounce back?",
@@ -221,72 +239,16 @@
    }
   },
   {
-   "nse": "BANKINDIA",
-   "title": "Bank of India Cyber Fraud: Why the Check Saw ₹1",
-   "source": "Gridinsoft",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1jUFc4Q3BUOC1RRVhrZVFpMW9pNlRRblhxaElra253cnhueVA2d2I3M2xDek9SOFBhdnlCZlNxY2pDdzFKb1VJZUdSQVhPQjBBb1IxTGtka0lNLUtHMVQxY1VnTTVSYnFlNkUwOHhidVB5UQ?oc=5",
-   "when": "2026-12-31T18:38+05:30",
-   "rule": "fraud|forensic|whistleblower|default|resign|steps down|quits|exit of|appoint",
+   "nse": "ITC",
+   "title": "ITC to invest in paper unit upgrade",
+   "source": "Projects Today",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5ZNDRrczFSMmhnaDhnTzA2UFdkX2FJd0wtVlNSUmZtZXBxRkI4SXItWG9Wbm4zZlFzUHEyYmw1TXBDUGhwb1ZvRlRjUTAyUnZuMGFPN0FWcU5odmNwODY1cDhDNUtwMzBoaHg1MjRGNkVoOGZtRFhEMW5nUmVNZw?oc=5",
+   "when": "2027-01-01T07:02+05:30",
+   "rule": "downgrad|upgrad|rating|crisil|icra|care ratings|india ratings|moody|fitch",
    "trusted": false,
    "stock": {
-    "nse": "BANKINDIA",
-    "name": "Bank of India",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "EQUITASBNK",
-   "title": "Equitas Small Finance Bank appoints Dheeraj Kumar Gaur as CRO from Jan 1, 2027",
-   "source": "scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMFd6ejhURlhFUV8zRUtlZW9YamM1R2xhSnQ4R2ZoZXVIUDZ5Y3dXRGpUSEJ2Y1RzNVBZMlZ4Zkx1bGtiWC1NWTBzYWxnZGEzbjVWbXV5OTRuZnFfcF9kd2pJb2phMmVEX3pwazZ1RW5semYwWm5OWUdZMXNDckViMDdyQ1BBZ3ZscHV3b0VFR2xvWmlDbmowVFJHUTZKZjZhNDVWX1ZpZWNEUHhlREdtOUw0MklMcHJpaDdVU041cHpZM3RR?oc=5",
-   "when": "2026-12-31T18:12+05:30",
-   "rule": "fraud|forensic|whistleblower|default|resign|steps down|quits|exit of|appoint",
-   "trusted": false,
-   "stock": {
-    "nse": "EQUITASBNK",
-    "name": "Equitas Small Finance Bank",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "TEJASNET",
-   "title": "Tejas Networks Wins $77M Contract to Supply 4G Gear for Global Expansion",
-   "source": "FlipItMoney",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOc0stZWN6N0d0cjBsbkxUNHBaQ2pST05ManJWM2t3Z0d6SU9FQW5lSEVXM2VKbDExOXhMZTd0VzcxRDczNE5VME45Z0o4OVdlbGhtdmYtemVVc0d2aXlDYzhmbjBvZHJvS25LT3BIelRCU3R3M2dacGtMSHZaTnRveGNrbTdfd1lKdktJanQ3MU9lMTg5emhoTHdxaXA1X0E?oc=5",
-   "when": "2026-12-31T13:29+05:30",
-   "rule": "guidance|outlook|plant|capacity|expansion|shutdown|fire|strike|recall",
-   "trusted": false,
-   "stock": {
-    "nse": "TEJASNET",
-    "name": "Tejas Networks",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "UFBL",
-   "title": "Barbeque Nation Appoints New Cluster Chef, Noida",
-   "source": "https://safariindia.com/",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1teDUybEU2T0VfZ0tMMWU2bDBuWk02aS1CTml5TmwwbVNEUHd1NmIwNW13UFBfMXBXRUk3SWwyOHZ4TUlkTm52REItWEM1aVRGRGJ5NkFuV3FSeHlTSmFSdEZNNVNVYlF0bHRCM192MTB3bF9MNWNBT1duUEc?oc=5",
-   "when": "2026-12-31T13:25+05:30",
-   "rule": "fraud|forensic|whistleblower|default|resign|steps down|quits|exit of|appoint",
-   "trusted": false,
-   "stock": {
-    "nse": "UFBL",
-    "name": "United Foodbrands",
-    "group": "holding"
-   }
-  },
-  {
-   "nse": "BANKINDIA",
-   "title": "As RBI issues 'urgent call' to banks after Bank of India, Axis Bank, Bandhan Bank, Saraswat Bank, Bank of",
-   "source": "The Times of India",
-   "link": "https://news.google.com/rss/articles/CBMiswNBVV95cUxPUFZvVkdOTEN1NFJldnIzc1lPbE1xOFlJYUZKOTBxcldOWEVybmF1bndqNjhpaWNKckluOXY4WW10SExaOTlEN1M2UlF4Qi1UcjBjblpqUW1zSGljdFNZZHYzWGZMR29NaGplSzU0UFhxaGd1WDl2aTNvdTBWeUdKOHhqT2tqSlN1SmZ6YVZ3VURacThhMVliMVE0TXcxd2VJRklvRVJHZWdVbjVaRWoxdkFST1dQaXFLbUhiNms1THgtdkpBYTU0Y3FpRFBIdE1tRGlwMmJmdHVRaWRuaHA0VlRpMUc3blRVVGwyTy1UNGpxVWFmSGY4VTdvc0tWY2s3MXM0d0x5Yy1scko1TEduLVZrZGdqazk5M19JcFVvVVlIYjF4Q0s1WEFJVXZrakFKRjRGZDdjRTEzOUZkOF9kdlNxcjJlT2QwQTRBalBQeDZpSnlLTkRrMGJzRnlmRGRfMHpyeEdLV0ZvUk9qMTlERGJwQ1FGb213UUVad21zb1RmTEJZakx5WGJEX3JMbDl5a2hmU2xkLWJqOTlMRTVMZ01QbnZwNk5XN3c4Mmswb2k3WG_SAbgDQVVfeXFMTVBld21mUUhaMVdOZTJ4YncwT1lEc0xGUEFRME1NTG9fSldvdjRxazlsamFQaDYxOG5DUGZUNnFqWXhNcWN6elZpdHA4SktYcW1wbmlYS1lKMlI5cTl6LXFjaWVMRDVacENIOFdQMjctNUNyRUE0bThaQWxuZ2R1MFQ0Z083Ry1rWVNZUnJ5MUJZY3ZOZGphb0EtckxBczdMYjNrTVV1a0lxc1kxVVFYMDdwajF0QUtGUDJXbC1JVmNJV1Z4M1RmVmZTeTQ4MHAzaUg5QTd0eTBkSlJFNnhTWXNmZGNOMGs5UW9fOWZ6MXNvV0I5Qm1WWE5NNmV4Sy1uUVMyVGpNM3JBVGhDSWNZek45ZlZ1ekpjUm83Y3dKNjlxYTFLb0dGMDN0bV9OTGFUWHJqa3h0MUFueU9scWFVbTY3cWlxcXhuQkVGb1cxazBaTWJUbll3cEc1N3Z4ZVJOWVBSRHF0d09CM1ZRc0NVQWJhWDFteUo0dmlZMmsxeFc1cVFvOHRMYzBueWhIbTVWOXBaOGZvMTRVdTZwTFZ2VEZfVUJhaG5hZldlTzNuZTlWd183LWpmX2Y?oc=5",
-   "when": "2026-12-31T12:04+05:30",
-   "rule": "probe|\\braid|\\bsearch(es)?\\b|\\bED\\b|enforcement directorate|sebi|\\brbi\\b|penalt|\\bfined?\\b|\\bban(s|ned)?\\b|show.?cause|nclt|insolvency",
-   "trusted": false,
-   "stock": {
-    "nse": "BANKINDIA",
-    "name": "Bank of India",
+    "nse": "ITC",
+    "name": "ITC Limited",
     "group": "holding"
    }
   }
@@ -746,9 +708,8 @@
  "backtest_days": null,
  "diagnostics": [
   "BSE scrip list unavailable (HTTPError)",
-  "BSE codes taken from bhavcopy 31 Dec",
-  "BSE announcements failed (HTTPError)",
+  "BSE codes taken from bhavcopy 01 Jan",
   "BSE announcements failed (JSONDecodeError)",
-  "Google News: 1 of 54 searches failed, 10 empty (HTTPError 500)"
+  "BSE announcements failed (HTTPError)"
  ]
 }
